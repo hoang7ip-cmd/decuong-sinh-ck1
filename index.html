@@ -1,0 +1,4688 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ôn tập Đề cương Cuối HK1 – Sinh học 12</title>
+  <meta
+    name="description"
+    content="Trang web hỗ trợ học thuộc Đề cương Cuối HK1 Sinh học 12 bằng phương pháp Active Recall và Lặp lại ngắt quãng Leitner, kèm bài kiểm tra trộn câu hỏi và hệ thống kiến thức SGK."
+  />
+  <style>
+:root {
+  --bg: #f8fafc;
+  --surface: #ffffff;
+  --surface-muted: #f1f5f9;
+  --border: #e2e8f0;
+  --border-strong: #cbd5e1;
+  --text: #0f172a;
+  --text-muted: #475569;
+  --text-light: #64748b;
+  --primary: #1d4ed8;
+  --primary-hover: #1e40af;
+  --primary-soft: #eff6ff;
+  --primary-border: #bfdbfe;
+  --success: #15803d;
+  --success-soft: #f0fdf4;
+  --success-border: #bbf7d0;
+  --danger: #b91c1c;
+  --danger-soft: #fef2f2;
+  --danger-border: #fecaca;
+  --warn: #b45309;
+  --warn-soft: #fffbeb;
+  --warn-border: #fde68a;
+  --radius: 8px;
+  --radius-sm: 6px;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 16px;
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.6;
+}
+
+.container {
+  max-width: 920px;
+  margin: 0 auto;
+  padding: 0 16px;
+}
+
+/* Header */
+.site-header {
+  background: var(--surface);
+  border-bottom: 1px solid var(--border);
+  padding: 18px 0 0;
+}
+
+.header-top {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 12px;
+  padding-bottom: 14px;
+}
+
+.site-title {
+  margin: 0;
+  font-size: 1.35rem;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  color: var(--text);
+}
+
+.site-subtitle {
+  margin: 4px 0 0;
+  font-size: 0.9rem;
+  color: var(--text-muted);
+}
+
+.header-badge {
+  font-size: 0.82rem;
+  color: var(--text-muted);
+  background: var(--surface-muted);
+  border: 1px solid var(--border);
+  padding: 4px 10px;
+  border-radius: 999px;
+  white-space: nowrap;
+}
+
+/* Main Navigation Tabs */
+.main-nav {
+  display: flex;
+  gap: 4px;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+.nav-tab {
+  appearance: none;
+  background: transparent;
+  border: none;
+  border-bottom: 2px solid transparent;
+  padding: 10px 16px;
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: var(--text-muted);
+  cursor: pointer;
+  white-space: nowrap;
+  transition: color 0.15s ease, border-color 0.15s ease, background 0.15s ease;
+}
+
+.nav-tab:hover {
+  color: var(--text);
+  background: var(--surface-muted);
+  border-radius: 6px 6px 0 0;
+}
+
+.nav-tab.is-active {
+  color: var(--primary);
+  border-bottom-color: var(--primary);
+}
+
+/* Main Content */
+.main-content {
+  padding: 20px 0 48px;
+}
+
+.tab-panel {
+  display: none;
+}
+
+.tab-panel.is-active {
+  display: block;
+}
+
+/* Cards & Panels */
+.card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 18px;
+  margin-bottom: 16px;
+}
+
+.card-header {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 14px;
+}
+
+.section-title {
+  margin: 0;
+  font-size: 1.05rem;
+  font-weight: 700;
+}
+
+/* Buttons */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  padding: 8px 14px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  font-family: inherit;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border-strong);
+  background: var(--surface);
+  color: var(--text);
+  cursor: pointer;
+  transition: background 0.12s ease, border-color 0.12s ease, color 0.12s ease;
+  text-decoration: none;
+}
+
+.btn:hover:not(:disabled) {
+  background: var(--surface-muted);
+}
+
+.btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.btn-primary {
+  background: var(--primary);
+  border-color: var(--primary);
+  color: #ffffff;
+}
+
+.btn-primary:hover:not(:disabled) {
+  background: var(--primary-hover);
+  border-color: var(--primary-hover);
+}
+
+.btn-success {
+  background: var(--success);
+  border-color: var(--success);
+  color: #ffffff;
+}
+
+.btn-success:hover:not(:disabled) {
+  background: #166534;
+}
+
+.btn-warn {
+  background: var(--warn-soft);
+  border-color: var(--warn-border);
+  color: var(--warn);
+}
+
+.btn-warn:hover:not(:disabled) {
+  background: #fef3c7;
+}
+
+.btn-danger-outline {
+  color: var(--danger);
+  border-color: var(--danger-border);
+  background: var(--surface);
+}
+
+.btn-danger-outline:hover:not(:disabled) {
+  background: var(--danger-soft);
+}
+
+.btn-sm {
+  padding: 5px 10px;
+  font-size: 0.83rem;
+}
+
+/* Segmented Controls */
+.segmented {
+  display: inline-flex;
+  background: var(--surface-muted);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  padding: 3px;
+  gap: 3px;
+}
+
+.seg-btn {
+  border: none;
+  background: transparent;
+  padding: 6px 12px;
+  font-size: 0.86rem;
+  font-weight: 600;
+  font-family: inherit;
+  color: var(--text-muted);
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.seg-btn.is-active {
+  background: var(--surface);
+  color: var(--primary);
+  box-shadow: 0 1px 2px rgba(15, 23, 42, 0.08);
+}
+
+/* Leitner Progress Summary */
+.leitner-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+  margin-bottom: 12px;
+}
+
+.leitner-box {
+  padding: 10px 12px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  background: var(--bg);
+}
+
+.leitner-box.box-weak {
+  background: var(--danger-soft);
+  border-color: var(--danger-border);
+}
+
+.leitner-box.box-learning {
+  background: var(--warn-soft);
+  border-color: var(--warn-border);
+}
+
+.leitner-box.box-mastered {
+  background: var(--success-soft);
+  border-color: var(--success-border);
+}
+
+.leitner-count {
+  display: block;
+  font-size: 1.25rem;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.leitner-label {
+  display: block;
+  font-size: 0.78rem;
+  color: var(--text-muted);
+  margin-top: 2px;
+}
+
+.progress-track {
+  width: 100%;
+  height: 8px;
+  background: var(--surface-muted);
+  border-radius: 999px;
+  overflow: hidden;
+  display: flex;
+}
+
+.progress-seg-mastered {
+  background: var(--success);
+  transition: width 0.25s ease;
+}
+
+.progress-seg-learning {
+  background: #d97706;
+  transition: width 0.25s ease;
+}
+
+.progress-seg-weak {
+  background: var(--danger);
+  transition: width 0.25s ease;
+}
+
+.progress-caption {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 8px;
+  font-size: 0.84rem;
+  color: var(--text-muted);
+}
+
+/* Filter Row */
+.filter-bar {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+  margin-top: 14px;
+  padding-top: 14px;
+  border-top: 1px solid var(--border);
+}
+
+.field-group {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.field-label {
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--text-muted);
+}
+
+.select-input,
+.text-input {
+  width: 100%;
+  padding: 8px 10px;
+  font-size: 1rem;
+  font-family: inherit;
+  color: var(--text);
+  background: var(--surface);
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius-sm);
+}
+
+.select-input:focus,
+.text-input:focus {
+  outline: 2px solid var(--primary-border);
+  border-color: var(--primary);
+}
+
+/* Badges */
+.badge-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+}
+
+.badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 2px 8px;
+  font-size: 0.78rem;
+  font-weight: 600;
+  border-radius: 4px;
+  background: var(--surface-muted);
+  color: var(--text-muted);
+  border: 1px solid var(--border);
+}
+
+.badge-topic {
+  background: var(--primary-soft);
+  color: var(--primary);
+  border-color: var(--primary-border);
+}
+
+.badge-redrill {
+  background: var(--warn-soft);
+  color: var(--warn);
+  border-color: var(--warn-border);
+}
+
+.badge-box-0 {
+  background: var(--surface-muted);
+  color: var(--text-muted);
+}
+
+.badge-box-1 {
+  background: var(--danger-soft);
+  color: var(--danger);
+  border-color: var(--danger-border);
+}
+
+.badge-box-2 {
+  background: var(--warn-soft);
+  color: var(--warn);
+  border-color: var(--warn-border);
+}
+
+.badge-box-3 {
+  background: var(--success-soft);
+  color: var(--success);
+  border-color: var(--success-border);
+}
+
+/* Biology notations */
+.chrom-link {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  text-decoration-thickness: 1.5px;
+  font-weight: 600;
+}
+
+.chrom-frac {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  vertical-align: middle;
+  line-height: 1.15;
+  margin: 0 3px;
+  font-weight: 600;
+  font-size: 0.92em;
+}
+
+.chrom-frac > span:first-child {
+  border-bottom: 3px double currentColor;
+  padding: 0 3px 1px;
+}
+
+.chrom-frac > span:last-child {
+  padding: 1px 3px 0;
+}
+
+/* Question Stem & Options */
+.question-stem {
+  font-size: 1.05rem;
+  font-weight: 500;
+  margin: 12px 0 16px;
+  color: var(--text);
+}
+
+.mcq-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.mcq-opt {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  width: 100%;
+  text-align: left;
+  padding: 11px 14px;
+  font-size: 0.96rem;
+  font-family: inherit;
+  line-height: 1.5;
+  color: var(--text);
+  background: var(--surface);
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius-sm);
+  cursor: pointer;
+  transition: background 0.12s ease, border-color 0.12s ease;
+}
+
+.mcq-opt:hover:not(:disabled) {
+  background: var(--primary-soft);
+  border-color: var(--primary-border);
+}
+
+.mcq-opt.is-selected {
+  background: var(--primary-soft);
+  border-color: var(--primary);
+  box-shadow: inset 0 0 0 1px var(--primary);
+}
+
+.mcq-opt.is-correct {
+  background: var(--success-soft);
+  border-color: var(--success);
+  color: #14532d;
+}
+
+.mcq-opt.is-wrong {
+  background: var(--danger-soft);
+  border-color: var(--danger);
+  color: #7f1d1d;
+}
+
+.mcq-opt-key {
+  font-weight: 700;
+  min-width: 22px;
+}
+
+/* True/False 4 statements */
+.tf-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.tf-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 12px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  background: var(--bg);
+}
+
+.tf-row.is-correct {
+  background: var(--success-soft);
+  border-color: var(--success-border);
+}
+
+.tf-row.is-wrong {
+  background: var(--danger-soft);
+  border-color: var(--danger-border);
+}
+
+.tf-text {
+  flex: 1;
+  font-size: 0.95rem;
+}
+
+.tf-key {
+  font-weight: 700;
+  margin-right: 4px;
+}
+
+.tf-actions {
+  display: inline-flex;
+  gap: 6px;
+  flex-shrink: 0;
+}
+
+.tf-btn {
+  padding: 6px 12px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  font-family: inherit;
+  border: 1px solid var(--border-strong);
+  border-radius: 4px;
+  background: var(--surface);
+  color: var(--text-muted);
+  cursor: pointer;
+}
+
+.tf-btn.is-selected {
+  background: var(--primary);
+  border-color: var(--primary);
+  color: #ffffff;
+}
+
+.tf-btn.is-correct-choice {
+  background: var(--success);
+  border-color: var(--success);
+  color: #ffffff;
+}
+
+.tf-btn.is-wrong-choice {
+  background: var(--danger);
+  border-color: var(--danger);
+  color: #ffffff;
+}
+
+/* Short Answer */
+.short-wrap {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.short-wrap .text-input {
+  max-width: 280px;
+}
+
+.short-wrap .text-input.is-correct {
+  border-color: var(--success);
+  background: var(--success-soft);
+}
+
+.short-wrap .text-input.is-wrong {
+  border-color: var(--danger);
+  background: var(--danger-soft);
+}
+
+/* Feedback & Memory Tip Box */
+.feedback-box {
+  margin-top: 16px;
+  padding: 12px 14px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border);
+  background: var(--surface-muted);
+}
+
+.feedback-box.is-correct {
+  background: var(--success-soft);
+  border-color: var(--success-border);
+}
+
+.feedback-box.is-wrong {
+  background: var(--danger-soft);
+  border-color: var(--danger-border);
+}
+
+.feedback-box.is-reveal {
+  background: var(--primary-soft);
+  border-color: var(--primary-border);
+}
+
+.feedback-status {
+  font-weight: 700;
+  font-size: 0.95rem;
+  margin-bottom: 6px;
+}
+
+.feedback-box.is-correct .feedback-status {
+  color: var(--success);
+}
+
+.feedback-box.is-wrong .feedback-status {
+  color: var(--danger);
+}
+
+.feedback-box.is-reveal .feedback-status {
+  color: var(--primary);
+}
+
+.memory-tip {
+  font-size: 0.92rem;
+  color: var(--text);
+  margin: 0;
+}
+
+.feedback-meta {
+  margin-top: 8px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.84rem;
+  color: var(--text-muted);
+}
+
+.link-btn {
+  background: none;
+  border: none;
+  padding: 0;
+  font: inherit;
+  font-weight: 600;
+  color: var(--primary);
+  cursor: pointer;
+  text-decoration: underline;
+}
+
+/* Card Footer Navigation */
+.study-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  margin-top: 16px;
+  padding-top: 14px;
+  border-top: 1px solid var(--border);
+}
+
+.study-actions-group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+}
+
+.shortcut-hint {
+  margin-top: 10px;
+  font-size: 0.8rem;
+  color: var(--text-light);
+}
+
+/* Outline Browse Mode */
+.browse-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 14px;
+}
+
+.browse-toolbar .text-input {
+  flex: 1;
+  min-width: 220px;
+}
+
+.browse-item {
+  border-bottom: 1px solid var(--border);
+  padding: 16px 0;
+}
+
+.browse-item:last-child {
+  border-bottom: none;
+}
+
+.browse-options-compact {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 6px 14px;
+  margin: 10px 0;
+  font-size: 0.92rem;
+}
+
+.browse-opt {
+  padding: 5px 8px;
+  border-radius: 4px;
+  border: 1px solid transparent;
+}
+
+.browse-opt.is-answer {
+  background: var(--success-soft);
+  border-color: var(--success-border);
+  color: #14532d;
+  font-weight: 600;
+}
+
+.browse-tf-list {
+  margin: 8px 0;
+  padding-left: 4px;
+  font-size: 0.93rem;
+}
+
+.browse-tf-item {
+  padding: 4px 8px;
+  border-radius: 4px;
+  margin-bottom: 4px;
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.browse-tf-item.is-answer-true {
+  background: var(--success-soft);
+}
+
+.browse-ans-tag {
+  font-weight: 700;
+  font-size: 0.82rem;
+  white-space: nowrap;
+}
+
+.browse-ans-tag.is-true {
+  color: var(--success);
+}
+
+.browse-ans-tag.is-false {
+  color: var(--danger);
+}
+
+/* Quiz Setup & Active Quiz */
+.quiz-options-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+  margin-bottom: 16px;
+}
+
+.checkbox-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.check-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.93rem;
+  cursor: pointer;
+}
+
+.check-item input[type="checkbox"],
+.check-item input[type="radio"] {
+  width: 17px;
+  height: 17px;
+  accent-color: var(--primary);
+  cursor: pointer;
+}
+
+.quiz-sticky-bar {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 12px 16px;
+  margin-bottom: 16px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  box-shadow: 0 2px 6px rgba(15, 23, 42, 0.06);
+}
+
+.quiz-timer {
+  font-variant-numeric: tabular-nums;
+  font-weight: 700;
+  font-size: 1rem;
+  color: var(--primary);
+}
+
+.quiz-timer.is-urgent {
+  color: var(--danger);
+}
+
+.quiz-nav-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-bottom: 16px;
+}
+
+.qnav-btn {
+  width: 34px;
+  height: 34px;
+  border: 1px solid var(--border-strong);
+  border-radius: 4px;
+  background: var(--surface);
+  color: var(--text-muted);
+  font-size: 0.84rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.qnav-btn.is-answered {
+  background: var(--primary-soft);
+  border-color: var(--primary);
+  color: var(--primary);
+}
+
+.quiz-confirm-banner {
+  background: var(--warn-soft);
+  border: 1px solid var(--warn-border);
+  border-radius: var(--radius-sm);
+  padding: 12px 14px;
+  margin-bottom: 14px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+}
+
+/* Result Summary */
+.score-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+  margin: 14px 0;
+}
+
+.score-tile {
+  padding: 14px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  background: var(--bg);
+  text-align: center;
+}
+
+.score-tile-val {
+  display: block;
+  font-size: 1.55rem;
+  font-weight: 700;
+  color: var(--primary);
+}
+
+.score-tile-label {
+  display: block;
+  font-size: 0.82rem;
+  color: var(--text-muted);
+  margin-top: 2px;
+}
+
+/* Knowledge Section */
+.scope-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.91rem;
+  margin-top: 10px;
+}
+
+.scope-table th,
+.scope-table td {
+  border: 1px solid var(--border);
+  padding: 9px 11px;
+  text-align: left;
+  vertical-align: top;
+}
+
+.scope-table th {
+  background: var(--surface-muted);
+  font-weight: 700;
+  color: var(--text);
+}
+
+.knowledge-formulas {
+  background: var(--bg);
+  border-left: 3px solid var(--primary);
+  padding: 10px 14px;
+  margin: 12px 0;
+  font-size: 0.92rem;
+}
+
+.knowledge-formulas ul,
+.knowledge-pitfalls ul {
+  margin: 6px 0 0;
+  padding-left: 18px;
+}
+
+.knowledge-pitfalls {
+  background: var(--warn-soft);
+  border-left: 3px solid var(--warn);
+  padding: 10px 14px;
+  margin: 12px 0;
+  font-size: 0.92rem;
+}
+
+.cloze {
+  font-weight: 600;
+  color: var(--primary);
+  border-bottom: 1px dashed var(--primary);
+}
+
+body.is-cloze-hidden .cloze {
+  background: var(--surface-muted);
+  color: transparent;
+  border-bottom: 2px solid var(--border-strong);
+  border-radius: 3px;
+  padding: 0 4px;
+  cursor: pointer;
+  user-select: none;
+}
+
+body.is-cloze-hidden .cloze.is-revealed {
+  background: var(--primary-soft);
+  color: var(--primary);
+  border-bottom: 1px dashed var(--primary);
+}
+
+.inline-note {
+  font-size: 0.84rem;
+  color: var(--text-muted);
+}
+
+.empty-state {
+  text-align: center;
+  padding: 32px 16px;
+  color: var(--text-muted);
+}
+
+.hidden {
+  display: none !important;
+}
+
+code {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 0.9em;
+  background: var(--surface-muted);
+  padding: 1px 5px;
+  border-radius: 3px;
+}
+
+/* Responsive */
+@media (max-width: 700px) {
+  .leitner-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .filter-bar,
+  .quiz-options-grid,
+  .browse-options-compact,
+  .score-grid {
+    grid-template-columns: 1fr;
+  }
+  .tf-row {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .tf-actions {
+    width: 100%;
+    justify-content: flex-end;
+  }
+  .shortcut-hint {
+    display: none;
+  }
+}
+
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <div class="header-top">
+        <div>
+          <h1 class="site-title">Ôn tập Đề cương Cuối HK1 – Sinh học 12</h1>
+          <p class="site-subtitle">
+            47 câu hỏi giữ nguyên đáp án đề cương gốc • Luyện nhớ chủ động (Active Recall) &amp; Kiểm tra trộn đề
+          </p>
+        </div>
+        <span class="header-badge" id="header-mastered-badge">Đã thuộc: 0 / 47 câu</span>
+      </div>
+
+      <nav class="main-nav" aria-label="Điều hướng chính">
+        <button type="button" class="nav-tab is-active" id="tab-study" data-tab="study">
+          1. Học &amp; Ghi nhớ
+        </button>
+        <button type="button" class="nav-tab" id="tab-quiz" data-tab="quiz">
+          2. Làm bài kiểm tra
+        </button>
+        <button type="button" class="nav-tab" id="tab-knowledge" data-tab="knowledge">
+          3. Phạm vi SGK &amp; Kiến thức
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="main-content">
+    <div class="container">
+      <!-- TAB 1: HỌC & GHI NHỚ -->
+      <section id="view-study" class="tab-panel is-active" aria-labelledby="tab-study">
+        <div class="card">
+          <div class="card-header">
+            <h2 class="section-title">Tiến độ ghi nhớ (Lặp lại ngắt quãng Leitner)</h2>
+            <div class="study-actions-group">
+              <div class="segmented" role="group" aria-label="Chế độ học">
+                <button type="button" class="seg-btn is-active" id="btn-mode-recall">
+                  Luyện nhớ chủ động
+                </button>
+                <button type="button" class="seg-btn" id="btn-mode-browse">
+                  Xem toàn bộ đề cương
+                </button>
+              </div>
+              <button type="button" class="btn btn-sm btn-danger-outline" id="btn-reset-progress">
+                Đặt lại tiến độ
+              </button>
+            </div>
+          </div>
+
+          <div id="reset-confirm-bar" class="quiz-confirm-banner hidden">
+            <span>Bạn có chắc muốn xóa toàn bộ tiến độ đã thuộc và học lại từ đầu?</span>
+            <div class="study-actions-group">
+              <button type="button" class="btn btn-sm btn-danger-outline" id="btn-confirm-reset">
+                Xác nhận đặt lại
+              </button>
+              <button type="button" class="btn btn-sm" id="btn-cancel-reset">Hủy</button>
+            </div>
+          </div>
+
+          <div class="leitner-grid">
+            <div class="leitner-box">
+              <span class="leitner-count" id="stat-box-0">47</span>
+              <span class="leitner-label">Chưa học</span>
+            </div>
+            <div class="leitner-box box-weak">
+              <span class="leitner-count" id="stat-box-1">0</span>
+              <span class="leitner-label">Cần ôn ngay (Hay sai)</span>
+            </div>
+            <div class="leitner-box box-learning">
+              <span class="leitner-count" id="stat-box-2">0</span>
+              <span class="leitner-label">Đang nhớ (Đúng 1 lần)</span>
+            </div>
+            <div class="leitner-box box-mastered">
+              <span class="leitner-count" id="stat-box-3">0</span>
+              <span class="leitner-label">Đã thuộc chắc (≥2 lần)</span>
+            </div>
+          </div>
+
+          <div class="progress-track" aria-hidden="true">
+            <div class="progress-seg-mastered" id="bar-mastered" style="width: 0%"></div>
+            <div class="progress-seg-learning" id="bar-learning" style="width: 0%"></div>
+            <div class="progress-seg-weak" id="bar-weak" style="width: 0%"></div>
+          </div>
+          <div class="progress-caption">
+            <span id="progress-caption-text">Đã thuộc chắc 0/47 câu (0%)</span>
+            <span class="inline-note">
+              Câu trả lời sai sẽ tự động chèn nhắc lại sau 3 thẻ để ghi nhớ ngay trong phiên.
+            </span>
+          </div>
+
+          <div class="filter-bar">
+            <div class="field-group">
+              <label class="field-label" for="filter-topic">Chuyên đề</label>
+              <select id="filter-topic" class="select-input">
+                <option value="ALL">Tất cả chuyên đề (47 câu)</option>
+                <option value="A">A. Đột biến NST (12 câu)</option>
+                <option value="B">B. Quy luật di truyền (20 câu)</option>
+                <option value="C">C. Di truyền học người (15 câu)</option>
+              </select>
+            </div>
+            <div class="field-group">
+              <label class="field-label" for="filter-type">Dạng câu hỏi</label>
+              <select id="filter-type" class="select-input">
+                <option value="ALL">Tất cả dạng câu hỏi (47)</option>
+                <option value="mcq">I. Nhiều lựa chọn (29)</option>
+                <option value="tf">II. Đúng / Sai 4 ý (9)</option>
+                <option value="short">III. Trả lời ngắn (9)</option>
+              </select>
+            </div>
+            <div class="field-group">
+              <label class="field-label" for="filter-queue">Thứ tự / Lọc trạng thái</label>
+              <select id="filter-queue" class="select-input">
+                <option value="smart">Ưu tiên câu yếu &amp; chưa học (Leitner)</option>
+                <option value="order">Theo thứ tự đề cương (1 → 47)</option>
+                <option value="weak">Chỉ câu cần ôn / chưa thuộc</option>
+              </select>
+            </div>
+          </div>
+        </div>
+
+        <!-- Mode 1: Active Recall Card -->
+        <div id="study-recall-container" class="card">
+          <div id="study-card-body"></div>
+        </div>
+
+        <!-- Mode 2: Full Outline List -->
+        <div id="study-browse-container" class="card hidden">
+          <div class="browse-toolbar">
+            <input
+              type="search"
+              id="browse-search-input"
+              class="text-input"
+              placeholder="Tìm nhanh theo từ khóa trong câu hỏi, đáp án hoặc mẹo nhớ..."
+              aria-label="Tìm nhanh câu hỏi"
+            />
+            <button type="button" class="btn" id="btn-toggle-browse-answers">
+              Ẩn đáp án để tự dò bài
+            </button>
+          </div>
+          <div id="browse-list-body"></div>
+        </div>
+      </section>
+
+      <!-- TAB 2: LÀM BÀI KIỂM TRA -->
+      <section id="view-quiz" class="tab-panel" aria-labelledby="tab-quiz">
+        <!-- Quiz Setup -->
+        <div id="quiz-setup-view" class="card">
+          <div class="card-header">
+            <h2 class="section-title">Thiết lập bài kiểm tra (Trộn câu hỏi từ đề cương)</h2>
+          </div>
+
+          <div class="quiz-options-grid">
+            <div class="field-group">
+              <span class="field-label">1. Chọn phạm vi câu hỏi</span>
+              <div class="checkbox-list">
+                <label class="check-item">
+                  <input type="checkbox" class="quiz-topic-cb" value="A" checked />
+                  <span>Chuyên đề A. Đột biến NST (12 câu)</span>
+                </label>
+                <label class="check-item">
+                  <input type="checkbox" class="quiz-topic-cb" value="B" checked />
+                  <span>Chuyên đề B. Quy luật di truyền (20 câu)</span>
+                </label>
+                <label class="check-item">
+                  <input type="checkbox" class="quiz-topic-cb" value="C" checked />
+                  <span>Chuyên đề C. Di truyền học người (15 câu)</span>
+                </label>
+                <label class="check-item">
+                  <input type="checkbox" id="quiz-only-weak" />
+                  <span>Chỉ lấy các câu hay sai / chưa thuộc chắc</span>
+                </label>
+              </div>
+            </div>
+
+            <div class="field-group">
+              <span class="field-label">2. Số lượng câu, trộn đề &amp; thời gian</span>
+              <div class="checkbox-list">
+                <div class="field-group">
+                  <label class="field-label" for="quiz-count-select">Số lượng câu</label>
+                  <select id="quiz-count-select" class="select-input">
+                    <option value="10">10 câu (Kiểm tra nhanh)</option>
+                    <option value="20" selected>20 câu (Đề vừa sức)</option>
+                    <option value="30">30 câu (Đề tổng hợp)</option>
+                    <option value="ALL">Toàn bộ câu trong phạm vi (tối đa 47 câu)</option>
+                  </select>
+                </div>
+
+                <div class="field-group">
+                  <label class="field-label" for="quiz-time-select">Thời gian làm bài</label>
+                  <select id="quiz-time-select" class="select-input">
+                    <option value="0">Không giới hạn thời gian</option>
+                    <option value="15">15 phút</option>
+                    <option value="30" selected>30 phút</option>
+                    <option value="45">45 phút</option>
+                  </select>
+                </div>
+
+                <label class="check-item">
+                  <input type="checkbox" id="quiz-shuffle-questions" checked />
+                  <span>Trộn ngẫu nhiên thứ tự câu hỏi</span>
+                </label>
+                <label class="check-item">
+                  <input type="checkbox" id="quiz-shuffle-options" checked />
+                  <span>Trộn vị trí đáp án A/B/C/D (chống nhớ vẹt vị trí)</span>
+                </label>
+              </div>
+            </div>
+          </div>
+
+          <div id="quiz-setup-error" class="inline-note hidden" style="color: var(--danger); margin-bottom: 10px;"></div>
+
+          <div class="study-actions-group">
+            <button type="button" class="btn btn-primary" id="btn-start-quiz">
+              Bắt đầu làm bài kiểm tra
+            </button>
+            <span class="inline-note" id="quiz-pool-summary">Hiện có 47 câu phù hợp để trộn đề.</span>
+          </div>
+        </div>
+
+        <!-- Quiz Active -->
+        <div id="quiz-active-view" class="hidden">
+          <div class="quiz-sticky-bar">
+            <div>
+              <strong id="quiz-progress-label">Đã trả lời: 0 / 20 câu</strong>
+              <span class="inline-note" id="quiz-shuffle-info" style="margin-left: 8px;"></span>
+            </div>
+            <div class="study-actions-group">
+              <span class="quiz-timer" id="quiz-timer-display">30:00</span>
+              <button type="button" class="btn btn-primary" id="btn-submit-quiz">Nộp bài</button>
+              <button type="button" class="btn btn-sm" id="btn-cancel-quiz">Thoát</button>
+            </div>
+            <div id="quiz-confirm-banner" class="quiz-confirm-banner hidden" style="flex-basis: 100%; margin: 6px 0 0;">
+              <span id="quiz-confirm-text"></span>
+              <div class="study-actions-group">
+                <button type="button" class="btn btn-sm btn-primary" id="btn-confirm-submit-quiz">
+                  Vẫn nộp bài
+                </button>
+                <button type="button" class="btn btn-sm" id="btn-dismiss-submit-quiz">
+                  Kiểm tra tiếp
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="field-label" style="margin-bottom: 8px;">Điều hướng nhanh câu hỏi:</div>
+            <div class="quiz-nav-grid" id="quiz-nav-grid"></div>
+          </div>
+
+          <div id="quiz-questions-list"></div>
+        </div>
+
+        <!-- Quiz Result & Review -->
+        <div id="quiz-result-view" class="hidden">
+          <div class="card">
+            <div class="card-header">
+              <h2 class="section-title">Kết quả bài kiểm tra</h2>
+              <div class="study-actions-group">
+                <button type="button" class="btn btn-warn" id="btn-retry-wrong">
+                  Làm lại các câu vừa sai
+                </button>
+                <button type="button" class="btn btn-primary" id="btn-new-quiz">
+                  Tạo đề kiểm tra mới
+                </button>
+              </div>
+            </div>
+
+            <div class="score-grid">
+              <div class="score-tile">
+                <span class="score-tile-val" id="res-score-10">0.0</span>
+                <span class="score-tile-label">Điểm hệ 10 (thang chuẩn)</span>
+              </div>
+              <div class="score-tile">
+                <span class="score-tile-val" id="res-exact-count">0 / 0</span>
+                <span class="score-tile-label">Số câu đúng trọn vẹn</span>
+              </div>
+              <div class="score-tile">
+                <span class="score-tile-val" id="res-time-spent">00:00</span>
+                <span class="score-tile-label">Thời gian hoàn thành</span>
+              </div>
+            </div>
+
+            <p class="inline-note" style="margin: 0 0 12px;">
+              Cách tính điểm hệ 10: mỗi câu có trọng số bằng nhau; riêng câu Đúng/Sai 4 ý chấm theo quy chuẩn Bộ GD&amp;ĐT (đúng 1 ý: 10% điểm câu, 2 ý: 25%, 3 ý: 50%, 4 ý: 100%). Kết quả đã được tự động đồng bộ vào hệ thống Leitner ở mục Học &amp; Ghi nhớ.
+            </p>
+
+            <div class="segmented" role="group" aria-label="Lọc bài làm">
+              <button type="button" class="seg-btn is-active" id="btn-review-all">
+                Xem tất cả câu
+              </button>
+              <button type="button" class="seg-btn" id="btn-review-wrong">
+                Chỉ xem câu sai / chưa trọn vẹn
+              </button>
+            </div>
+          </div>
+
+          <div id="quiz-review-list"></div>
+        </div>
+      </section>
+
+      <!-- TAB 3: PHẠM VI SGK & KIẾN THỨC LIÊN QUAN -->
+      <section id="view-knowledge" class="tab-panel" aria-labelledby="tab-knowledge">
+        <div class="card">
+          <div class="card-header">
+            <h2 class="section-title">Phạm vi kiến thức Sách giáo khoa Sinh học 12 (CT GDPT 2018)</h2>
+            <div class="field-group" style="min-width: 220px;">
+              <select id="book-series-select" class="select-input" aria-label="Chọn bộ sách giáo khoa">
+                <option value="all">Hiển thị cả 3 bộ SGK</option>
+                <option value="kntt">Kết nối tri thức với cuộc sống</option>
+                <option value="ctst">Chân trời sáng tạo</option>
+                <option value="cd">Cánh diều</option>
+              </select>
+            </div>
+          </div>
+          <p class="inline-note" style="margin-top: 0;">
+            Toàn bộ 47 câu hỏi trong đề cương nằm trọn trong 3 mảng kiến thức trọng tâm Học kì I lớp 12 dưới đây. Chọn bộ SGK bạn đang học ở trường để tra cứu đúng số bài cần ôn:
+          </p>
+          <div id="textbook-scope-body"></div>
+        </div>
+
+        <div class="card">
+          <div class="card-header">
+            <div>
+              <h2 class="section-title">Hệ thống kiến thức cốt lõi &amp; Công thức giải nhanh</h2>
+              <p class="inline-note" style="margin: 2px 0 0;">
+                Bật chế độ Ẩn từ khóa để tự điền khuyết kiểm tra trí nhớ trước khi làm đề.
+              </p>
+            </div>
+            <button type="button" class="btn" id="btn-toggle-cloze">
+              Ẩn từ khóa để tự điền khuyết
+            </button>
+          </div>
+          <div id="knowledge-modules-body"></div>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <script>
+// Dữ liệu Đề cương Cuối HK1 Sinh học 12 (47 câu hỏi nguyên văn + phạm vi SGK & kiến thức liên quan)
+// Tự động trích xuất và kiểm chứng khớp 100% đáp án từ file gốc.
+
+window.STUDY_DATA = {
+  meta: {
+    title: "Đề cương Cuối HK1 – Sinh học 12",
+    totalQuestions: 47,
+    byTopic: {"A": 12, "B": 20, "C": 15},
+    byType: {"mcq": 29, "tf": 9, "short": 9}
+  },
+  textbookScope: [
+  {
+    "topic": "A",
+    "topicTitle": "A. ĐỘT BIẾN NHIỄM SẮC THỂ (12 câu: Câu 1 – 12)",
+    "summary": "Tập trung vào các dạng đột biến cấu trúc (mất đoạn, đảo đoạn, chuyển đoạn) và đột biến số lượng NST (lệch bội 2n±1, tự đa bội 3n, 4n..., dị đa bội / song nhị bội 2nA + 2nB), cơ chế phát sinh trong giảm phân/nguyên phân và ứng dụng trong chọn giống.",
+    "books": {
+      "kntt": "Chương 2 – Bài 12: Đột biến nhiễm sắc thể",
+      "ctst": "Chương 1 – Bài 5: Nhiễm sắc thể và đột biến nhiễm sắc thể; Bài 6: Thực hành quan sát đột biến NST",
+      "cd": "Phần 5, Chủ đề 1 – Bài 5: Nhiễm sắc thể và cơ chế di truyền NST; Bài 6: Đột biến nhiễm sắc thể"
+    },
+    "knowledgeIds": [
+      "K1",
+      "K2"
+    ]
+  },
+  {
+    "topic": "B",
+    "topicTitle": "B. QUY LUẬT DI TRUYỀN (20 câu: Câu 13 – 32)",
+    "summary": "Bao gồm mở rộng học thuyết Mendel (tương tác gene, cộng gộp, đa hiệu, trội không hoàn toàn), quy luật di truyền của Morgan (liên kết gene, hoán vị gene, lập bản đồ di truyền cM) và di truyền liên kết với giới tính (NST X, Y).",
+    "books": {
+      "kntt": "Chương 2 – Bài 9: Mở rộng học thuyết Mendel; Bài 10: Di truyền giới tính và di truyền liên kết với giới tính; Bài 11: Liên kết gene và hoán vị gene",
+      "ctst": "Chương 1 – Bài 7: Di truyền học Mendel và mở rộng học thuyết Mendel; Bài 8: Các quy luật di truyền của Morgan và di truyền giới tính",
+      "cd": "Phần 5, Chủ đề 2 – Bài 7: Di truyền học Mendel và mở rộng học thuyết Mendel; Bài 8: Di truyền liên kết giới tính, liên kết gene và hoán vị gene"
+    },
+    "knowledgeIds": [
+      "K3",
+      "K4",
+      "K5"
+    ]
+  },
+  {
+    "topic": "C",
+    "topicTitle": "C. DI TRUYỀN HỌC NGƯỜI (15 câu: Câu 33 – 47)",
+    "summary": "Phân biệt bệnh di truyền phân tử (đột biến gene: hồng cầu hình liềm, phêninkêtô niệu, mù màu, máu khó đông...) với hội chứng NST (Down, Klinefelter, ung thư máu mất đoạn 21), cơ chế ung thư di căn, tư vấn di truyền y học, sàng lọc trước sinh, liệu pháp gene và bảo vệ vốn gene loài người.",
+    "books": {
+      "kntt": "Chương 2 – Bài 13: Di truyền học người và di truyền y học (kết hợp kiến thức đột biến gene ở Bài 4)",
+      "ctst": "Chương 3 – Bài 14: Di truyền học người (kết hợp đột biến gene ở Bài 1)",
+      "cd": "Phần 5, Chủ đề 4 – Bài 14: Di truyền học người (kết hợp đột biến gene ở Bài 4)"
+    },
+    "knowledgeIds": [
+      "K6"
+    ]
+  }
+],
+  knowledgeModules: [
+  {
+    "id": "K1",
+    "topic": "A",
+    "title": "1. Đột biến cấu trúc NST",
+    "bookRef": {
+      "kntt": "KNTT: Bài 12 (Mục I)",
+      "ctst": "CTST: Bài 5 (Mục II)",
+      "cd": "Cánh diều: Bài 6 (Mục II)"
+    },
+    "summary": "Làm thay đổi hình thái, trình tự hoặc số lượng gene trên một hoặc giữa các NST.",
+    "tableHeaders": [
+      "Dạng đột biến",
+      "Bản chất nhận diện",
+      "Ý nghĩa / Ứng dụng trọng tâm"
+    ],
+    "tableRows": [
+      [
+        "Mất đoạn",
+        "Mất một đoạn chứa gene trên NST",
+        "Loại bỏ gene có hại; <span class='cloze'>xác định vị trí gene trên NST</span>"
+      ],
+      [
+        "Lặp đoạn",
+        "Một đoạn NST lặp lại ≥ 2 lần",
+        "Tăng bản sao gene, có thể tăng hoặc giảm biểu hiện tính trạng (VD: đại mạch)"
+      ],
+      [
+        "Đảo đoạn",
+        "Đoạn NST đứt, quay 180° rồi gắn lại",
+        "Gồm <span class='cloze'>đảo đoạn chứa tâm động</span> và <span class='cloze'>không chứa tâm động</span>; tạo nguyên liệu tiến hóa"
+      ],
+      [
+        "Chuyển đoạn",
+        "Đoạn NST chuyển sang vị trí mới trên <span class='cloze'>cùng NST</span> hoặc NST khác",
+        "Chuyển gene quý sang cây trồng; gây ung thư máu (mất/chuyển đoạn NST 21, 22)"
+      ]
+    ],
+    "formulas": [
+      "Đọc sơ đồ biến đổi: So sánh vị trí tâm động (*) và thứ tự chữ cái trước/sau biến đổi.",
+      "Nếu đoạn có chứa tâm động (*) bị đảo ngược thứ tự → Đảo đoạn chứa tâm động.",
+      "Nếu đoạn rời từ cánh này sang cánh kia trên cùng 1 NST → Chuyển đoạn trong 1 NST."
+    ],
+    "pitfalls": [
+      "Tránh nhầm 'xác định vị trí gene trên NST' là lặp đoạn hay thể ba — đáp án chuẩn là <b>mất đoạn NST</b>.",
+      "Bài toán trình tự đảo đoạn nối tiếp (Câu 10): kiểm tra từng bước chỉ được phép lật ngược đúng 1 đoạn liên tiếp."
+    ]
+  },
+  {
+    "id": "K2",
+    "topic": "A",
+    "title": "2. Đột biến số lượng NST: Lệch bội & Đa bội",
+    "bookRef": {
+      "kntt": "KNTT: Bài 12 (Mục II, III)",
+      "ctst": "CTST: Bài 5 (Mục III, IV)",
+      "cd": "Cánh diều: Bài 6 (Mục III, IV)"
+    },
+    "summary": "Thay đổi số lượng NST ở một hay một số cặp (lệch bội) hoặc toàn bộ các cặp NST (đa bội).",
+    "tableHeaders": [
+      "Loại thể đột biến",
+      "Công thức & Cơ chế",
+      "Đặc điểm cần nhớ"
+    ],
+    "tableRows": [
+      [
+        "Thể một / Thể ba",
+        "<span class='cloze'>2n − 1</span> / <span class='cloze'>2n + 1</span> (rối loạn phân li 1 cặp NST)",
+        "Thường gặp rối loạn ở giảm phân; tạo giao tử (n−1), (n+1)"
+      ],
+      [
+        "Tự đa bội (3n, 4n...)",
+        "Tăng nguyên lần bộ NST của <span class='cloze'>1 loài</span> (không phân li toàn bộ NST)",
+        "Tế bào to, cơ quan sinh dưỡng lớn, <span class='cloze'>sinh trưởng nhanh, chống chịu tốt</span>; <span class='cloze'>3n không hạt</span>"
+      ],
+      [
+        "Dị đa bội (Song nhị bội)",
+        "<span class='cloze'>2n<sub>A</sub> + 2n<sub>B</sub></span> (lai xa + đa bội hóa từ <span class='cloze'>2 loài khác nhau</span>)",
+        "Hữu thụ, giữ được đặc điểm của cả 2 loài bố mẹ; phổ biến ở thực vật"
+      ]
+    ],
+    "formulas": [
+      "Rối loạn giảm phân I ở cặp Aa → tạo giao tử bất thường <code>Aa</code> và <code>O</code>.",
+      "Rối loạn giảm phân II ở cặp Aa → tạo giao tử bất thường <code>AA</code>, <code>aa</code> và <code>O</code>.",
+      "Thể ba: <code>2n + 1</code> NST trong tế bào sinh dưỡng."
+    ],
+    "pitfalls": [
+      "Câu 1 đề cương: chọn '<b>sinh trưởng nhanh</b>' (không phải 'sinh sản nhanh').",
+      "Tế bào ở bất kì mô sinh dưỡng nào (không nhất thiết phải ở cành to) đều phản ánh bộ NST, nhưng nếu cắt cành đột biến đem giâm cành sẽ tạo cây mới mang toàn bộ tế bào đa bội.",
+      "Câu 12 đề cương: 6 nhóm gene liên kết (n=6), đáp án đề cương ghi <b>256</b> tương ứng các thể (2) 18, (5) 42, (6) 54 chia hết cho 6."
+    ]
+  },
+  {
+    "id": "K3",
+    "topic": "B",
+    "title": "3. Mở rộng học thuyết Mendel",
+    "bookRef": {
+      "kntt": "KNTT: Bài 9",
+      "ctst": "CTST: Bài 7 (Mục II)",
+      "cd": "Cánh diều: Bài 7 (Mục II)"
+    },
+    "summary": "Một tính trạng có thể do nhiều gene chi phối, hoặc một gene tác động tới nhiều tính trạng khác nhau.",
+    "tableHeaders": [
+      "Hiện tượng di truyền",
+      "Bản chất",
+      "Ví dụ điển hình trong đề cương"
+    ],
+    "tableRows": [
+      [
+        "Trội không hoàn toàn",
+        "Kiểu gene dị hợp biểu hiện kiểu hình <span class='cloze'>trung gian</span>",
+        "Mèo tam thể <span class='cloze'>X<sup>D</sup>X<sup>d</sup></span> (trung gian giữa đen và hung)"
+      ],
+      [
+        "Tương tác cộng gộp",
+        "Nhiều gene không alen cùng góp phần tạo mức độ tính trạng",
+        "Chi phối <span class='cloze'>tính trạng số lượng</span> (chiều cao, năng suất, màu da...)"
+      ],
+      [
+        "Tác động đa hiệu của gene",
+        "<span class='cloze'>1 gene</span> quy định sự biểu hiện của <span class='cloze'>nhiều tính trạng</span>",
+        "Thỏ bạch tạng vừa có <span class='cloze'>lông trắng</span> vừa có <span class='cloze'>mắt đỏ</span>"
+      ]
+    ],
+    "formulas": [
+      "Nhận diện nhanh từ khóa đề bài: thấy '1 gene → nhiều tính trạng' chọn <b>đa hiệu</b>; thấy 'tính trạng số lượng / năng suất / chiều cao' chọn <b>cộng gộp</b>."
+    ],
+    "pitfalls": [
+      "Ở Câu 14 đề cương ('Tương tác gen là...'), đề cương gốc đánh dấu đáp án <b>B</b> ('hai hay nhiều alen cùng qui định một tính trạng'). Khi ôn thi cần nhớ chính xác theo đáp án B của đề cương."
+    ]
+  },
+  {
+    "id": "K4",
+    "topic": "B",
+    "title": "4. Liên kết gene, Hoán vị gene & Bản đồ di truyền",
+    "bookRef": {
+      "kntt": "KNTT: Bài 11",
+      "ctst": "CTST: Bài 8 (Mục I, II, III)",
+      "cd": "Cánh diều: Bài 8 (Mục II, III)"
+    },
+    "summary": "Các gene trên cùng một NST tạo thành một nhóm gene liên kết; có thể hoán đổi vị trí khi trao đổi chéo ở kì đầu giảm phân I.",
+    "tableHeaders": [
+      "Khái niệm / Quy tắc",
+      "Nội dung cốt lõi",
+      "Cách nhận diện / Công thức"
+    ],
+    "tableRows": [
+      [
+        "Nhóm gene liên kết",
+        "Số nhóm gene liên kết = số NST trong <span class='cloze'>bộ đơn bội (n)</span>",
+        "Ví dụ ruồi giấm 2n=8 → có 4 nhóm gene liên kết"
+      ],
+      [
+        "Kiểu gene liên kết",
+        "Dị hợp đều: <span class='cloze'>AB//ab</span>; Dị hợp chéo: <span class='cloze'>Ab//aB</span>",
+        "Cách viết giao tử liên kết: gạch dưới các alen trên cùng 1 NST (VD: <span class='cloze'>A Bd</span>)"
+      ],
+      [
+        "Ý nghĩa chọn giống",
+        "Đảm bảo nhóm tính trạng tốt luôn <span class='cloze'>di truyền cùng nhau</span>",
+        "Tạo giống ổn định tính trạng quý đi kèm"
+      ],
+      [
+        "Hoán vị gene & Bản đồ",
+        "Đơn vị khoảng cách: <span class='cloze'>1% HVG = 1 cM</span>",
+        "Tần số hoán vị <i>f</i> ≤ 50%; giao tử hoán vị = <span class='cloze'>f / 2</span>; giao tử liên kết = (1−<i>f</i>)/2"
+      ]
+    ],
+    "formulas": [
+      "Tần số hoán vị gene (lai phân tích): <code>f = (Tổng số cá thể mang kiểu hình hoán vị) / (Tổng số cá thể đời con)</code>",
+      "Cơ thể <span class='chrom-frac'><span>AB</span><span>ab</span></span> có tần số HVG <i>f</i> → tỉ lệ giao tử hoán vị <code>Ab = aB = f / 2</code>; giao tử liên kết <code>AB = ab = (100% − f) / 2</code>.",
+      "Lập bản đồ di truyền: tìm khoảng cách lớn nhất làm 2 đầu mút, kiểm tra tổng các đoạn nhỏ: <code>AC = AB + BC</code>."
+    ],
+    "pitfalls": [
+      "Câu 23: ký hiệu giao tử đúng phải tách riêng cặp phân li độc lập và gạch chân cặp liên kết: <code>A <span class='chrom-link'>Bd</span></code>.",
+      "Câu 30: tính số thập phân làm tròn 2 chữ số và gõ dấu phẩy theo đáp án chuẩn <code>0,06</code> (web chấp nhận cả <code>0.06</code>)."
+    ]
+  },
+  {
+    "id": "K5",
+    "topic": "B",
+    "title": "5. Di truyền giới tính & Di truyền liên kết giới tính",
+    "bookRef": {
+      "kntt": "KNTT: Bài 10",
+      "ctst": "CTST: Bài 8 (Mục IV)",
+      "cd": "Cánh diều: Bài 8 (Mục I)"
+    },
+    "summary": "Gene nằm trên vùng không tương đồng của NST X hoặc Y biểu hiện khác nhau giữa hai giới, phát hiện qua phép lai thuận nghịch.",
+    "tableHeaders": [
+      "Quy luật / Đặc điểm",
+      "Cơ chế di truyền",
+      "Hệ quả & Ứng dụng"
+    ],
+    "tableRows": [
+      [
+        "Xác định giới tính ở người",
+        "Gen quy định nam nằm trên <span class='cloze'>NST Y</span> (vùng SRY)",
+        "XY, XXY, XXXY → <span class='cloze'>Nam</span>; XO, XX, XXX → <span class='cloze'>Nữ</span>"
+      ],
+      [
+        "Gene lặn trên NST X",
+        "Di truyền chéo (bố → con gái; mẹ → con trai)",
+        "<span class='cloze'>Nam giới</span> dễ mắc hơn nữ (chỉ cần 1 alen lặn <span class='cloze'>X<sup>a</sup>Y</span>)"
+      ],
+      [
+        "Lai thuận nghịch",
+        "Đảo vai trò bố ↔ mẹ giữa 2 phép lai",
+        "Phân biệt di truyền trên NST thường, trên X hay ngoài nhân"
+      ],
+      [
+        "Ứng dụng sản xuất",
+        "Chọn tính trạng liên kết giới tính trên gia cầm, tằm",
+        "<span class='cloze'>Phân biệt giới tính sớm</span> ngay từ trứng/con non"
+      ]
+    ],
+    "formulas": [
+      "Mẹ bị bệnh lặn trên X (<code>X<sup>a</sup>X<sup>a</sup></code>) → 100% con trai (<code>X<sup>a</sup>Y</code>) mắc bệnh.",
+      "Bố bị bệnh lặn trên X (<code>X<sup>a</sup>Y</code>) → luôn truyền <code>X<sup>a</sup></code> cho con gái (con gái ít nhất mang 1 alen lặn gây bệnh, nhưng chỉ biểu hiện bệnh nếu nhận thêm <code>X<sup>a</sup></code> từ mẹ).",
+      "Bố mẹ bình thường sinh con trai bệnh → kiểu gene <code>X<sup>A</sup>Y × X<sup>A</sup>X<sup>a</sup></code>."
+    ],
+    "pitfalls": [
+      "Bố bị bệnh lặn trên X thì con gái chắc chắn mang ít nhất 1 gene lặn, nhưng KHÔNG chắc chắn mắc bệnh.",
+      "Người nam có bộ NST XX (ngoại lệ hiếm) là do chuyển đoạn mang gene quy định nam tính từ NST Y sang X hoặc NST thường."
+    ]
+  },
+  {
+    "id": "K6",
+    "topic": "C",
+    "title": "6. Di truyền học người & Di truyền y học",
+    "bookRef": {
+      "kntt": "KNTT: Bài 13",
+      "ctst": "CTST: Bài 14",
+      "cd": "Cánh diều: Bài 14"
+    },
+    "summary": "Nghiên cứu bệnh tật di truyền ở người (phân tử và NST), ung thư, các phương pháp sàng lọc trước sinh, tư vấn di truyền và bảo vệ vốn gene loài người.",
+    "tableHeaders": [
+      "Nhóm bệnh / Khái niệm",
+      "Nguyên nhân / Bản chất",
+      "Ví dụ & Biện pháp y học"
+    ],
+    "tableRows": [
+      [
+        "Bệnh di truyền phân tử",
+        "Do <span class='cloze'>đột biến gene</span> gây ra",
+        "Hồng cầu hình liềm, phêninkêtô niệu, bạch tạng, máu khó đông, mù màu"
+      ],
+      [
+        "Hội chứng / Bệnh NST",
+        "Do <span class='cloze'>đột biến cấu trúc hoặc số lượng NST</span>",
+        "Hội chứng Đao (3 NST 21), Claiphentơ (XXY), Ung thư máu (mất đoạn NST 21)"
+      ],
+      [
+        "Di truyền y học tư vấn",
+        "Chẩn đoán <span class='cloze'>trước sinh</span>, định hướng hôn nhân & sinh đẻ",
+        "Chọc dò dịch ối (phân tích NST), <span class='cloze'>sinh thiết tua nhau thai</span> (phân tích DNA phát hiện PKU)"
+      ],
+      [
+        "Liệu pháp gene",
+        "Phục hồi chức năng gene đột biến",
+        "<span class='cloze'>Bổ sung gene lành</span> vào cơ thể người bệnh"
+      ]
+    ],
+    "formulas": [
+      "Mẹ càng lớn tuổi (đặc biệt trên 35–40 tuổi) → tế bào sinh trứng lão hóa → rối loạn phân li NST → tỉ lệ con mắc hội chứng Down tăng mạnh.",
+      "Bệnh bạch tạng (gene lặn trên NST thường): 50% con bệnh (<code>aa</code>) ↔ phép lai <code>Aa × aa</code>.",
+      "Ung thư di căn: tế bào ung thư di chuyển theo máu (hoặc bạch huyết) đến các vị trí khác trong cơ thể."
+    ],
+    "pitfalls": [
+      "Nhiệm vụ của Di truyền y học tư vấn KHÔNG bao gồm chế tạo thuốc chữa bệnh (Câu 38).",
+      "Phân biệt 2 kỹ thuật trước sinh trong đề cương: Phêninkêtô niệu (bệnh phân tử) → dùng <b>sinh thiết tua nhau thai phân tích DNA</b> (Câu 43).",
+      "Ghi nhớ đặc thù đáp án gốc đề cương ở Câu 37 (chọn <b>C</b>), Câu 46 (điền <b>21</b>), Câu 47 (điền <b>25</b>)."
+    ]
+  }
+],
+  questions: [
+  {
+    "id": "Q01",
+    "globalNumber": 1,
+    "numberInSection": 1,
+    "topic": "A",
+    "topicName": "A. Đột biến NST",
+    "type": "mcq",
+    "typeLabel": "Nhiều lựa chọn",
+    "knowledgeId": "K2",
+    "stemHtml": "Cơ thể đa bội thường có đặc điểm",
+    "options": [
+      {
+        "key": "A",
+        "html": "tế bào to, cơ quan sinh dưỡng lớn, sinh sản nhanh, chống chịu tốt."
+      },
+      {
+        "key": "B",
+        "html": "tế bào to, cơ quan sinh dưỡng lớn, sinh trưởng nhanh, chống chịu tốt."
+      },
+      {
+        "key": "C",
+        "html": "sinh sản nhanh, phát triển mạnh, chống chịu tốt, năng suất cao."
+      },
+      {
+        "key": "D",
+        "html": "sinh trưởng và phát triển chậm, chống chịu kém, năng suất thấp."
+      }
+    ],
+    "answer": "B",
+    "memoryTip": "Từ khóa: <b>tế bào to, cơ quan sinh dưỡng lớn, sinh trưởng nhanh, chống chịu tốt</b> (chú ý dễ nhầm 'sinh sản nhanh' ở A — cơ thể đa bội thường sinh sản chậm hoặc bất thụ nếu lẻ, chỉ sinh trưởng nhanh)."
+  },
+  {
+    "id": "Q02",
+    "globalNumber": 2,
+    "numberInSection": 2,
+    "topic": "A",
+    "topicName": "A. Đột biến NST",
+    "type": "mcq",
+    "typeLabel": "Nhiều lựa chọn",
+    "knowledgeId": "K2",
+    "stemHtml": "Sự khác nhau cơ bản của thể dị đa bội (song nhị bội) so với thể tự đa bội là",
+    "options": [
+      {
+        "key": "A",
+        "html": "bộ NST trong tế bào có số lượng gấp đôi."
+      },
+      {
+        "key": "B",
+        "html": "tế bào mang cả hai bộ NST của hai loài khác nhau."
+      },
+      {
+        "key": "C",
+        "html": "khả năng sinh trưởng, phát triển và tổng hợp chất hữu cơ kém hơn."
+      },
+      {
+        "key": "D",
+        "html": "gặp ở động vật nhiều hơn so với thực vật."
+      }
+    ],
+    "answer": "B",
+    "memoryTip": "<b>Dị đa bội (song nhị bội)</b> mang bộ NST lưỡng bội của <b>2 loài khác nhau</b> (2n<sub>A</sub> + 2n<sub>B</sub>), khác với tự đa bội chỉ gấp bội bộ NST của 1 loài."
+  },
+  {
+    "id": "Q03",
+    "globalNumber": 3,
+    "numberInSection": 3,
+    "topic": "A",
+    "topicName": "A. Đột biến NST",
+    "type": "mcq",
+    "typeLabel": "Nhiều lựa chọn",
+    "knowledgeId": "K1",
+    "stemHtml": "Sơ đồ sau minh họa cho các dạng đột biến cấu trúc NST nào?<br>(1): ABCD*EFGH → ABGFE*DCH.<br>(2): ABCD*EFGH → AD*EFGBCH",
+    "options": [
+      {
+        "key": "A",
+        "html": "(1): đảo đoạn chứa tâm động; (2): chuyển đoạn trong một NST."
+      },
+      {
+        "key": "B",
+        "html": "(1): chuyển đoạn chứa tâm động; (2): đảo đoạn chứa tâm động."
+      },
+      {
+        "key": "C",
+        "html": "(1): chuyển đoạn không chứa tâm động, (2): chuyển đoạn trong một NST."
+      },
+      {
+        "key": "D",
+        "html": "(1): đảo đoạn chứa tâm động; (2): đảo đoạn không chứa tâm động."
+      }
+    ],
+    "answer": "A",
+    "memoryTip": "Đoạn đảo <code>D*EFG → GFE*D</code> có chứa tâm động <code>*</code> → <b>đảo đoạn chứa tâm động</b>. Đoạn <code>BC</code> chuyển từ vai trái sang vai phải cùng 1 NST → <b>chuyển đoạn trong một NST</b>."
+  },
+  {
+    "id": "Q04",
+    "globalNumber": 4,
+    "numberInSection": 4,
+    "topic": "A",
+    "topicName": "A. Đột biến NST",
+    "type": "mcq",
+    "typeLabel": "Nhiều lựa chọn",
+    "knowledgeId": "K2",
+    "stemHtml": "Nếu muốn tạo giống nho không hạt bằng phương pháp gây đột biến thì em có thể dùng dạng đột biến nào sau đây là hiệu quả nhất?",
+    "options": [
+      {
+        "key": "A",
+        "html": "Đột biến gene"
+      },
+      {
+        "key": "B",
+        "html": "Đột biến đa bội tạo ra thể tam bội 3n"
+      },
+      {
+        "key": "C",
+        "html": "Đột biến đa bội, tạo ra thể tứ bội 4n"
+      },
+      {
+        "key": "D",
+        "html": "Đột biến lệch bội tạo thể ba"
+      }
+    ],
+    "answer": "B",
+    "memoryTip": "Nho, dưa hấu không hạt được tạo hiệu quả nhất bằng <b>đột biến đa bội tạo thể tam bội (3n)</b> vì 3n giảm phân rối loạn không tạo giao tử bình thường → không hạt."
+  },
+  {
+    "id": "Q05",
+    "globalNumber": 5,
+    "numberInSection": 5,
+    "topic": "A",
+    "topicName": "A. Đột biến NST",
+    "type": "mcq",
+    "typeLabel": "Nhiều lựa chọn",
+    "knowledgeId": "K1",
+    "stemHtml": "Trong thực tiễn chọn giống, để xác định vị trí của gen trên NST, người ta có thể sử dụng dạng đột biến:",
+    "options": [
+      {
+        "key": "A",
+        "html": "Lặp đoạn NST."
+      },
+      {
+        "key": "B",
+        "html": "Thể 1."
+      },
+      {
+        "key": "C",
+        "html": "Thể ba"
+      },
+      {
+        "key": "D",
+        "html": "mất đoạn NST"
+      }
+    ],
+    "answer": "D",
+    "memoryTip": "<b>Mất đoạn NST</b> làm mất locus gene trên NST → quan sát kiểu hình mất đi để <b>xác định vị trí của gene trên NST</b>."
+  },
+  {
+    "id": "Q06",
+    "globalNumber": 6,
+    "numberInSection": 1,
+    "topic": "A",
+    "topicName": "A. Đột biến NST",
+    "type": "tf",
+    "typeLabel": "Đúng / Sai (4 ý)",
+    "knowledgeId": "K2",
+    "stemHtml": "Nếu tình cờ phát hiện một cây trồng có kích thước thân, lá và các cơ quan sinh dưỡng to hơn hẳn so với các cây bình thường cùng loài và biết chắc cây này là cây bị đột biến NST. Một số nhận định sau là đúng hay sai?",
+    "statements": [
+      {
+        "key": "a",
+        "html": "Khả năng cao đây là đột biến lệch bội thể 3 hoặc thể 4"
+      },
+      {
+        "key": "b",
+        "html": "Muốn kiểm chứng suy đoán ta tiến hành làm tiêu bản NST để quan sát, so sánh bộ NST của cây này với bộ NST cây bình thường."
+      },
+      {
+        "key": "c",
+        "html": "Ta phải lấy tế bào ở những cơ quan sinh dưỡng to ra so với bình thường thì mới làm tiêu bản kiểm chứng được"
+      },
+      {
+        "key": "d",
+        "html": "Cây này sẽ mất khả năng sinh sản hữu tính."
+      }
+    ],
+    "answer": {
+      "a": false,
+      "b": true,
+      "c": false,
+      "d": false
+    },
+    "memoryTip": "a) Sai: cơ quan sinh dưỡng to vượt trội là đặc trưng của <b>đa bội</b>, không phải lệch bội. b) Đúng: làm tiêu bản NST để đếm và so sánh bộ NST. c) Sai: tế bào sinh dưỡng bình thường trên cùng cơ thể đều mang bộ NST đó (không bắt buộc lấy đúng cơ quan to). d) Sai: đa bội chẵn (4n, 6n...) vẫn sinh sản hữu tính bình thường."
+  },
+  {
+    "id": "Q07",
+    "globalNumber": 7,
+    "numberInSection": 2,
+    "topic": "A",
+    "topicName": "A. Đột biến NST",
+    "type": "tf",
+    "typeLabel": "Đúng / Sai (4 ý)",
+    "knowledgeId": "K2",
+    "stemHtml": "Ở một loài thực vật lưỡng bội (2n = 8), các cặp NST tương đồng được kí hiệu là Aa, Bb, Dd và Ee. Ở loài này đã xuất hiện một số dạng đột biến lệch bội. Các nhận định dưới đây đúng hay sai?",
+    "statements": [
+      {
+        "key": "a",
+        "html": "Thể ba của loài này có thể có bộ NST là AaBbbEe; AAaBbDdEe."
+      },
+      {
+        "key": "b",
+        "html": "Thể một của loài này có thể có bộ NST là AaBbDEe; AabDdEe"
+      },
+      {
+        "key": "c",
+        "html": "Trong các tế bào của cây thể ba sẽ có 9 NST"
+      },
+      {
+        "key": "d",
+        "html": "Những cây đột biến lệch bội nếu sinh trưởng và phát triển được thì vẫn không tồn tại được lâu dài theo thời gian."
+      }
+    ],
+    "answer": {
+      "a": false,
+      "b": true,
+      "c": true,
+      "d": false
+    },
+    "memoryTip": "2n = 8 (4 cặp Aa, Bb, Dd, Ee). a) Sai: <code>AaBbbEe</code> thiếu cặp Dd (chỉ có 7 NST); <code>AAaBbDdEe</code> đúng (9 NST). b) Đúng: thể một (2n - 1 = 7 NST) mất 1 NST ở một cặp (<code>AaBbDEe</code> thiếu d; <code>AabDdEe</code> thiếu B). c) Đúng: 2n + 1 = 8 + 1 = 9 NST. d) Sai: trong tự nhiên một số thể lệch bội thực vật vẫn sống, sinh sản sinh dưỡng và tồn tại được."
+  },
+  {
+    "id": "Q08",
+    "globalNumber": 8,
+    "numberInSection": 3,
+    "topic": "A",
+    "topicName": "A. Đột biến NST",
+    "type": "tf",
+    "typeLabel": "Đúng / Sai (4 ý)",
+    "knowledgeId": "K2",
+    "stemHtml": "Những nhận xét dưới đây về sự khác nhau giữa thể tự đa bội và thể dị đa bội (song nhị bội) là đúng hay sai?",
+    "statements": [
+      {
+        "key": "a",
+        "html": "Thể tự đa bội thường gặp ở thực vật còn dị đa bội thường gặp ở động vật"
+      },
+      {
+        "key": "b",
+        "html": "Bộ NST của thể tự đa bội có nguồn gốc của 1 loài còn của thể song nhị bội có nguồn gốc của 2 loài"
+      },
+      {
+        "key": "c",
+        "html": "Thể tự đa bội hình thành bằng cơ chế lai xa và đa bội hoá còn dị đa bội hình thành do bộ NST không phân li trong giảm phân"
+      },
+      {
+        "key": "d",
+        "html": "Thể tự đa bội có công thức bộ NST 3n, 4n,.. còn thể song nhị bội có công thức bộ NST 2n<sub>A</sub>2n<sub>B</sub>(A,B là 2 loài)"
+      }
+    ],
+    "answer": {
+      "a": false,
+      "b": true,
+      "c": false,
+      "d": true
+    },
+    "memoryTip": "a) Sai: cả tự đa bội và dị đa bội đều phổ biến ở <b>thực vật</b>, ít gặp ở động vật. b) Đúng: tự đa bội từ 1 loài, song nhị bội từ 2 loài. c) Sai: bị đảo ngược cơ chế — tự đa bội do bộ NST không phân li, dị đa bội do lai xa và đa bội hóa. d) Đúng: tự đa bội 3n, 4n...; song nhị bội 2n<sub>A</sub>2n<sub>B</sub>."
+  },
+  {
+    "id": "Q09",
+    "globalNumber": 9,
+    "numberInSection": 4,
+    "topic": "A",
+    "topicName": "A. Đột biến NST",
+    "type": "tf",
+    "typeLabel": "Đúng / Sai (4 ý)",
+    "knowledgeId": "K2",
+    "stemHtml": "Trên một cây hầu hết các cành có lá bình thường, duy nhất một cành có lá to. Cắt một đoạn cành lá to này đem trồng người ta thu được cây có tất cả lá đều to. Nhận định nào dưới đây là đúng về hiện tượng trên?",
+    "statements": [
+      {
+        "key": "a",
+        "html": "Cây lá to được hình thành do đột biến đa bội"
+      },
+      {
+        "key": "b",
+        "html": "Cây con được tạo ra ở trên bằng phương pháp giâm cành"
+      },
+      {
+        "key": "c",
+        "html": "Nếu lấy tế bào lá bất kì của cành lá có lá to đem quan sát sẽ thấy tế bào to lên rất nhiều"
+      },
+      {
+        "key": "d",
+        "html": "Cây đời con sẽ không thể ra hoa và tạo quả"
+      }
+    ],
+    "answer": {
+      "a": true,
+      "b": true,
+      "c": false,
+      "d": false
+    },
+    "memoryTip": "Cành lá to trên cây bình thường là <b>đột biến xôma đa bội</b> tại đỉnh sinh trưởng. a) Đúng. b) Đúng: nhân vô tính bằng <b>giâm cành</b> giữ nguyên bộ NST đa bội của cành đó. c) Sai: tế bào đa bội chỉ có kích thước <b>lớn hơn bình thường</b> chứ không đến mức phóng đại 'rất nhiều' ở mọi tế bào lá bất kì (theo đáp án đề cương). d) Sai: đa bội chẵn (4n) vẫn ra hoa, tạo quả bình thường."
+  },
+  {
+    "id": "Q10",
+    "globalNumber": 10,
+    "numberInSection": 1,
+    "topic": "A",
+    "topicName": "A. Đột biến NST",
+    "type": "short",
+    "typeLabel": "Trả lời ngắn",
+    "knowledgeId": "K1",
+    "stemHtml": "Trong một quần thể thực vật, trên NST số II các gen phân bố theo trình tự là ABCDEFGH, do đột biến đảo đoạn NST, người ta phát hiện thấy các gen phân bố theo các trình tự khác nhau là<br>1. ABCDEFGH. 2. AGCEFBDH 3. ABCGFEDH 4. AGCBFEDH<br>Hãy cho biết mối liên hệ trong quá trình phát sinh các dạng đột biến đảo đoạn ở trên.",
+    "answer": "1342",
+    "acceptedAnswers": [
+      "1342"
+    ],
+    "memoryTip": "Bắt đầu từ NST chuẩn <b>1</b>: <code>ABCDEFGH</code> → đảo đoạn <code>DEFG</code> thành <b>3</b>: <code>ABCGFEDH</code> → đảo đoạn <code>BCGFE</code> thành <b>4</b>: <code>AGCBFEDH</code> → đảo đoạn <code>BFE</code> thành <b>2</b>: <code>AGCEFBDH</code>. Thứ tự phát sinh: <b>1342</b>."
+  },
+  {
+    "id": "Q11",
+    "globalNumber": 11,
+    "numberInSection": 2,
+    "topic": "A",
+    "topicName": "A. Đột biến NST",
+    "type": "short",
+    "typeLabel": "Trả lời ngắn",
+    "knowledgeId": "K2",
+    "stemHtml": "Ở một loài bộ NST 2n = 20 số lượng, NST trong tế bào sinh dưỡng của thể ba nhiễm là bao nhiêu?",
+    "answer": "21",
+    "acceptedAnswers": [
+      "21"
+    ],
+    "memoryTip": "Thể ba nhiễm có bộ NST là <b>2n + 1</b>. Với 2n = 20 → 20 + 1 = <b>21</b> NST."
+  },
+  {
+    "id": "Q12",
+    "globalNumber": 12,
+    "numberInSection": 3,
+    "topic": "A",
+    "topicName": "A. Đột biến NST",
+    "type": "short",
+    "typeLabel": "Trả lời ngắn",
+    "knowledgeId": "K2",
+    "stemHtml": "Một loại thực vật lưỡng bội có 6 nhóm gen liên kết. Giả sử có 6 thể đột biến được kí hiệu từ 1 đến 6 mà số NST ở trạng thái chưa nhân đôi có trong mỗi tế bào của thể đột biến. Hãy xác định các đột biến thuộc dạng đa bội lẻ (xếp theo thứ tự số kí hiệu từ bé đến lớn).<br>(1) 21 NST (2) 18 NST (3) 9 NST (4)15 NST (5) 42 NST (6) 54 NST.",
+    "answer": "256",
+    "acceptedAnswers": [
+      "256"
+    ],
+    "memoryTip": "6 nhóm gene liên kết → <b>n = 6</b> (2n = 12). Theo quy ước câu này trong đề cương, 3 dạng có số NST chia hết cho 6 với hệ số 3n=18 (số 2), 7n=42 (số 5), 9n=54 (số 6) → xếp tăng dần là <b>256</b>. <i>(Mẹo nhớ đề cương: 18, 42, 54 đều chia hết cho 6 → các số 2, 5, 6 → 256)</i>."
+  },
+  {
+    "id": "Q13",
+    "globalNumber": 13,
+    "numberInSection": 1,
+    "topic": "B",
+    "topicName": "B. Quy luật di truyền",
+    "type": "mcq",
+    "typeLabel": "Nhiều lựa chọn",
+    "knowledgeId": "K3",
+    "stemHtml": "Loại tính trạng thường bị chi phối bởi kiểu tác động cộng gộp là:",
+    "options": [
+      {
+        "key": "A",
+        "html": "tính trạng chất lượng."
+      },
+      {
+        "key": "B",
+        "html": "tính trạng trội."
+      },
+      {
+        "key": "C",
+        "html": "tính trạng lặn."
+      },
+      {
+        "key": "D",
+        "html": "tính trạng số lượng."
+      }
+    ],
+    "answer": "D",
+    "memoryTip": "Tác động <b>cộng gộp</b> của nhiều gene không alen thường chi phối <b>tính trạng số lượng</b> (chiều cao, cân nặng, năng suất, màu da...)."
+  },
+  {
+    "id": "Q14",
+    "globalNumber": 14,
+    "numberInSection": 2,
+    "topic": "B",
+    "topicName": "B. Quy luật di truyền",
+    "type": "mcq",
+    "typeLabel": "Nhiều lựa chọn",
+    "knowledgeId": "K3",
+    "stemHtml": "Tương tác gen là:",
+    "options": [
+      {
+        "key": "A",
+        "html": "Trường hợp 2 hay nhiều alen cùng locut chi phối sự biểu hiện của một tính trạng."
+      },
+      {
+        "key": "B",
+        "html": "Trường hợp hai hay nhiều alen cùng qui định một tính trạng."
+      },
+      {
+        "key": "C",
+        "html": "Trường hợp hai hay nhiều alen khác locut cùng qui định một tính trạng."
+      },
+      {
+        "key": "D",
+        "html": "Trường hợp một gen qui định nhiều tính trạng."
+      }
+    ],
+    "answer": "B",
+    "memoryTip": "<i>Lưu ý đáp án đề cương gốc:</i> chọn <b>B</b> ('Trường hợp hai hay nhiều alen cùng qui định một tính trạng'). Mẹo nhớ nhanh theo đúng đề cương: câu này chọn phương án ngắn <b>B</b> (không có chữ 'cùng locut' hay 'khác locut')."
+  },
+  {
+    "id": "Q15",
+    "globalNumber": 15,
+    "numberInSection": 3,
+    "topic": "B",
+    "topicName": "B. Quy luật di truyền",
+    "type": "mcq",
+    "typeLabel": "Nhiều lựa chọn",
+    "knowledgeId": "K5",
+    "stemHtml": "Bệnh di truyền nào dưới đây cho phép người bệnh sống một cuộc sống gần như bình thường:",
+    "options": [
+      {
+        "key": "A",
+        "html": "Bệnh máu khó đông"
+      },
+      {
+        "key": "B",
+        "html": "Bệnh teo cơ"
+      },
+      {
+        "key": "C",
+        "html": "Bệnh mù màu"
+      },
+      {
+        "key": "D",
+        "html": "Bệnh huyết cầu đỏ hình liềm"
+      }
+    ],
+    "answer": "C",
+    "memoryTip": "<b>Bệnh mù màu</b> (loạn sắc đỏ–lục) không đe dọa tính mạng, người bệnh vẫn sinh hoạt và sống gần như bình thường (khác máu khó đông, teo cơ, hồng cầu hình liềm)."
+  },
+  {
+    "id": "Q16",
+    "globalNumber": 16,
+    "numberInSection": 4,
+    "topic": "B",
+    "topicName": "B. Quy luật di truyền",
+    "type": "mcq",
+    "typeLabel": "Nhiều lựa chọn",
+    "knowledgeId": "K3",
+    "stemHtml": "Thỏ bị bạch tạng không tổng hợp được sắc tố mêlanin nên lông màu trắng, con ngươi của mắt có màu đỏ do nhìn thấu cả mạch máu trong đáy mắt. Đây là hiện tượng di truyền theo quy luật:",
+    "options": [
+      {
+        "key": "A",
+        "html": "Tương tác bổ sung"
+      },
+      {
+        "key": "B",
+        "html": "Liên kết gen hoàn toàn."
+      },
+      {
+        "key": "C",
+        "html": "Tác động đa hiệu của gen."
+      },
+      {
+        "key": "D",
+        "html": "Tương tác cộng gộp."
+      }
+    ],
+    "answer": "C",
+    "memoryTip": "<b>1 gene quy định nhiều tính trạng</b> (lông trắng + mắt đỏ) → <b>tác động đa hiệu của gene</b>."
+  },
+  {
+    "id": "Q17",
+    "globalNumber": 17,
+    "numberInSection": 5,
+    "topic": "B",
+    "topicName": "B. Quy luật di truyền",
+    "type": "mcq",
+    "typeLabel": "Nhiều lựa chọn",
+    "knowledgeId": "K5",
+    "stemHtml": "Ở mèo D lông đen trội không hoàn toàn so với d lông hung, trung gian là lông tam thể, gen thuộc vùng không tương đồng trên X. Trong trường hợp không có đột biến, mèo tam thể có kiểu gen là",
+    "options": [
+      {
+        "key": "A",
+        "html": "X<sup>D</sup>X<sup>d</sup>"
+      },
+      {
+        "key": "B",
+        "html": "X<sup>d</sup>Y."
+      },
+      {
+        "key": "C",
+        "html": "X<sup>D</sup>Y<sup>d</sup>."
+      },
+      {
+        "key": "D",
+        "html": "X<sup>D</sup>X<sup>D</sup>."
+      }
+    ],
+    "answer": "A",
+    "memoryTip": "Gene nằm trên vùng không tương đồng của NST <b>X</b> (không có trên Y). Mèo đực XY chỉ có 1 alen nên không thể dị hợp; chỉ mèo cái <b>X<sup>D</sup>X<sup>d</sup></b> mới biểu hiện kiểu hình trung gian tam thể."
+  },
+  {
+    "id": "Q18",
+    "globalNumber": 18,
+    "numberInSection": 6,
+    "topic": "B",
+    "topicName": "B. Quy luật di truyền",
+    "type": "mcq",
+    "typeLabel": "Nhiều lựa chọn",
+    "knowledgeId": "K4",
+    "stemHtml": "Di truyền liên kết xảy ra khi:",
+    "options": [
+      {
+        "key": "A",
+        "html": "Bố mẹ thuần chủng và khác nhau bởi 2 cặp tính trạng tương phản"
+      },
+      {
+        "key": "B",
+        "html": "Các gen chi phối các tính trạng phải trội hoàn toàn"
+      },
+      {
+        "key": "C",
+        "html": "Các cặp gen quy định tính trạng nằm trên cùng của một cặp NST (NST) tương đồng"
+      },
+      {
+        "key": "D",
+        "html": "Không có hiện tượng tương tác gen và di truyền liên kết với giới tính"
+      }
+    ],
+    "answer": "C",
+    "memoryTip": "Điều kiện xảy ra <b>di truyền liên kết</b>: các cặp gene quy định tính trạng <b>nằm trên cùng một cặp NST tương đồng</b>."
+  },
+  {
+    "id": "Q19",
+    "globalNumber": 19,
+    "numberInSection": 7,
+    "topic": "B",
+    "topicName": "B. Quy luật di truyền",
+    "type": "mcq",
+    "typeLabel": "Nhiều lựa chọn",
+    "knowledgeId": "K4",
+    "stemHtml": "Ở mỗi loài, số nhóm gen liên kết thường bằng số nhiễm sắc thể trong bộ nhiễm sắc thể",
+    "options": [
+      {
+        "key": "A",
+        "html": "đơn bội của loài đó (n)."
+      },
+      {
+        "key": "B",
+        "html": "lưỡng bội của loài đó (2n)."
+      },
+      {
+        "key": "C",
+        "html": "tam bội của loài đó (3n)."
+      },
+      {
+        "key": "D",
+        "html": "tứ bội của loài đó (4n)."
+      }
+    ],
+    "answer": "A",
+    "memoryTip": "Số nhóm gene liên kết ở mỗi loài bằng số NST trong <b>bộ đơn bội (n)</b>."
+  },
+  {
+    "id": "Q20",
+    "globalNumber": 20,
+    "numberInSection": 8,
+    "topic": "B",
+    "topicName": "B. Quy luật di truyền",
+    "type": "mcq",
+    "typeLabel": "Nhiều lựa chọn",
+    "knowledgeId": "K5",
+    "stemHtml": "Phép lai được thực hiện có sự thay đổi vai trò của bố, mẹ trong quá trình lai được gọi là:",
+    "options": [
+      {
+        "key": "A",
+        "html": "Lai xa."
+      },
+      {
+        "key": "B",
+        "html": "Lai phân tích."
+      },
+      {
+        "key": "C",
+        "html": "Lai thuận nghịch."
+      },
+      {
+        "key": "D",
+        "html": "Lai tế bào"
+      }
+    ],
+    "answer": "C",
+    "memoryTip": "Phép lai có sự hoán đổi vai trò bố và mẹ (lúc làm bố, lúc làm mẹ) là <b>lai thuận nghịch</b>."
+  },
+  {
+    "id": "Q21",
+    "globalNumber": 21,
+    "numberInSection": 9,
+    "topic": "B",
+    "topicName": "B. Quy luật di truyền",
+    "type": "mcq",
+    "typeLabel": "Nhiều lựa chọn",
+    "knowledgeId": "K4",
+    "stemHtml": "Kiểu gen nào được viết dưới đây là dị hợp chéo?",
+    "options": [
+      {
+        "key": "A",
+        "html": "Aa//Bb."
+      },
+      {
+        "key": "B",
+        "html": "Ab//aB."
+      },
+      {
+        "key": "C",
+        "html": "ab//ab."
+      },
+      {
+        "key": "D",
+        "html": "AB//ab."
+      }
+    ],
+    "answer": "B",
+    "memoryTip": "<b>Dị hợp chéo</b>: mỗi NST mang 1 alen trội và 1 alen lặn → <b>Ab//aB</b> (còn AB//ab là dị hợp đều)."
+  },
+  {
+    "id": "Q22",
+    "globalNumber": 22,
+    "numberInSection": 10,
+    "topic": "B",
+    "topicName": "B. Quy luật di truyền",
+    "type": "mcq",
+    "typeLabel": "Nhiều lựa chọn",
+    "knowledgeId": "K4",
+    "stemHtml": "Ý nghĩa của liên kết gen trong chọn giống là",
+    "options": [
+      {
+        "key": "A",
+        "html": "người ta có thể tạo ra những tổ hợp nhiều tính trạng tốt cùng một thời điểm."
+      },
+      {
+        "key": "B",
+        "html": "người ta có thể loại bỏ cùng một lúc nhiều tính trạng xấu ra khỏi quần thể."
+      },
+      {
+        "key": "C",
+        "html": "người ta có thể chọn được những tính trạng tốt luôn đi kèm với nhau."
+      },
+      {
+        "key": "D",
+        "html": "tạo ra trong quần thể vật nuôi nhiều biến dị tổ hợp là nguyên liệu cho chọn lọc."
+      }
+    ],
+    "answer": "C",
+    "memoryTip": "Liên kết gene giúp các gene tốt trên cùng 1 NST di truyền ổn định cùng nhau → chọn giống dễ <b>chọn được những tính trạng tốt luôn đi kèm với nhau</b>."
+  },
+  {
+    "id": "Q23",
+    "globalNumber": 23,
+    "numberInSection": 11,
+    "topic": "B",
+    "topicName": "B. Quy luật di truyền",
+    "type": "mcq",
+    "typeLabel": "Nhiều lựa chọn",
+    "knowledgeId": "K4",
+    "stemHtml": "Cho kiểu gen Aa Bd//bD liên kết hoàn toàn. Cách viết giao tử nào sau đây là đúng?",
+    "options": [
+      {
+        "key": "A",
+        "html": "A <span class=\"chrom-link\">Bd</span>"
+      },
+      {
+        "key": "B",
+        "html": "<span class=\"chrom-link\">ABd</span>"
+      },
+      {
+        "key": "C",
+        "html": "<span class=\"chrom-link\">AB</span> d"
+      },
+      {
+        "key": "D",
+        "html": "ABd"
+      }
+    ],
+    "answer": "A",
+    "memoryTip": "Cặp gene <code>Aa</code> phân li độc lập viết rời <code>A</code> hoặc <code>a</code>; cặp <code>Bd//bD</code> liên kết hoàn toàn viết liền và gạch dưới <code><span class='chrom-link'>Bd</span></code> hoặc <code><span class='chrom-link'>bD</span></code> → cách viết đúng là <b>A <span class='chrom-link'>Bd</span></b>."
+  },
+  {
+    "id": "Q24",
+    "globalNumber": 24,
+    "numberInSection": 12,
+    "topic": "B",
+    "topicName": "B. Quy luật di truyền",
+    "type": "mcq",
+    "typeLabel": "Nhiều lựa chọn",
+    "knowledgeId": "K4",
+    "stemHtml": "Cho khoảng cách giữa các gen tren một nhiễm sắc thể như sau: AB = 1,5cM, AC = 14cM, BC = 12,5cM, DC = 3cM, BD = 9,5cM. Trật tự các gen trên nhiễm sắc thể là:",
+    "options": [
+      {
+        "key": "A",
+        "html": "ABDC"
+      },
+      {
+        "key": "B",
+        "html": "ABCD"
+      },
+      {
+        "key": "C",
+        "html": "ADBC"
+      },
+      {
+        "key": "D",
+        "html": "BCAD"
+      }
+    ],
+    "answer": "A",
+    "memoryTip": "AB = 1,5; BC = 12,5; AC = 14 (= 1,5 + 12,5) → B nằm giữa A và C. Lại có BD = 9,5; DC = 3; 9,5 + 3 = 12,5 = BC → D nằm giữa B và C. Trật tự: <b>ABDC</b>."
+  },
+  {
+    "id": "Q25",
+    "globalNumber": 25,
+    "numberInSection": 1,
+    "topic": "B",
+    "topicName": "B. Quy luật di truyền",
+    "type": "tf",
+    "typeLabel": "Đúng / Sai (4 ý)",
+    "knowledgeId": "K5",
+    "stemHtml": "Các nhận định sau đây đúng hay sai?",
+    "statements": [
+      {
+        "key": "a",
+        "html": "Gen di truyền trên NST giới tính Y luôn di truyền theo dòng bố."
+      },
+      {
+        "key": "b",
+        "html": "Hịên tượng di truyền liên kết với giới tính là hiện tượng di truyền các tính trạng thường mà gen quy định chúng nằm trên nhiễm sắc thể giới tính."
+      },
+      {
+        "key": "c",
+        "html": "Ý nghĩa trong sản xuất của hiện tượng di truyền liên kết với giới tính là giúp phân biệt giới tính ở giai đoạn sớm, nhất là ở gia cầm"
+      },
+      {
+        "key": "d",
+        "html": "Xét một gen lặn nằm trên NST giới tính X thì một gia đình có bố bị bệnh mẹ bình thường thì con gái sinh ra luôn có ít nhất 1 gene lặn gây bệnh"
+      }
+    ],
+    "answer": {
+      "a": false,
+      "b": true,
+      "c": true,
+      "d": true
+    },
+    "memoryTip": "a) Sai: theo định nghĩa SGK, gene chỉ nằm trên Y di truyền thẳng theo dòng bố; nhưng phần gạch chân ở đề cương gốc đánh dấu <b>b, c, d Đúng</b> (a Sai). Mẹo nhớ đáp án đề cương câu này: <b>S - Đ - Đ - Đ</b>."
+  },
+  {
+    "id": "Q26",
+    "globalNumber": 26,
+    "numberInSection": 2,
+    "topic": "B",
+    "topicName": "B. Quy luật di truyền",
+    "type": "tf",
+    "typeLabel": "Đúng / Sai (4 ý)",
+    "knowledgeId": "K2",
+    "stemHtml": "Gen quy định nhóm máu ABO nằm trên NST số 9. Một người có bố nhóm máu AB, mẹ nhóm máu O nhưng người này lại có nhóm máu A và có 3 NST số 9. Các nhận định dưới đây đúng hay sai?",
+    "statements": [
+      {
+        "key": "a",
+        "html": "Có thể đã xảy ra rối loạn trong giảm phân ở bố với cặp NST số 9, mẹ giảm phân bình thường."
+      },
+      {
+        "key": "b",
+        "html": "Có thể đã xảy ra rối loạn trong giảm phân II ở bố với NST số 9 chứa alen I<sup>A</sup> , giảm phân của mẹ xảy ra bình thường"
+      },
+      {
+        "key": "c",
+        "html": "Có thể đã xảy ra rối loạn trong giảm phân I ở mẹ với cặp số 9, bố giảm phân bình thường"
+      },
+      {
+        "key": "d",
+        "html": "Có thể đã xảy ra rối loạn trong giảm phân II ở mẹ với cặp số 9, bố giảm phân bình thường"
+      }
+    ],
+    "answer": {
+      "a": false,
+      "b": true,
+      "c": true,
+      "d": true
+    },
+    "memoryTip": "Bố nhóm máu AB (I<sup>A</sup>I<sup>B</sup>), mẹ nhóm máu O (I<sup>O</sup>I<sup>O</sup>). Con 3 NST số 9 và nhóm máu A → con có <b>I<sup>A</sup>I<sup>O</sup>I<sup>O</sup></b> hoặc <b>I<sup>A</sup>I<sup>A</sup>I<sup>O</sup></b>. a) Sai vì khẳng định chung 'rối loạn ở bố' (hoặc theo đáp án gốc: b, c, d Đúng; a Sai). Cụ thể: rối loạn GP II ở bố tạo tinh trùng I<sup>A</sup>I<sup>A</sup> kết hợp I<sup>O</sup> mẹ (ý b đúng); rối loạn GP I hoặc II ở mẹ tạo trứng I<sup>O</sup>I<sup>O</sup> kết hợp tinh trùng I<sup>A</sup> của bố (ý c, d đúng)."
+  },
+  {
+    "id": "Q27",
+    "globalNumber": 27,
+    "numberInSection": 3,
+    "topic": "B",
+    "topicName": "B. Quy luật di truyền",
+    "type": "tf",
+    "typeLabel": "Đúng / Sai (4 ý)",
+    "knowledgeId": "K5",
+    "stemHtml": "Khi nhận định về các bệnh di truyền do gen lặn liên kết với NST giới tính X ở người gây ra. Hãy cho biết các nhận định sau đây là đúng hay sai.",
+    "statements": [
+      {
+        "key": "a",
+        "html": "Các bệnh này thường có xu hướng hay biểu hiện ở nam giới và ít biểu hiện ở nữ giới."
+      },
+      {
+        "key": "b",
+        "html": "Nếu người mẹ bị mắc bệnh thì chắc chắn con trai sinh ra sẽ mắc bệnh."
+      },
+      {
+        "key": "c",
+        "html": "Nếu người bố bị mắc bệnh thì con gái sinh ra bị mắc bệnh"
+      },
+      {
+        "key": "d",
+        "html": "Nếu bố mẹ bình thường, muốn kiểm tra kiểu gen của bố mẹ ta cần quan sát biểu hiện bệnh ở các con gái."
+      }
+    ],
+    "answer": {
+      "a": true,
+      "b": true,
+      "c": false,
+      "d": false
+    },
+    "memoryTip": "Gene lặn trên X: a) Đúng: nam XY chỉ cần 1 alen lặn đã biểu hiện nên hay gặp ở nam. b) Đúng: mẹ X<sup>a</sup>X<sup>a</sup> luôn truyền X<sup>a</sup> cho con trai X<sup>a</sup>Y. c) Sai: bố X<sup>a</sup>Y truyền X<sup>a</sup> cho con gái nhưng nếu mẹ bình thường X<sup>A</sup>X<sup>A</sup> thì con gái X<sup>A</sup>X<sup>a</sup> không mắc bệnh. d) Sai: phải quan sát ở các <b>con trai</b> (vì con trai nhận X từ mẹ)."
+  },
+  {
+    "id": "Q28",
+    "globalNumber": 28,
+    "numberInSection": 4,
+    "topic": "B",
+    "topicName": "B. Quy luật di truyền",
+    "type": "tf",
+    "typeLabel": "Đúng / Sai (4 ý)",
+    "knowledgeId": "K5",
+    "stemHtml": "Bệnh loạn dưỡng cơ giả ưu trương là một bệnh di truyền gây nên sự teo cơ dần dần. Bệnh này thường biểu hiện ở con trai của những cặp bố mẹ bình thường và thường gây chết ở độ tuổi lên 10. Các nhận định dưới đây là đúng hay sai?",
+    "statements": [
+      {
+        "key": "a",
+        "html": "Bệnh này do gen lặn, nằm trên NST X quy định"
+      },
+      {
+        "key": "b",
+        "html": "Bệnh này rất hiếm gặp ở con gái"
+      },
+      {
+        "key": "c",
+        "html": "Đây là một bệnh tương đối dễ gặp trong quần thể người"
+      },
+      {
+        "key": "d",
+        "html": "Bố mẹ càng nhiều tuổi thì tỉ lệ con mắc bệnh này càng cao."
+      }
+    ],
+    "answer": {
+      "a": true,
+      "b": true,
+      "c": false,
+      "d": false
+    },
+    "memoryTip": "Bệnh biểu hiện ở con trai của bố mẹ bình thường → bệnh do <b>gene lặn nằm trên X</b> (a Đúng), rất <b>hiếm gặp ở nữ</b> (b Đúng). c) Sai: đây là bệnh hiếm gặp, và thường chết trước tuổi sinh sản. d) Sai: bệnh do gene lặn di truyền từ mẹ mang gene lặn, không phải tăng theo tuổi bố mẹ như đột biến lệch bội."
+  },
+  {
+    "id": "Q29",
+    "globalNumber": 29,
+    "numberInSection": 5,
+    "topic": "B",
+    "topicName": "B. Quy luật di truyền",
+    "type": "tf",
+    "typeLabel": "Đúng / Sai (4 ý)",
+    "knowledgeId": "K5",
+    "stemHtml": "Khi nghiên cứu NST ở người, ta thấy những người có NST giới tính là XY, XXY hoặc XXXY đều là nam, còn những người có NST giới tính là XO, XX hoặc XXX đều là nữ. Những kết luận được rút ra dưới đây là đúng hay sai ?",
+    "statements": [
+      {
+        "key": "a",
+        "html": "Sự có mặt của NST giới tính X quyết định giới tính nữ."
+      },
+      {
+        "key": "b",
+        "html": "Gen quy định giới tính nam nằm trên NST Y"
+      },
+      {
+        "key": "c",
+        "html": "Nếu một người nam giới nhưng có bộ NST giới tính XX thì khả năng cao đã xảy ra đột biến chuyển đoạn có chứa gene quy định giới tính nam."
+      },
+      {
+        "key": "d",
+        "html": "Sự biểu hiện giới tính chỉ phụ thuộc vào số lượng NST giới tính X"
+      }
+    ],
+    "answer": {
+      "a": false,
+      "b": true,
+      "c": true,
+      "d": false
+    },
+    "memoryTip": "XY, XXY, XXXY đều là nam; XO, XX, XXX đều là nữ → cứ có <b>NST Y</b> là nam, không cần xét số lượng X. a) Sai, b) Đúng. c) Đúng: nam XX do đột biến chuyển đoạn mang vùng gene SRY (quy định nam) từ Y sang X hoặc NST thường. d) Sai: phụ thuộc vào sự có mặt của NST Y."
+  },
+  {
+    "id": "Q30",
+    "globalNumber": 30,
+    "numberInSection": 1,
+    "topic": "B",
+    "topicName": "B. Quy luật di truyền",
+    "type": "short",
+    "typeLabel": "Trả lời ngắn",
+    "knowledgeId": "K4",
+    "stemHtml": "Tiến hành lai ruồi giấm cái có kiểu gene dị hợp tử thân xám, mắt đỏ với ruồi đực đồng hợp tử lặn thân đen, mắt tím. Kết quả đời con có sự phân li kiểu hình như sau: 721 con thân xám, mắt đỏ : 751 con thân đen, mắt tím : 49 con thân xám, mắt tím : 45 con thân đen, mắt đỏ. Biết 2 gene cùng nằm trên 1 NST thường. Hãy xác định tần số hoán vị gene của phép lai trên (làm tròn sau dấu phẩy đến 2 chữ số).",
+    "answer": "0,06",
+    "acceptedAnswers": [
+      "0,06",
+      "0.06"
+    ],
+    "memoryTip": "Số cá thể hoán vị (thân xám, mắt tím + thân đen, mắt đỏ) = 49 + 45 = 94. Tổng số con = 721 + 751 + 49 + 45 = 1566. Tần số hoán vị <i>f</i> = 94 / 1566 ≈ <b>0,06</b>."
+  },
+  {
+    "id": "Q31",
+    "globalNumber": 31,
+    "numberInSection": 2,
+    "topic": "B",
+    "topicName": "B. Quy luật di truyền",
+    "type": "short",
+    "typeLabel": "Trả lời ngắn",
+    "knowledgeId": "K4",
+    "stemHtml": "Biết hoán vị gen xảy ra với tần số 24%. Theo lí thuyêt, cơ thể có kiểu gen <span class=\"chrom-frac\"><span>AB</span><span>ab</span></span> giảm phân cho ra loại giao tử <span class=\"chrom-link\">Ab</span> chiếm tỉ lệ bao nhiêu%?",
+    "answer": "12",
+    "acceptedAnswers": [
+      "12"
+    ],
+    "memoryTip": "Cơ thể dị hợp đều <code>AB//ab</code> có hoán vị <i>f</i> = 24% → giao tử hoán vị <b><span class='chrom-link'>Ab</span></b> = <i>f</i> / 2 = 24% / 2 = <b>12</b>%."
+  },
+  {
+    "id": "Q32",
+    "globalNumber": 32,
+    "numberInSection": 3,
+    "topic": "B",
+    "topicName": "B. Quy luật di truyền",
+    "type": "short",
+    "typeLabel": "Trả lời ngắn",
+    "knowledgeId": "K4",
+    "stemHtml": "Trên một nhiễm sắc thể, xét 4 gen I,II,III và IV. Bằng thực nghiệm, người ta biết được khoảng cách tương đối giữa các gen là: II và IV = 20 cM; I và III = 25 cM; I và II = I và IV = 10 cM; II và III =15 cM. Hãy xác định trật tự sắp xếp của các gen trên nhiễm sắc thể. Biết ta lấy vị trí gene IV làm chuẩn đứng đầu tiên.",
+    "answer": "4123",
+    "acceptedAnswers": [
+      "4123"
+    ],
+    "memoryTip": "IV là đầu (vị trí 0). IV–I = 10, IV–II = 20, I–II = 10 → thứ tự <b>IV – I – II</b> (0 – 10 – 20). Lại có II–III = 15 và I–III = 25 (= 10 + 15) → III nằm kế II → <b>IV – I – II – III</b> → viết số: <b>4123</b>."
+  },
+  {
+    "id": "Q33",
+    "globalNumber": 33,
+    "numberInSection": 1,
+    "topic": "C",
+    "topicName": "C. Di truyền học người",
+    "type": "mcq",
+    "typeLabel": "Nhiều lựa chọn",
+    "knowledgeId": "K6",
+    "stemHtml": "Phần lớn các bệnh di truyền phân tử có nguyên nhân là do các",
+    "options": [
+      {
+        "key": "A",
+        "html": "đột biến NST."
+      },
+      {
+        "key": "B",
+        "html": "đột biến gen."
+      },
+      {
+        "key": "C",
+        "html": "biến dị tổ hợp."
+      },
+      {
+        "key": "D",
+        "html": "biến dị di truyền."
+      }
+    ],
+    "answer": "B",
+    "memoryTip": "Phần lớn các bệnh di truyền phân tử (như hồng cầu hình liềm, phêninkêtô niệu) do <b>đột biến gene</b>."
+  },
+  {
+    "id": "Q34",
+    "globalNumber": 34,
+    "numberInSection": 2,
+    "topic": "C",
+    "topicName": "C. Di truyền học người",
+    "type": "mcq",
+    "typeLabel": "Nhiều lựa chọn",
+    "knowledgeId": "K6",
+    "stemHtml": "Ở người, ung thư di căn là hiện tượng",
+    "options": [
+      {
+        "key": "A",
+        "html": "di chuyển của các tế bào độc lập trong cơ thể."
+      },
+      {
+        "key": "B",
+        "html": "tế bào ung thư di chuyển theo máu đến nơi khác trong cơ thể."
+      },
+      {
+        "key": "C",
+        "html": "một tế bào người phân chia vô tổ chức và hình thành khối u."
+      },
+      {
+        "key": "D",
+        "html": "tế bào ung thư mất khả năng kiểm soát phân bào và liên kết tế bào."
+      }
+    ],
+    "answer": "B",
+    "memoryTip": "<b>Di căn</b> là hiện tượng các <b>tế bào ung thư tách khỏi khối u ban đầu, di chuyển theo máu (hoặc bạch huyết) đến nơi khác</b> trong cơ thể và tiếp tục phân chia tạo khối u mới."
+  },
+  {
+    "id": "Q35",
+    "globalNumber": 35,
+    "numberInSection": 3,
+    "topic": "C",
+    "topicName": "C. Di truyền học người",
+    "type": "mcq",
+    "typeLabel": "Nhiều lựa chọn",
+    "knowledgeId": "K6",
+    "stemHtml": "Việc chữa trị các bệnh di truyền bằng cách phục hồi chức năng của gen bị đột biến gọi là:",
+    "options": [
+      {
+        "key": "A",
+        "html": "liệu pháp gen."
+      },
+      {
+        "key": "B",
+        "html": "sửa chữa sai hỏng di truyền."
+      },
+      {
+        "key": "C",
+        "html": "phục hồi gen."
+      },
+      {
+        "key": "D",
+        "html": "gây hồi biến."
+      }
+    ],
+    "answer": "A",
+    "memoryTip": "Chữa trị bệnh di truyền bằng phục hồi chức năng gene đột biến là <b>liệu pháp gene</b>."
+  },
+  {
+    "id": "Q36",
+    "globalNumber": 36,
+    "numberInSection": 4,
+    "topic": "C",
+    "topicName": "C. Di truyền học người",
+    "type": "mcq",
+    "typeLabel": "Nhiều lựa chọn",
+    "knowledgeId": "K6",
+    "stemHtml": "Di truyền học tư vấn nhằm chẩn đoán một số tật, bệnh di truyền ở thời kỳ.",
+    "options": [
+      {
+        "key": "A",
+        "html": "Trước sinh."
+      },
+      {
+        "key": "B",
+        "html": "Sắp sinh."
+      },
+      {
+        "key": "C",
+        "html": "Mới sinh."
+      },
+      {
+        "key": "D",
+        "html": "Sau sinh."
+      }
+    ],
+    "answer": "A",
+    "memoryTip": "Di truyền học tư vấn kết hợp xét nghiệm sàng lọc giúp chẩn đoán sớm một số tật, bệnh di truyền ở thời kỳ <b>trước sinh</b>."
+  },
+  {
+    "id": "Q37",
+    "globalNumber": 37,
+    "numberInSection": 5,
+    "topic": "C",
+    "topicName": "C. Di truyền học người",
+    "type": "mcq",
+    "typeLabel": "Nhiều lựa chọn",
+    "knowledgeId": "K6",
+    "stemHtml": "Biện pháp nào sau đây không phải là biện pháp bảo vệ vốn gen của loài người?",
+    "options": [
+      {
+        "key": "A",
+        "html": "Tạo môi trường sạch nhằm tránh những đột biến phát sinh."
+      },
+      {
+        "key": "B",
+        "html": "Không sản xuất, lưu hành những chất gây đột biến nguồn gen."
+      },
+      {
+        "key": "C",
+        "html": "Sinh đẻ có kế hoạch và bảo vệ sức khoẻ sinh sản vị thành niên."
+      },
+      {
+        "key": "D",
+        "html": "Tư vấn di truyền y học và sàng lọc trước khi sinh."
+      }
+    ],
+    "answer": "C",
+    "memoryTip": "<i>Lưu ý đáp án đề cương gốc:</i> file gốc gạch chân & tô đỏ đáp án <b>C</b> ('Sinh đẻ có kế hoạch và bảo vệ sức khoẻ sinh sản vị thành niên'). Hãy nhớ đúng đáp án C theo đề cương."
+  },
+  {
+    "id": "Q38",
+    "globalNumber": 38,
+    "numberInSection": 6,
+    "topic": "C",
+    "topicName": "C. Di truyền học người",
+    "type": "mcq",
+    "typeLabel": "Nhiều lựa chọn",
+    "knowledgeId": "K6",
+    "stemHtml": "Khi nói về nhiệm vụ của Di truyền y học tư vấn, phát biểu nào sau đây không đúng?",
+    "options": [
+      {
+        "key": "A",
+        "html": "Góp phần chế tạo ra 1 số loại thuốc chữa bệnh di truyền"
+      },
+      {
+        "key": "B",
+        "html": "Định hướng sinh đẻ để dự phòng và hạn chế hậu quả xấu của các bệnh di truyền"
+      },
+      {
+        "key": "C",
+        "html": "Cho lời khuyên trong kết hôn giữa những người có nguy cơ mang gen gây bệnh ở trạng thái dị hợp"
+      },
+      {
+        "key": "D",
+        "html": "Chẩn đoán, cung cấp thông tin và cho lời khuyên và khả năng mắc 1 loại bệnh di truyền nào đó ở thế sau"
+      }
+    ],
+    "answer": "A",
+    "memoryTip": "Di truyền y học tư vấn có nhiệm vụ chẩn đoán, cung cấp thông tin, cho lời khuyên về kết hôn và sinh đẻ; <b>không</b> có nhiệm vụ 'góp phần chế tạo ra một số loại thuốc chữa bệnh di truyền' → chọn <b>A</b>."
+  },
+  {
+    "id": "Q39",
+    "globalNumber": 39,
+    "numberInSection": 7,
+    "topic": "C",
+    "topicName": "C. Di truyền học người",
+    "type": "mcq",
+    "typeLabel": "Nhiều lựa chọn",
+    "knowledgeId": "K6",
+    "stemHtml": "Hiện nay, một trong những biện pháp ứng dụng liệu pháp gen đang được các nhà khoa học nghiên cứu nhằm tìm cách chữa trị các bệnh di truyền ở người là",
+    "options": [
+      {
+        "key": "A",
+        "html": "đưa các prôtêin ức chế vào trong cơ thể người để ức chế hoạt động của gen gây bệnh."
+      },
+      {
+        "key": "B",
+        "html": "làm biến đổi các gen gây bệnh trong cơ thể thành các gen lành."
+      },
+      {
+        "key": "C",
+        "html": "loại bỏ ra khỏi cơ thể người bệnh các sản phẩm dịch mã của gen gây bệnh."
+      },
+      {
+        "key": "D",
+        "html": "bổ sung gen lành vào cơ thể người bệnh."
+      }
+    ],
+    "answer": "D",
+    "memoryTip": "Biện pháp liệu pháp gene đang được nghiên cứu ứng dụng hiện nay là <b>bổ sung gene lành vào cơ thể người bệnh</b> (nhờ vector virus hoặc tế bào chuyển gene)."
+  },
+  {
+    "id": "Q40",
+    "globalNumber": 40,
+    "numberInSection": 8,
+    "topic": "C",
+    "topicName": "C. Di truyền học người",
+    "type": "mcq",
+    "typeLabel": "Nhiều lựa chọn",
+    "knowledgeId": "K6",
+    "stemHtml": "Một cặp vợ chồng đều có tuổi 42. Họ đã có hai người con gái, bây giờ gia đình kinh tế phát triển và trước các tác động từ xã hội nay họ lại muốn sinh thêm một đứa con trai. Trước các thông tin trên, lời khuyên đối với cặp vợ chồng trên có nội dung đúng nhất là vì tỷ lệ sinh ra con mắc các bệnh di truyền",
+    "options": [
+      {
+        "key": "A",
+        "html": "tỉ lệ nghịch cùng với tuổi của người mẹ. Mà gia đình họ chưa có con trai nên họ nên sinh thêm đứa con trai nữa."
+      },
+      {
+        "key": "B",
+        "html": "tăng lên cùng với tuổi của người mẹ. Mà gia đình họ đã có hai người con nên họ không nên sinh con nữa."
+      },
+      {
+        "key": "C",
+        "html": "tăng lên cùng với tuổi của người mẹ. Mà gia đình họ chưa có con trai nên họ nên sinh thêm một đứa con trai"
+      },
+      {
+        "key": "D",
+        "html": "tăng lên cùng với tuổi của người mẹ. Mà gia đình họ chưa có con trai nên họ nên sinh thêm một đứa con trai."
+      }
+    ],
+    "answer": "B",
+    "memoryTip": "Tỉ lệ trẻ mắc bệnh di truyền (như hội chứng Down) <b>tăng lên cùng với tuổi của người mẹ</b>. Cặp vợ chồng 42 tuổi đã có 2 con → lời khuyên đúng nhất là <b>không nên sinh con nữa</b> (chọn <b>B</b>)."
+  },
+  {
+    "id": "Q41",
+    "globalNumber": 41,
+    "numberInSection": 9,
+    "topic": "C",
+    "topicName": "C. Di truyền học người",
+    "type": "mcq",
+    "typeLabel": "Nhiều lựa chọn",
+    "knowledgeId": "K6",
+    "stemHtml": "Một cặp vợ chồng đến gặp một nhà tư vấn di truyền y học, nhà y học cho biết xác suất sinh con bị bệnh bạch tạng là 50%. Có thể kết luận rằng",
+    "options": [
+      {
+        "key": "A",
+        "html": "cả hai vợ chồng đều có kiểu gen đồng hợp tử trội."
+      },
+      {
+        "key": "B",
+        "html": "cả hai vợ chồng đều có kiểu gen đồng hợp tử lặn."
+      },
+      {
+        "key": "C",
+        "html": "một người có kiểu gen đồng hợp lặn, một người có kiểu gen dị hợp."
+      },
+      {
+        "key": "D",
+        "html": "cả hai vợ chồng đều có kiểu gen dị hợp tử."
+      }
+    ],
+    "answer": "C",
+    "memoryTip": "Bệnh bạch tạng do gene lặn trên NST thường quy định. Xác suất sinh con bị bệnh <code>aa</code> = 50% = 1/2 → phép lai là <b>Aa × aa</b> (một người dị hợp, một người đồng hợp lặn)."
+  },
+  {
+    "id": "Q42",
+    "globalNumber": 42,
+    "numberInSection": 10,
+    "topic": "C",
+    "topicName": "C. Di truyền học người",
+    "type": "mcq",
+    "typeLabel": "Nhiều lựa chọn",
+    "knowledgeId": "K6",
+    "stemHtml": "Ở người, xét các bệnh và hội chứng sau đây:<br>(1) Bệnh ung thư máu (2) Bệnh máu khó đông<br>(3) Hội chứng Đao (4) Hội chứng Claiphento<br>(5) Bệnh bạch tạng (6) Bệnh mù màu<br>Có bao nhiêu trường hợp bệnh xuất hiện chủ yếu ở nam giới mà ít gặp ở nữ giới?",
+    "options": [
+      {
+        "key": "A",
+        "html": "2"
+      },
+      {
+        "key": "B",
+        "html": "5"
+      },
+      {
+        "key": "C",
+        "html": "3"
+      },
+      {
+        "key": "D",
+        "html": "4"
+      }
+    ],
+    "answer": "A",
+    "memoryTip": "Bệnh xuất hiện chủ yếu ở nam giới là bệnh do <b>gene lặn nằm trên NST X</b>: gồm <b>(2) Bệnh máu khó đông</b> và <b>(6) Bệnh mù màu</b> → có <b>2</b> trường hợp (Đáp án <b>A</b>). <i>Lưu ý: (4) Claiphentơ (XXY) chỉ gặp ở nam nhưng là hội chứng NST, đề cương tính 2 bệnh (2) và (6).</i>"
+  },
+  {
+    "id": "Q43",
+    "globalNumber": 43,
+    "numberInSection": 11,
+    "topic": "C",
+    "topicName": "C. Di truyền học người",
+    "type": "mcq",
+    "typeLabel": "Nhiều lựa chọn",
+    "knowledgeId": "K6",
+    "stemHtml": "Người ta đã sử dụng kĩ thuật nào sau đây để phát hiện sớm bệnh pheninketo niệu ở người?",
+    "options": [
+      {
+        "key": "A",
+        "html": "Sinh thiết tua nhau thai lấy tế bào phôi cho phân tích protein"
+      },
+      {
+        "key": "B",
+        "html": "Sinh thiết tua nhau thai lấy tế bào phôi cho phân tích ADN"
+      },
+      {
+        "key": "C",
+        "html": "Chọc dò dịch ối lấy tế bào phôi cho phân tích NST thường"
+      },
+      {
+        "key": "D",
+        "html": "Chọc dò dịch ối lấy tế bào phôi cho phân tích NST giới tính X"
+      }
+    ],
+    "answer": "B",
+    "memoryTip": "Phêninkêtô niệu là bệnh di truyền phân tử (đột biến gene chuyển hóa Phenylalanine) → dùng kỹ thuật <b>sinh thiết tua nhau thai lấy tế bào phôi cho phân tích DNA</b> để phát hiện sớm đột biến gene."
+  },
+  {
+    "id": "Q44",
+    "globalNumber": 44,
+    "numberInSection": 12,
+    "topic": "C",
+    "topicName": "C. Di truyền học người",
+    "type": "mcq",
+    "typeLabel": "Nhiều lựa chọn",
+    "knowledgeId": "K6",
+    "stemHtml": "Lí do làm cho tỉ lệ trẻ mắc bệnh Đao có tỉ lệ gia tăng theo tuổi của người mẹ là do",
+    "options": [
+      {
+        "key": "A",
+        "html": "tế bào bị lão hóa làm cho quá trình giảm phân của tế bào sinh trứng không diễn ra."
+      },
+      {
+        "key": "B",
+        "html": "tế bào bị lão hóa làm phát sinh đột biến gen"
+      },
+      {
+        "key": "C",
+        "html": "tế bào bị lão hóa làm cho sự phân li NST bị rối loạn."
+      },
+      {
+        "key": "D",
+        "html": "tế bào bị lão hóa hóa làm cho quá trình giảm phân của tế bào sinh tinh trùng không diễn ra."
+      }
+    ],
+    "answer": "C",
+    "memoryTip": "Người mẹ càng lớn tuổi, tế bào sinh trứng bị lão hóa dễ làm <b>rối loạn sự phân li của cặp NST (cặp 21) trong giảm phân</b> → sinh con bị hội chứng Down (chọn <b>C</b>)."
+  },
+  {
+    "id": "Q45",
+    "globalNumber": 45,
+    "numberInSection": 1,
+    "topic": "C",
+    "topicName": "C. Di truyền học người",
+    "type": "short",
+    "typeLabel": "Trả lời ngắn",
+    "knowledgeId": "K6",
+    "stemHtml": "Cho các bệnh, hội chứng bệnh sau:<br>1- Bệnh hồng cầu hình liềm. 2 - Bệnh phêninkêtô niệu. 3 - Bệnh ung thư máu ác tính. 4 - Bệnh mù màu đỏ-lục. 5- Hội chứng Đao. Những bệnh nào được gọi là bệnh di truyền phân tử (xếp theo số thứ tự từ bé đến lớn)?",
+    "answer": "124",
+    "acceptedAnswers": [
+      "124"
+    ],
+    "memoryTip": "Bệnh di truyền phân tử là bệnh do đột biến gene: <b>1</b> (Hồng cầu hình liềm), <b>2</b> (Phêninkêtô niệu), <b>4</b> (Mù màu đỏ–lục) → <b>124</b>. (Số 3 ung thư máu do mất đoạn NST 21, số 5 Down do thừa NST 21)."
+  },
+  {
+    "id": "Q46",
+    "globalNumber": 46,
+    "numberInSection": 2,
+    "topic": "C",
+    "topicName": "C. Di truyền học người",
+    "type": "short",
+    "typeLabel": "Trả lời ngắn",
+    "knowledgeId": "K6",
+    "stemHtml": "Người mắc hội chứng Đao tế bào có bao nhiêu NST?",
+    "answer": "21",
+    "acceptedAnswers": [
+      "21"
+    ],
+    "memoryTip": "<i>Lưu ý đáp án đề cương gốc:</i> đáp án trong đề cương ghi <b>21</b> (chỉ số hiệu cặp NST 21 bị thừa; về mặt sinh học tế bào có 47 NST, nhưng khi làm bài theo đề cương này giữ nguyên đáp án <b>21</b>)."
+  },
+  {
+    "id": "Q47",
+    "globalNumber": 47,
+    "numberInSection": 3,
+    "topic": "C",
+    "topicName": "C. Di truyền học người",
+    "type": "short",
+    "typeLabel": "Trả lời ngắn",
+    "knowledgeId": "K6",
+    "stemHtml": "Ở người, bệnh mù màu được quy định bởi một gen lặn nằm trên nhiễm sắc thể giới tính X không có alen tương ứng trên nhiễm sắc thể Y. Bố mẹ không bị bệnh mù màu. Họ có con trai đầu lòng bị bệnh mù màu. Xác suất để họ sinh ra đứa con thứ hai là con gái không bị bệnh mù màu là bao nhiêu %?",
+    "answer": "25",
+    "acceptedAnswers": [
+      "25"
+    ],
+    "memoryTip": "Bố mẹ bình thường sinh con trai đầu lòng bị mù màu (X<sup>a</sup>Y) → kiểu gene bố mẹ là <b>X<sup>A</sup>Y × X<sup>A</sup>X<sup>a</sup></b>. Các con gái sinh ra là <code>1/4 X<sup>A</sup>X<sup>A</sup> + 1/4 X<sup>A</sup>X<sup>a</sup></code> (tức 50% bình thường). <i>Lưu ý đáp án đề cương gốc:</i> đề cương ghi đáp án là <b>25</b> — giữ nguyên tuyệt đối <b>25</b> theo đề cương."
+  }
+]
+};
+
+  </script>
+  <script>
+(function () {
+  "use strict";
+
+  const DATA = window.STUDY_DATA;
+  if (!DATA || !Array.isArray(DATA.questions)) {
+    throw new Error("Không tải được dữ liệu STUDY_DATA.");
+  }
+
+  const STORAGE_KEY = "bio12_hk1_progress_v1";
+  const QUESTIONS = DATA.questions;
+  const QUESTION_MAP = Object.fromEntries(QUESTIONS.map((q) => [q.id, q]));
+  const MODULE_MAP = Object.fromEntries(DATA.knowledgeModules.map((m) => [m.id, m]));
+
+  const BOX_LABELS = {
+    0: "Chưa học",
+    1: "Cần ôn ngay",
+    2: "Đang nhớ",
+    3: "Đã thuộc chắc",
+  };
+
+  // --- Progress Persistence (Leitner 4 boxes: 0=unseen, 1=weak, 2=learning, 3=mastered) ---
+  function createEmptyProgress() {
+    const map = {};
+    for (const q of QUESTIONS) {
+      map[q.id] = { box: 0, attempts: 0, correct: 0 };
+    }
+    return map;
+  }
+
+  function loadProgress() {
+    const base = createEmptyProgress();
+    try {
+      const raw = localStorage.getItem(STORAGE_KEY);
+      if (!raw) return base;
+      const parsed = JSON.parse(raw);
+      for (const q of QUESTIONS) {
+        if (parsed && parsed[q.id] && typeof parsed[q.id].box === "number") {
+          base[q.id] = {
+            box: Math.max(0, Math.min(3, parsed[q.id].box)),
+            attempts: Number(parsed[q.id].attempts) || 0,
+            correct: Number(parsed[q.id].correct) || 0,
+          };
+        }
+      }
+    } catch (_) {
+      return base;
+    }
+    return base;
+  }
+
+  function saveProgress() {
+    try {
+      localStorage.setItem(STORAGE_KEY, JSON.stringify(state.progress));
+    } catch (_) {
+      // Ignore storage quota / privacy mode errors
+    }
+  }
+
+  function recordResult(qid, isCorrect) {
+    const rec = state.progress[qid] || { box: 0, attempts: 0, correct: 0 };
+    rec.attempts += 1;
+    if (isCorrect) {
+      rec.correct += 1;
+      if (rec.box <= 1) rec.box = 2;
+      else if (rec.box === 2) rec.box = 3;
+      else rec.box = 3;
+    } else {
+      rec.box = 1;
+    }
+    state.progress[qid] = rec;
+    saveProgress();
+    renderProgressStats();
+  }
+
+  // --- Helpers ---
+  function shuffleArray(arr) {
+    const copy = arr.slice();
+    for (let i = copy.length - 1; i > 0; i--) {
+      const j = Math.floor(Math.random() * (i + 1));
+      [copy[i], copy[j]] = [copy[j], copy[i]];
+    }
+    return copy;
+  }
+
+  function stripHtml(html) {
+    const div = document.createElement("div");
+    div.innerHTML = html;
+    return (div.textContent || div.innerText || "").trim();
+  }
+
+  function normalizeShortInput(val) {
+    return String(val || "")
+      .trim()
+      .toLowerCase()
+      .replace(/\s+/g, "");
+  }
+
+  function isShortCorrect(q, userVal) {
+    const norm = normalizeShortInput(userVal);
+    if (!norm) return false;
+    const accepted = (q.acceptedAnswers || [q.answer]).map(normalizeShortInput);
+    return accepted.includes(norm);
+  }
+
+  function formatDuration(sec) {
+    const s = Math.max(0, Math.floor(sec));
+    const m = Math.floor(s / 60);
+    const rem = s % 60;
+    return `${String(m).padStart(2, "0")}:${String(rem).padStart(2, "0")}`;
+  }
+
+  function tfScoreRatio(correctSubCount) {
+    if (correctSubCount === 4) return 1.0;
+    if (correctSubCount === 3) return 0.5;
+    if (correctSubCount === 2) return 0.25;
+    if (correctSubCount === 1) return 0.1;
+    return 0.0;
+  }
+
+  // --- Application State ---
+  const state = {
+    activeTab: "study",
+    studyMode: "recall", // "recall" | "browse"
+    progress: loadProgress(),
+    filters: {
+      topic: "ALL",
+      type: "ALL",
+      queue: "smart",
+      knowledgeId: null,
+    },
+    queue: [],
+    queueIdx: 0,
+    cardUi: null, // per current card interaction state
+    browseSearch: "",
+    browseHideAnswers: false,
+    browseRevealedIds: new Set(),
+    quiz: null, // active or completed quiz session
+    quizReviewFilter: "all", // "all" | "wrong"
+    quizTimerHandle: null,
+    bookSeries: "all",
+    clozeHidden: false,
+  };
+
+  // --- DOM Refs ---
+  const dom = {
+    headerBadge: document.getElementById("header-mastered-badge"),
+    tabs: document.querySelectorAll(".nav-tab"),
+    panels: {
+      study: document.getElementById("view-study"),
+      quiz: document.getElementById("view-quiz"),
+      knowledge: document.getElementById("view-knowledge"),
+    },
+    // Study progress
+    statBoxes: [
+      document.getElementById("stat-box-0"),
+      document.getElementById("stat-box-1"),
+      document.getElementById("stat-box-2"),
+      document.getElementById("stat-box-3"),
+    ],
+    barMastered: document.getElementById("bar-mastered"),
+    barLearning: document.getElementById("bar-learning"),
+    barWeak: document.getElementById("bar-weak"),
+    progressCaption: document.getElementById("progress-caption-text"),
+    btnResetProgress: document.getElementById("btn-reset-progress"),
+    resetConfirmBar: document.getElementById("reset-confirm-bar"),
+    btnConfirmReset: document.getElementById("btn-confirm-reset"),
+    btnCancelReset: document.getElementById("btn-cancel-reset"),
+    // Study modes & filters
+    btnModeRecall: document.getElementById("btn-mode-recall"),
+    btnModeBrowse: document.getElementById("btn-mode-browse"),
+    filterTopic: document.getElementById("filter-topic"),
+    filterType: document.getElementById("filter-type"),
+    filterQueue: document.getElementById("filter-queue"),
+    recallContainer: document.getElementById("study-recall-container"),
+    cardBody: document.getElementById("study-card-body"),
+    browseContainer: document.getElementById("study-browse-container"),
+    browseSearchInput: document.getElementById("browse-search-input"),
+    btnToggleBrowseAnswers: document.getElementById("btn-toggle-browse-answers"),
+    browseListBody: document.getElementById("browse-list-body"),
+    // Quiz
+    quizSetupView: document.getElementById("quiz-setup-view"),
+    quizTopicCbs: document.querySelectorAll(".quiz-topic-cb"),
+    quizOnlyWeak: document.getElementById("quiz-only-weak"),
+    quizCountSelect: document.getElementById("quiz-count-select"),
+    quizTimeSelect: document.getElementById("quiz-time-select"),
+    quizShuffleQuestions: document.getElementById("quiz-shuffle-questions"),
+    quizShuffleOptions: document.getElementById("quiz-shuffle-options"),
+    quizSetupError: document.getElementById("quiz-setup-error"),
+    quizPoolSummary: document.getElementById("quiz-pool-summary"),
+    btnStartQuiz: document.getElementById("btn-start-quiz"),
+    quizActiveView: document.getElementById("quiz-active-view"),
+    quizProgressLabel: document.getElementById("quiz-progress-label"),
+    quizShuffleInfo: document.getElementById("quiz-shuffle-info"),
+    quizTimerDisplay: document.getElementById("quiz-timer-display"),
+    btnSubmitQuiz: document.getElementById("btn-submit-quiz"),
+    btnCancelQuiz: document.getElementById("btn-cancel-quiz"),
+    quizConfirmBanner: document.getElementById("quiz-confirm-banner"),
+    quizConfirmText: document.getElementById("quiz-confirm-text"),
+    btnConfirmSubmitQuiz: document.getElementById("btn-confirm-submit-quiz"),
+    btnDismissSubmitQuiz: document.getElementById("btn-dismiss-submit-quiz"),
+    quizNavGrid: document.getElementById("quiz-nav-grid"),
+    quizQuestionsList: document.getElementById("quiz-questions-list"),
+    quizResultView: document.getElementById("quiz-result-view"),
+    btnRetryWrong: document.getElementById("btn-retry-wrong"),
+    btnNewQuiz: document.getElementById("btn-new-quiz"),
+    resScore10: document.getElementById("res-score-10"),
+    resExactCount: document.getElementById("res-exact-count"),
+    resTimeSpent: document.getElementById("res-time-spent"),
+    btnReviewAll: document.getElementById("btn-review-all"),
+    btnReviewWrong: document.getElementById("btn-review-wrong"),
+    quizReviewList: document.getElementById("quiz-review-list"),
+    // Knowledge
+    bookSeriesSelect: document.getElementById("book-series-select"),
+    textbookScopeBody: document.getElementById("textbook-scope-body"),
+    btnToggleCloze: document.getElementById("btn-toggle-cloze"),
+    knowledgeModulesBody: document.getElementById("knowledge-modules-body"),
+  };
+
+  // --- Tab Switching ---
+  function switchTab(tabName) {
+    state.activeTab = tabName;
+    dom.tabs.forEach((btn) => {
+      btn.classList.toggle("is-active", btn.dataset.tab === tabName);
+    });
+    Object.entries(dom.panels).forEach(([k, el]) => {
+      el.classList.toggle("is-active", k === tabName);
+    });
+    if (tabName === "quiz" && !state.quiz) {
+      updateQuizPoolSummary();
+    }
+    if (tabName === "knowledge") {
+      renderTextbookScope();
+      renderKnowledgeModules();
+    }
+  }
+
+  // --- Progress Rendering ---
+  function renderProgressStats() {
+    const counts = [0, 0, 0, 0];
+    for (const q of QUESTIONS) {
+      const box = (state.progress[q.id] && state.progress[q.id].box) || 0;
+      counts[box] += 1;
+    }
+    const total = QUESTIONS.length;
+    counts.forEach((c, idx) => {
+      dom.statBoxes[idx].textContent = String(c);
+    });
+    const pctMastered = Math.round((counts[3] / total) * 100);
+    dom.barMastered.style.width = `${(counts[3] / total) * 100}%`;
+    dom.barLearning.style.width = `${(counts[2] / total) * 100}%`;
+    dom.barWeak.style.width = `${(counts[1] / total) * 100}%`;
+    dom.progressCaption.textContent = `Đã thuộc chắc ${counts[3]}/${total} câu (${pctMastered}%)`;
+    dom.headerBadge.textContent = `Đã thuộc: ${counts[3]} / ${total} câu`;
+    updateQuizPoolSummary();
+  }
+
+  // --- Study Queue & Filtering ---
+  function getFilteredQuestions() {
+    return QUESTIONS.filter((q) => {
+      if (state.filters.knowledgeId && q.knowledgeId !== state.filters.knowledgeId) {
+        return false;
+      }
+      if (state.filters.topic !== "ALL" && q.topic !== state.filters.topic) {
+        return false;
+      }
+      if (state.filters.type !== "ALL" && q.type !== state.filters.type) {
+        return false;
+      }
+      if (state.filters.queue === "weak") {
+        const box = (state.progress[q.id] && state.progress[q.id].box) || 0;
+        if (box === 3) return false;
+      }
+      return true;
+    });
+  }
+
+  function rebuildStudyQueue() {
+    let list = getFilteredQuestions();
+    if (state.filters.queue === "smart") {
+      // Priority: Box 1 (weak) -> Box 0 (unseen) -> Box 2 (learning) -> Box 3 (mastered)
+      const rank = { 1: 0, 0: 1, 2: 2, 3: 3 };
+      list = list.slice().sort((a, b) => {
+        const ba = (state.progress[a.id] && state.progress[a.id].box) || 0;
+        const bb = (state.progress[b.id] && state.progress[b.id].box) || 0;
+        if (rank[ba] !== rank[bb]) return rank[ba] - rank[bb];
+        return a.globalNumber - b.globalNumber;
+      });
+    }
+    state.queue = list.map((q) => ({ id: q.id, isRedrill: false }));
+    state.queueIdx = 0;
+    resetCardUi();
+    renderStudyView();
+  }
+
+  function resetCardUi() {
+    state.cardUi = {
+      selectedMcq: null,
+      tfChoices: {},
+      shortValue: "",
+      checked: false,
+      revealed: false,
+      isCorrect: false,
+      tfCorrectCount: 0,
+      validationMsg: "",
+    };
+  }
+
+  function scheduleRedrill(qid) {
+    const insertAt = Math.min(state.queueIdx + 3, state.queue.length);
+    // Avoid duplicating right next to the current slot or at insertAt
+    const nearby = state.queue.slice(state.queueIdx + 1, insertAt + 2);
+    if (!nearby.some((item) => item.id === qid)) {
+      state.queue.splice(insertAt, 0, { id: qid, isRedrill: true });
+    }
+  }
+
+  function renderKnowledgeFilterBanner() {
+    if (!state.filters.knowledgeId) return "";
+    const mod = MODULE_MAP[state.filters.knowledgeId];
+    return `
+      <div class="quiz-confirm-banner" style="background: var(--primary-soft); border-color: var(--primary-border); margin-bottom: 14px;">
+        <span>Đang lọc theo mục kiến thức: <strong>${mod ? mod.title : state.filters.knowledgeId}</strong></span>
+        <button type="button" class="btn btn-sm" id="btn-clear-knowledge-filter">Hiện lại tất cả</button>
+      </div>
+    `;
+  }
+
+  // --- Render Tab 1: Active Recall Card ---
+  function renderStudyView() {
+    if (state.studyMode === "recall") {
+      dom.recallContainer.classList.remove("hidden");
+      dom.browseContainer.classList.add("hidden");
+      renderRecallCard();
+    } else {
+      dom.recallContainer.classList.add("hidden");
+      dom.browseContainer.classList.remove("hidden");
+      renderBrowseList();
+    }
+  }
+
+  function renderRecallCard() {
+    const banner = renderKnowledgeFilterBanner();
+    if (!state.queue.length) {
+      dom.cardBody.innerHTML = `${banner}
+        <div class="empty-state">
+          <p><strong>Không có câu hỏi nào khớp với bộ lọc hiện tại.</strong></p>
+          <p>Nếu bạn đã thuộc hết 100% câu hỏi ở chế độ "Chỉ câu cần ôn", xin chúc mừng! Bạn có thể chuyển bộ lọc về "Tất cả" để ôn lại.</p>
+          <button type="button" class="btn btn-primary" id="btn-reset-filters">Hiển thị lại tất cả 47 câu</button>
+        </div>
+      `;
+      const clearBtn = document.getElementById("btn-clear-knowledge-filter");
+      if (clearBtn) clearBtn.addEventListener("click", clearKnowledgeFilter);
+      const resetFilterBtn = document.getElementById("btn-reset-filters");
+      if (resetFilterBtn) {
+        resetFilterBtn.addEventListener("click", () => {
+          state.filters = { topic: "ALL", type: "ALL", queue: "smart", knowledgeId: null };
+          dom.filterTopic.value = "ALL";
+          dom.filterType.value = "ALL";
+          dom.filterQueue.value = "smart";
+          rebuildStudyQueue();
+        });
+      }
+      return;
+    }
+
+    const entry = state.queue[state.queueIdx];
+    const q = QUESTION_MAP[entry.id];
+    const rec = state.progress[q.id] || { box: 0 };
+    const mod = MODULE_MAP[q.knowledgeId];
+    const ui = state.cardUi;
+
+    let inputHtml = "";
+    if (q.type === "mcq") {
+      inputHtml = `<div class="mcq-list">
+        ${q.options
+          .map((opt) => {
+            let cls = "mcq-opt";
+            if (ui.checked || ui.revealed) {
+              if (opt.key === q.answer) cls += " is-correct";
+              else if (ui.selectedMcq === opt.key) cls += " is-wrong";
+            } else if (ui.selectedMcq === opt.key) {
+              cls += " is-selected";
+            }
+            return `
+              <button
+                type="button"
+                class="${cls}"
+                data-mcq-key="${opt.key}"
+                ${ui.checked || ui.revealed ? "disabled" : ""}
+              >
+                <span class="mcq-opt-key">${opt.key}.</span>
+                <span>${opt.html}</span>
+              </button>
+            `;
+          })
+          .join("")}
+      </div>`;
+    } else if (q.type === "tf") {
+      inputHtml = `<div class="tf-list">
+        ${q.statements
+          .map((st) => {
+            const chosen = ui.tfChoices[st.key];
+            const ans = q.answer[st.key];
+            let rowCls = "tf-row";
+            if (ui.checked || ui.revealed) {
+              if (ui.revealed && chosen === undefined) {
+                rowCls += ans ? " is-correct" : "";
+              } else {
+                rowCls += chosen === ans ? " is-correct" : " is-wrong";
+              }
+            }
+            const tCls = (() => {
+              if (ui.checked || ui.revealed) {
+                if (ans === true) return "tf-btn is-correct-choice";
+                if (chosen === true && ans === false) return "tf-btn is-wrong-choice";
+                return "tf-btn";
+              }
+              return chosen === true ? "tf-btn is-selected" : "tf-btn";
+            })();
+            const fCls = (() => {
+              if (ui.checked || ui.revealed) {
+                if (ans === false) return "tf-btn is-correct-choice";
+                if (chosen === false && ans === true) return "tf-btn is-wrong-choice";
+                return "tf-btn";
+              }
+              return chosen === false ? "tf-btn is-selected" : "tf-btn";
+            })();
+            return `
+              <div class="${rowCls}">
+                <div class="tf-text"><span class="tf-key">${st.key})</span> ${st.html}</div>
+                <div class="tf-actions">
+                  <button type="button" class="${tCls}" data-tf-key="${st.key}" data-tf-val="true" ${ui.checked || ui.revealed ? "disabled" : ""}>Đúng</button>
+                  <button type="button" class="${fCls}" data-tf-key="${st.key}" data-tf-val="false" ${ui.checked || ui.revealed ? "disabled" : ""}>Sai</button>
+                </div>
+              </div>
+            `;
+          })
+          .join("")}
+      </div>
+      ${
+        !ui.checked && !ui.revealed
+          ? `<div style="margin-top: 12px;">
+              <button type="button" class="btn btn-primary" id="btn-check-tf">Kiểm tra đáp án</button>
+            </div>`
+          : ""
+      }`;
+    } else if (q.type === "short") {
+      let inputCls = "text-input";
+      if (ui.checked) {
+        inputCls += ui.isCorrect ? " is-correct" : " is-wrong";
+      }
+      inputHtml = `
+        <div class="short-wrap">
+          <input
+            type="text"
+            id="short-answer-input"
+            class="${inputCls}"
+            value="${escapeAttr(ui.shortValue)}"
+            placeholder="Nhập đáp án (VD: 21, 1342, 0,06...)"
+            ${ui.checked || ui.revealed ? "disabled" : ""}
+            autocomplete="off"
+          />
+          ${
+            !ui.checked && !ui.revealed
+              ? `<button type="button" class="btn btn-primary" id="btn-check-short">Kiểm tra</button>`
+              : ""
+          }
+        </div>
+      `;
+    }
+
+    const validationHtml = ui.validationMsg
+      ? `<p class="inline-note" style="color: var(--danger); margin: 10px 0 0;">${ui.validationMsg}</p>`
+      : "";
+
+    let feedbackHtml = "";
+    if (ui.checked || ui.revealed) {
+      let statusCls = "is-reveal";
+      let statusText = `Đáp án chuẩn đề cương: ${formatAnswerSummary(q)}`;
+      if (ui.checked) {
+        statusCls = ui.isCorrect ? "is-correct" : "is-wrong";
+        if (ui.isCorrect) {
+          statusText = `Chính xác! Đáp án: ${formatAnswerSummary(q)}`;
+        } else if (q.type === "tf") {
+          statusText = `Chưa trọn vẹn (${ui.tfCorrectCount}/4 ý đúng). Đáp án đúng: ${formatAnswerSummary(q)} — Câu này sẽ được nhắc lại sau 3 thẻ.`;
+        } else {
+          statusText = `Chưa đúng. Đáp án chuẩn đề cương: ${formatAnswerSummary(q)} — Câu này sẽ được nhắc lại sau 3 thẻ.`;
+        }
+      }
+      feedbackHtml = `
+        <div class="feedback-box ${statusCls}">
+          <div class="feedback-status">${statusText}</div>
+          <p class="memory-tip"><strong>Mẹo ghi nhớ:</strong> ${q.memoryTip}</p>
+          <div class="feedback-meta">
+            <span>Liên quan SGK: <strong>${mod ? mod.title : q.knowledgeId}</strong></span>
+            <button type="button" class="link-btn" id="btn-jump-knowledge" data-kid="${q.knowledgeId}">
+              Xem kiến thức SGK phần này →
+            </button>
+          </div>
+        </div>
+      `;
+    }
+
+    const bottomActions = ui.revealed && !ui.checked
+      ? `
+        <button type="button" class="btn btn-warn" id="btn-mark-forgot">Chưa thuộc – Ôn lại sau 3 thẻ</button>
+        <button type="button" class="btn btn-success" id="btn-mark-knew">Đã nhớ – Câu tiếp →</button>
+      `
+      : `
+        ${
+          !ui.checked
+            ? `<button type="button" class="btn" id="btn-flip-answer">Lật xem đáp án (Space)</button>`
+            : ""
+        }
+        <button type="button" class="btn btn-primary" id="btn-next-card" ${state.queueIdx >= state.queue.length - 1 ? "disabled" : ""}>
+          Câu tiếp →
+        </button>
+      `;
+
+    dom.cardBody.innerHTML = `
+      ${banner}
+      <div class="card-header" style="margin-bottom: 8px;">
+        <div class="badge-row">
+          <span class="badge badge-topic">${q.topicName}</span>
+          <span class="badge">Câu ${q.globalNumber}/47 • ${q.typeLabel}</span>
+          <span class="badge badge-box-${rec.box}">${BOX_LABELS[rec.box]}</span>
+          ${entry.isRedrill ? `<span class="badge badge-redrill">Ôn lại câu vừa sai</span>` : ""}
+        </div>
+        <span class="inline-note">Thẻ ${state.queueIdx + 1} / ${state.queue.length}</span>
+      </div>
+
+      <div class="question-stem">${q.stemHtml}</div>
+      ${inputHtml}
+      ${validationHtml}
+      ${feedbackHtml}
+
+      <div class="study-actions">
+        <button type="button" class="btn" id="btn-prev-card" ${state.queueIdx <= 0 ? "disabled" : ""}>
+          ← Câu trước
+        </button>
+        <div class="study-actions-group">
+          ${bottomActions}
+        </div>
+      </div>
+
+      <div class="shortcut-hint">
+        Phím tắt: <code>1–4</code> chọn đáp án A–D • <code>Space</code> lật xem đáp án • <code>Enter</code> kiểm tra / qua câu tiếp • <code>←</code>/<code>→</code> chuyển thẻ
+      </div>
+    `;
+
+    bindRecallCardEvents(q);
+  }
+
+  function formatAnswerSummary(q) {
+    if (q.type === "mcq") return q.answer;
+    if (q.type === "short") return q.answer;
+    return ["a", "b", "c", "d"].map((k) => `${k}-${q.answer[k] ? "Đ" : "S"}`).join(", ");
+  }
+
+  function escapeAttr(str) {
+    return String(str || "")
+      .replace(/&/g, "&amp;")
+      .replace(/"/g, "&quot;")
+      .replace(/</g, "&lt;")
+      .replace(/>/g, "&gt;");
+  }
+
+  function bindRecallCardEvents(q) {
+    const clearBtn = document.getElementById("btn-clear-knowledge-filter");
+    if (clearBtn) clearBtn.addEventListener("click", clearKnowledgeFilter);
+
+    if (q.type === "mcq") {
+      dom.cardBody.querySelectorAll("[data-mcq-key]").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          if (state.cardUi.checked || state.cardUi.revealed) return;
+          const chosen = btn.dataset.mcqKey;
+          state.cardUi.selectedMcq = chosen;
+          state.cardUi.checked = true;
+          state.cardUi.isCorrect = chosen === q.answer;
+          state.cardUi.validationMsg = "";
+          recordResult(q.id, state.cardUi.isCorrect);
+          if (!state.cardUi.isCorrect) scheduleRedrill(q.id);
+          renderRecallCard();
+        });
+      });
+    } else if (q.type === "tf") {
+      dom.cardBody.querySelectorAll("[data-tf-key]").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          if (state.cardUi.checked || state.cardUi.revealed) return;
+          const k = btn.dataset.tfKey;
+          const v = btn.dataset.tfVal === "true";
+          state.cardUi.tfChoices[k] = v;
+          state.cardUi.validationMsg = "";
+          renderRecallCard();
+        });
+      });
+      const checkBtn = document.getElementById("btn-check-tf");
+      if (checkBtn) {
+        checkBtn.addEventListener("click", () => submitTfCard(q));
+      }
+    } else if (q.type === "short") {
+      const inp = document.getElementById("short-answer-input");
+      if (inp) {
+        inp.addEventListener("input", (e) => {
+          state.cardUi.shortValue = e.target.value;
+          state.cardUi.validationMsg = "";
+        });
+        inp.addEventListener("keydown", (e) => {
+          if (e.key === "Enter") {
+            e.preventDefault();
+            e.stopPropagation();
+            if (!state.cardUi.checked && !state.cardUi.revealed) {
+              submitShortCard(q);
+            }
+          }
+        });
+        if (!state.cardUi.checked && !state.cardUi.revealed) {
+          inp.focus();
+        }
+      }
+      const checkBtn = document.getElementById("btn-check-short");
+      if (checkBtn) {
+        checkBtn.addEventListener("click", () => submitShortCard(q));
+      }
+    }
+
+    const flipBtn = document.getElementById("btn-flip-answer");
+    if (flipBtn) {
+      flipBtn.addEventListener("click", () => {
+        state.cardUi.revealed = true;
+        state.cardUi.validationMsg = "";
+        renderRecallCard();
+      });
+    }
+
+    const forgotBtn = document.getElementById("btn-mark-forgot");
+    if (forgotBtn) {
+      forgotBtn.addEventListener("click", () => {
+        recordResult(q.id, false);
+        scheduleRedrill(q.id);
+        goNextCard();
+      });
+    }
+
+    const knewBtn = document.getElementById("btn-mark-knew");
+    if (knewBtn) {
+      knewBtn.addEventListener("click", () => {
+        recordResult(q.id, true);
+        goNextCard();
+      });
+    }
+
+    const prevBtn = document.getElementById("btn-prev-card");
+    if (prevBtn) {
+      prevBtn.addEventListener("click", goPrevCard);
+    }
+
+    const nextBtn = document.getElementById("btn-next-card");
+    if (nextBtn) {
+      nextBtn.addEventListener("click", goNextCard);
+    }
+
+    const jumpBtn = document.getElementById("btn-jump-knowledge");
+    if (jumpBtn) {
+      jumpBtn.addEventListener("click", () => {
+        const kid = jumpBtn.dataset.kid;
+        switchTab("knowledge");
+        const el = document.getElementById(`module-${kid}`);
+        if (el) el.scrollIntoView({ behavior: "smooth", block: "start" });
+      });
+    }
+  }
+
+  function submitTfCard(q) {
+    const chosen = state.cardUi.tfChoices;
+    if (["a", "b", "c", "d"].some((k) => chosen[k] === undefined)) {
+      state.cardUi.validationMsg = "Vui lòng chọn Đúng hoặc Sai cho cả 4 ý (a, b, c, d) trước khi kiểm tra.";
+      renderRecallCard();
+      return;
+    }
+    let right = 0;
+    for (const k of ["a", "b", "c", "d"]) {
+      if (chosen[k] === q.answer[k]) right += 1;
+    }
+    state.cardUi.tfCorrectCount = right;
+    state.cardUi.isCorrect = right === 4;
+    state.cardUi.checked = true;
+    state.cardUi.validationMsg = "";
+    recordResult(q.id, state.cardUi.isCorrect);
+    if (!state.cardUi.isCorrect) scheduleRedrill(q.id);
+    renderRecallCard();
+  }
+
+  function submitShortCard(q) {
+    const val = state.cardUi.shortValue;
+    if (!val || !val.trim()) {
+      state.cardUi.validationMsg = "Vui lòng nhập câu trả lời trước khi kiểm tra (hoặc bấm Lật xem đáp án).";
+      renderRecallCard();
+      return;
+    }
+    state.cardUi.isCorrect = isShortCorrect(q, val);
+    state.cardUi.checked = true;
+    state.cardUi.validationMsg = "";
+    recordResult(q.id, state.cardUi.isCorrect);
+    if (!state.cardUi.isCorrect) scheduleRedrill(q.id);
+    renderRecallCard();
+  }
+
+  function goPrevCard() {
+    if (state.queueIdx > 0) {
+      state.queueIdx -= 1;
+      resetCardUi();
+      renderRecallCard();
+    }
+  }
+
+  function goNextCard() {
+    if (state.queueIdx < state.queue.length - 1) {
+      state.queueIdx += 1;
+      resetCardUi();
+      renderRecallCard();
+    }
+  }
+
+  function clearKnowledgeFilter() {
+    state.filters.knowledgeId = null;
+    rebuildStudyQueue();
+  }
+
+  // --- Render Tab 1: Browse Full Outline Mode ---
+  function renderBrowseList() {
+    const banner = renderKnowledgeFilterBanner();
+    const qText = state.browseSearch.trim().toLowerCase();
+    const list = getFilteredQuestions().filter((q) => {
+      if (!qText) return true;
+      const hay = [
+        stripHtml(q.stemHtml),
+        stripHtml(q.memoryTip),
+        q.options ? q.options.map((o) => stripHtml(o.html)).join(" ") : "",
+        q.statements ? q.statements.map((s) => stripHtml(s.html)).join(" ") : "",
+        typeof q.answer === "string" ? q.answer : "",
+      ]
+        .join(" ")
+        .toLowerCase();
+      return hay.includes(qText);
+    });
+
+    dom.btnToggleBrowseAnswers.textContent = state.browseHideAnswers
+      ? "Hiện tất cả đáp án & mẹo nhớ"
+      : "Ẩn đáp án để tự dò bài";
+
+    if (!list.length) {
+      dom.browseListBody.innerHTML = `${banner}<div class="empty-state">Không tìm thấy câu hỏi nào phù hợp.</div>`;
+      return;
+    }
+
+    dom.browseListBody.innerHTML =
+      banner +
+      list
+        .map((q) => {
+          const rec = state.progress[q.id] || { box: 0 };
+          const showAns = !state.browseHideAnswers || state.browseRevealedIds.has(q.id);
+
+          let detailHtml = "";
+          if (q.type === "mcq") {
+            detailHtml = `<div class="browse-options-compact">
+              ${q.options
+                .map((opt) => {
+                  const isAns = showAns && opt.key === q.answer;
+                  return `<div class="browse-opt ${isAns ? "is-answer" : ""}"><strong>${opt.key}.</strong> ${opt.html}</div>`;
+                })
+                .join("")}
+            </div>`;
+          } else if (q.type === "tf") {
+            detailHtml = `<div class="browse-tf-list">
+              ${q.statements
+                .map((st) => {
+                  const ans = q.answer[st.key];
+                  return `
+                    <div class="browse-tf-item ${showAns && ans ? "is-answer-true" : ""}">
+                      <span><strong>${st.key})</strong> ${st.html}</span>
+                      ${
+                        showAns
+                          ? `<span class="browse-ans-tag ${ans ? "is-true" : "is-false"}">${ans ? "Đúng" : "Sai"}</span>`
+                          : ""
+                      }
+                    </div>
+                  `;
+                })
+                .join("")}
+            </div>`;
+          } else if (q.type === "short") {
+            detailHtml = showAns
+              ? `<div style="margin: 8px 0; font-weight: 700; color: var(--success);">Đáp án: ${q.answer}</div>`
+              : `<div style="margin: 8px 0; color: var(--text-light); font-style: italic;">(Đáp án đang ẩn để tự dò)</div>`;
+          }
+
+          const tipOrRevealBtn = showAns
+            ? `<p class="memory-tip" style="color: var(--text-muted); margin-top: 6px;"><strong>Mẹo nhớ:</strong> ${q.memoryTip}</p>`
+            : `<button type="button" class="btn btn-sm" data-browse-reveal="${q.id}">Xem đáp án câu này</button>`;
+
+          return `
+            <article class="browse-item">
+              <div class="badge-row">
+                <span class="badge badge-topic">${q.topicName}</span>
+                <span class="badge">Câu ${q.globalNumber} • ${q.typeLabel}</span>
+                <span class="badge badge-box-${rec.box}">${BOX_LABELS[rec.box]}</span>
+              </div>
+              <div class="question-stem" style="margin: 8px 0;">${q.stemHtml}</div>
+              ${detailHtml}
+              ${tipOrRevealBtn}
+            </article>
+          `;
+        })
+        .join("");
+
+    const clearBtn = document.getElementById("btn-clear-knowledge-filter");
+    if (clearBtn) clearBtn.addEventListener("click", clearKnowledgeFilter);
+
+    dom.browseListBody.querySelectorAll("[data-browse-reveal]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        state.browseRevealedIds.add(btn.dataset.browseReveal);
+        renderBrowseList();
+      });
+    });
+  }
+
+  // --- Tab 2: Quiz Setup, Execution & Grading ---
+  function getSelectedQuizPool() {
+    const selectedTopics = Array.from(dom.quizTopicCbs)
+      .filter((cb) => cb.checked)
+      .map((cb) => cb.value);
+    const onlyWeak = dom.quizOnlyWeak.checked;
+
+    return QUESTIONS.filter((q) => {
+      if (!selectedTopics.includes(q.topic)) return false;
+      if (onlyWeak) {
+        const box = (state.progress[q.id] && state.progress[q.id].box) || 0;
+        if (box === 3) return false;
+      }
+      return true;
+    });
+  }
+
+  function updateQuizPoolSummary() {
+    const pool = getSelectedQuizPool();
+    dom.quizPoolSummary.textContent = `Hiện có ${pool.length} câu phù hợp để trộn đề.`;
+    dom.btnStartQuiz.disabled = pool.length === 0;
+  }
+
+  function startQuizFromPool(poolQuestions, opts) {
+    if (!poolQuestions.length) {
+      dom.quizSetupError.textContent = "Không có câu hỏi nào phù hợp trong phạm vi đã chọn.";
+      dom.quizSetupError.classList.remove("hidden");
+      return;
+    }
+    dom.quizSetupError.classList.add("hidden");
+
+    const ordered = opts.shuffleQuestions ? shuffleArray(poolQuestions) : poolQuestions.slice();
+    const limited = opts.count === "ALL" ? ordered : ordered.slice(0, Math.min(Number(opts.count), ordered.length));
+
+    const items = limited.map((q, idx) => {
+      let displayOptions = null;
+      if (q.type === "mcq") {
+        const src = opts.shuffleOptions ? shuffleArray(q.options) : q.options.slice();
+        const letters = ["A", "B", "C", "D"];
+        displayOptions = src.map((o, oIdx) => ({
+          displayKey: letters[oIdx],
+          origKey: o.key,
+          html: o.html,
+        }));
+      }
+      return {
+        index: idx + 1,
+        q,
+        displayOptions,
+        userAnswer: q.type === "tf" ? {} : "",
+      };
+    });
+
+    stopQuizTimer();
+    const limitSeconds = Number(opts.minutes) * 60;
+    state.quiz = {
+      items,
+      shuffleQuestions: opts.shuffleQuestions,
+      shuffleOptions: opts.shuffleOptions,
+      limitSeconds,
+      remainingSeconds: limitSeconds,
+      elapsedSeconds: 0,
+      submitted: false,
+      result: null,
+    };
+
+    dom.quizSetupView.classList.add("hidden");
+    dom.quizResultView.classList.add("hidden");
+    dom.quizActiveView.classList.remove("hidden");
+    dom.quizConfirmBanner.classList.add("hidden");
+
+    renderActiveQuiz();
+    startQuizTimer();
+    window.scrollTo({ top: 0, behavior: "smooth" });
+  }
+
+  function startQuizTimer() {
+    stopQuizTimer();
+    updateQuizTimerDisplay();
+    state.quizTimerHandle = setInterval(() => {
+      if (!state.quiz || state.quiz.submitted) return;
+      state.quiz.elapsedSeconds += 1;
+      if (state.quiz.limitSeconds > 0) {
+        state.quiz.remainingSeconds -= 1;
+        updateQuizTimerDisplay();
+        if (state.quiz.remainingSeconds <= 0) {
+          finalizeQuizSubmit();
+        }
+      } else {
+        updateQuizTimerDisplay();
+      }
+    }, 1000);
+  }
+
+  function stopQuizTimer() {
+    if (state.quizTimerHandle) {
+      clearInterval(state.quizTimerHandle);
+      state.quizTimerHandle = null;
+    }
+  }
+
+  function updateQuizTimerDisplay() {
+    if (!state.quiz) return;
+    if (state.quiz.limitSeconds > 0) {
+      dom.quizTimerDisplay.textContent = formatDuration(state.quiz.remainingSeconds);
+      dom.quizTimerDisplay.classList.toggle("is-urgent", state.quiz.remainingSeconds <= 60);
+    } else {
+      dom.quizTimerDisplay.textContent = `Đã làm ${formatDuration(state.quiz.elapsedSeconds)}`;
+      dom.quizTimerDisplay.classList.remove("is-urgent");
+    }
+  }
+
+  function isQuizItemAnswered(item) {
+    if (item.q.type === "mcq") return Boolean(item.userAnswer);
+    if (item.q.type === "short") return String(item.userAnswer || "").trim().length > 0;
+    if (item.q.type === "tf") {
+      return ["a", "b", "c", "d"].every((k) => item.userAnswer[k] !== undefined);
+    }
+    return false;
+  }
+
+  function updateQuizProgressHeader() {
+    if (!state.quiz) return;
+    const total = state.quiz.items.length;
+    const done = state.quiz.items.filter(isQuizItemAnswered).length;
+    dom.quizProgressLabel.textContent = `Đã trả lời: ${done} / ${total} câu`;
+    dom.quizShuffleInfo.textContent = [
+      state.quiz.shuffleQuestions ? "Đã trộn câu" : "Thứ tự gốc",
+      state.quiz.shuffleOptions ? "Đã trộn A/B/C/D" : "",
+    ]
+      .filter(Boolean)
+      .join(" • ");
+
+    dom.quizNavGrid.querySelectorAll(".qnav-btn").forEach((btn, idx) => {
+      btn.classList.toggle("is-answered", isQuizItemAnswered(state.quiz.items[idx]));
+    });
+  }
+
+  function renderActiveQuiz() {
+    const quiz = state.quiz;
+    if (!quiz) return;
+
+    dom.quizNavGrid.innerHTML = quiz.items
+      .map(
+        (item, idx) =>
+          `<button type="button" class="qnav-btn ${isQuizItemAnswered(item) ? "is-answered" : ""}" data-scroll-q="${idx}">${item.index}</button>`
+      )
+      .join("");
+
+    dom.quizNavGrid.querySelectorAll("[data-scroll-q]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const el = document.getElementById(`quiz-card-${btn.dataset.scrollQ}`);
+        if (el) el.scrollIntoView({ behavior: "smooth", block: "center" });
+      });
+    });
+
+    dom.quizQuestionsList.innerHTML = quiz.items
+      .map((item, idx) => {
+        const q = item.q;
+        let body = "";
+        if (q.type === "mcq") {
+          body = `<div class="mcq-list">
+            ${item.displayOptions
+              .map(
+                (opt) => `
+                  <button
+                    type="button"
+                    class="mcq-opt ${item.userAnswer === opt.displayKey ? "is-selected" : ""}"
+                    data-quiz-idx="${idx}"
+                    data-quiz-opt="${opt.displayKey}"
+                  >
+                    <span class="mcq-opt-key">${opt.displayKey}.</span>
+                    <span>${opt.html}</span>
+                  </button>
+                `
+              )
+              .join("")}
+          </div>`;
+        } else if (q.type === "tf") {
+          body = `<div class="tf-list">
+            ${q.statements
+              .map((st) => {
+                const chosen = item.userAnswer[st.key];
+                return `
+                  <div class="tf-row">
+                    <div class="tf-text"><span class="tf-key">${st.key})</span> ${st.html}</div>
+                    <div class="tf-actions">
+                      <button type="button" class="tf-btn ${chosen === true ? "is-selected" : ""}" data-quiz-idx="${idx}" data-tf-key="${st.key}" data-tf-val="true">Đúng</button>
+                      <button type="button" class="tf-btn ${chosen === false ? "is-selected" : ""}" data-quiz-idx="${idx}" data-tf-key="${st.key}" data-tf-val="false">Sai</button>
+                    </div>
+                  </div>
+                `;
+              })
+              .join("")}
+          </div>`;
+        } else if (q.type === "short") {
+          body = `
+            <div class="short-wrap">
+              <input
+                type="text"
+                class="text-input"
+                data-quiz-short="${idx}"
+                value="${escapeAttr(item.userAnswer)}"
+                placeholder="Nhập câu trả lời..."
+                autocomplete="off"
+              />
+            </div>
+          `;
+        }
+
+        return `
+          <div class="card" id="quiz-card-${idx}">
+            <div class="badge-row">
+              <span class="badge badge-topic">Câu ${item.index}/${quiz.items.length}</span>
+              <span class="badge">${q.topicName} • ${q.typeLabel}</span>
+            </div>
+            <div class="question-stem">${q.stemHtml}</div>
+            ${body}
+          </div>
+        `;
+      })
+      .join("");
+
+    // Bind quiz inputs without full re-render
+    dom.quizQuestionsList.querySelectorAll("[data-quiz-opt]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const idx = Number(btn.dataset.quizIdx);
+        const key = btn.dataset.quizOpt;
+        state.quiz.items[idx].userAnswer = key;
+        const card = document.getElementById(`quiz-card-${idx}`);
+        card.querySelectorAll("[data-quiz-opt]").forEach((b) => {
+          b.classList.toggle("is-selected", b.dataset.quizOpt === key);
+        });
+        updateQuizProgressHeader();
+      });
+    });
+
+    dom.quizQuestionsList.querySelectorAll("[data-tf-key]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const idx = Number(btn.dataset.quizIdx);
+        const k = btn.dataset.tfKey;
+        const v = btn.dataset.tfVal === "true";
+        state.quiz.items[idx].userAnswer[k] = v;
+        const row = btn.closest(".tf-row");
+        row.querySelectorAll("[data-tf-key]").forEach((b) => {
+          b.classList.toggle("is-selected", (b.dataset.tfVal === "true") === v);
+        });
+        updateQuizProgressHeader();
+      });
+    });
+
+    dom.quizQuestionsList.querySelectorAll("[data-quiz-short]").forEach((inp) => {
+      inp.addEventListener("input", () => {
+        const idx = Number(inp.dataset.quizShort);
+        state.quiz.items[idx].userAnswer = inp.value;
+        updateQuizProgressHeader();
+      });
+    });
+
+    updateQuizProgressHeader();
+  }
+
+  function handleRequestSubmitQuiz() {
+    if (!state.quiz || state.quiz.submitted) return;
+    const unanswered = state.quiz.items.filter((it) => !isQuizItemAnswered(it)).length;
+    if (unanswered > 0) {
+      dom.quizConfirmText.textContent = `Bạn còn ${unanswered} câu chưa trả lời. Bạn có muốn nộp bài ngay không?`;
+      dom.quizConfirmBanner.classList.remove("hidden");
+      return;
+    }
+    finalizeQuizSubmit();
+  }
+
+  function finalizeQuizSubmit() {
+    const quiz = state.quiz;
+    if (!quiz || quiz.submitted) return;
+    quiz.submitted = true;
+    stopQuizTimer();
+    dom.quizConfirmBanner.classList.add("hidden");
+
+    let sumRatio = 0;
+    let exactCount = 0;
+
+    const evaluated = quiz.items.map((item) => {
+      const q = item.q;
+      let ratio = 0;
+      let correctDisplayKey = null;
+
+      if (q.type === "mcq") {
+        const correctOpt = item.displayOptions.find((o) => o.origKey === q.answer);
+        correctDisplayKey = correctOpt ? correctOpt.displayKey : q.answer;
+        const chosenOpt = item.displayOptions.find((o) => o.displayKey === item.userAnswer);
+        const isRight = Boolean(chosenOpt && chosenOpt.origKey === q.answer);
+        ratio = isRight ? 1 : 0;
+      } else if (q.type === "tf") {
+        let subRight = 0;
+        for (const k of ["a", "b", "c", "d"]) {
+          if (item.userAnswer[k] === q.answer[k]) subRight += 1;
+        }
+        ratio = tfScoreRatio(subRight);
+      } else if (q.type === "short") {
+        ratio = isShortCorrect(q, item.userAnswer) ? 1 : 0;
+      }
+
+      const isExact = ratio === 1;
+      if (isExact) exactCount += 1;
+      sumRatio += ratio;
+
+      // Sync to Leitner progress
+      recordResult(q.id, isExact);
+
+      return {
+        item,
+        ratio,
+        isExact,
+        correctDisplayKey,
+      };
+    });
+
+    const score10 = (sumRatio / quiz.items.length) * 10;
+    quiz.result = {
+      score10,
+      exactCount,
+      total: quiz.items.length,
+      evaluated,
+    };
+
+    dom.quizActiveView.classList.add("hidden");
+    dom.quizResultView.classList.remove("hidden");
+    state.quizReviewFilter = "all";
+    renderQuizResult();
+    window.scrollTo({ top: 0, behavior: "smooth" });
+  }
+
+  function renderQuizResult() {
+    const res = state.quiz && state.quiz.result;
+    if (!res) return;
+
+    dom.resScore10.textContent = res.score10.toFixed(2).replace(/\.00$/, "");
+    dom.resExactCount.textContent = `${res.exactCount} / ${res.total}`;
+    dom.resTimeSpent.textContent = formatDuration(state.quiz.elapsedSeconds);
+
+    const wrongItems = res.evaluated.filter((e) => !e.isExact);
+    dom.btnRetryWrong.classList.toggle("hidden", wrongItems.length === 0);
+    dom.btnRetryWrong.textContent = `Làm lại ngay ${wrongItems.length} câu vừa sai`;
+
+    dom.btnReviewAll.classList.toggle("is-active", state.quizReviewFilter === "all");
+    dom.btnReviewWrong.classList.toggle("is-active", state.quizReviewFilter === "wrong");
+
+    const shown = state.quizReviewFilter === "wrong" ? wrongItems : res.evaluated;
+    if (!shown.length) {
+      dom.quizReviewList.innerHTML = `<div class="card"><div class="empty-state">Tuyệt vời! Bạn không có câu nào sai trong bài kiểm tra này.</div></div>`;
+      return;
+    }
+
+    dom.quizReviewList.innerHTML = shown
+      .map(({ item, isExact, ratio, correctDisplayKey }) => {
+        const q = item.q;
+        let detail = "";
+        if (q.type === "mcq") {
+          detail = `<div class="mcq-list">
+            ${item.displayOptions
+              .map((opt) => {
+                let cls = "mcq-opt";
+                if (opt.displayKey === correctDisplayKey) cls += " is-correct";
+                else if (item.userAnswer === opt.displayKey) cls += " is-wrong";
+                return `
+                  <div class="${cls}" style="cursor: default;">
+                    <span class="mcq-opt-key">${opt.displayKey}.</span>
+                    <span>${opt.html}</span>
+                  </div>
+                `;
+              })
+              .join("")}
+          </div>`;
+        } else if (q.type === "tf") {
+          detail = `<div class="tf-list">
+            ${q.statements
+              .map((st) => {
+                const chosen = item.userAnswer[st.key];
+                const ans = q.answer[st.key];
+                const subOk = chosen === ans;
+                return `
+                  <div class="tf-row ${subOk ? "is-correct" : "is-wrong"}">
+                    <div class="tf-text">
+                      <span class="tf-key">${st.key})</span> ${st.html}
+                    </div>
+                    <div class="inline-note" style="white-space: nowrap;">
+                      Bạn chọn: <strong>${chosen === undefined ? "Bỏ trống" : chosen ? "Đúng" : "Sai"}</strong> •
+                      Đáp án: <strong style="color: ${ans ? "var(--success)" : "var(--danger)"};">${ans ? "Đúng" : "Sai"}</strong>
+                    </div>
+                  </div>
+                `;
+              })
+              .join("")}
+          </div>`;
+        } else if (q.type === "short") {
+          detail = `
+            <p style="margin: 8px 0;">
+              Câu trả lời của bạn: <strong>${escapeAttr(item.userAnswer) || "<i>(Bỏ trống)</i>"}</strong> •
+              Đáp án chuẩn đề cương: <strong style="color: var(--success);">${q.answer}</strong>
+            </p>
+          `;
+        }
+
+        const shuffleNote =
+          state.quiz.shuffleOptions && q.type === "mcq"
+            ? `<div class="inline-note" style="margin-bottom: 4px;">Đáp án đúng trên đề trộn này: <strong>${correctDisplayKey}</strong> (tương ứng phương án <strong>${q.answer}</strong> trong đề cương gốc).</div>`
+            : "";
+
+        return `
+          <div class="card">
+            <div class="card-header" style="margin-bottom: 8px;">
+              <div class="badge-row">
+                <span class="badge badge-topic">Câu ${item.index} (Gốc: Câu ${q.globalNumber})</span>
+                <span class="badge">${q.topicName}</span>
+              </div>
+              <span class="badge ${isExact ? "badge-box-3" : "badge-box-1"}">
+                ${isExact ? "Đúng trọn vẹn (+100%)" : ratio > 0 ? `Đúng một phần (+${Math.round(ratio * 100)}%)` : "Chưa đúng"}
+              </span>
+            </div>
+            <div class="question-stem" style="margin: 8px 0 12px;">${q.stemHtml}</div>
+            ${detail}
+            <div class="feedback-box ${isExact ? "is-correct" : "is-wrong"}">
+              ${shuffleNote}
+              <p class="memory-tip"><strong>Mẹo ghi nhớ:</strong> ${q.memoryTip}</p>
+            </div>
+          </div>
+        `;
+      })
+      .join("");
+  }
+
+  // --- Tab 3: Textbook Scope & Related Knowledge ---
+  function renderTextbookScope() {
+    const series = state.bookSeries;
+    const rows = DATA.textbookScope
+      .map((s) => {
+        let bookHtml = "";
+        if (series === "all") {
+          bookHtml = `
+            <div><strong>Kết nối tri thức:</strong> ${s.books.kntt}</div>
+            <div><strong>Chân trời sáng tạo:</strong> ${s.books.ctst}</div>
+            <div><strong>Cánh diều:</strong> ${s.books.cd}</div>
+          `;
+        } else {
+          bookHtml = `<div><strong>${s.books[series]}</strong></div>`;
+        }
+        return `
+          <tr>
+            <td>
+              <strong>${s.topicTitle}</strong>
+              <p class="inline-note" style="margin: 6px 0 0;">${s.summary}</p>
+            </td>
+            <td>${bookHtml}</td>
+            <td style="white-space: nowrap;">
+              <button type="button" class="btn btn-sm btn-primary" data-practice-topic="${s.topic}">
+                Luyện phần ${s.topic}
+              </button>
+            </td>
+          </tr>
+        `;
+      })
+      .join("");
+
+    dom.textbookScopeBody.innerHTML = `
+      <div style="overflow-x: auto;">
+        <table class="scope-table">
+          <thead>
+            <tr>
+              <th style="width: 38%;">Chuyên đề trong đề cương</th>
+              <th>Bài học tương ứng trong Sách giáo khoa 12</th>
+              <th style="width: 120px;">Thực hành</th>
+            </tr>
+          </thead>
+          <tbody>${rows}</tbody>
+        </table>
+      </div>
+    `;
+
+    dom.textbookScopeBody.querySelectorAll("[data-practice-topic]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        state.filters.knowledgeId = null;
+        state.filters.topic = btn.dataset.practiceTopic;
+        state.filters.type = "ALL";
+        dom.filterTopic.value = state.filters.topic;
+        dom.filterType.value = "ALL";
+        state.studyMode = "recall";
+        syncStudyModeToggle();
+        rebuildStudyQueue();
+        switchTab("study");
+      });
+    });
+  }
+
+  function renderKnowledgeModules() {
+    const series = state.bookSeries;
+    document.body.classList.toggle("is-cloze-hidden", state.clozeHidden);
+    dom.btnToggleCloze.textContent = state.clozeHidden
+      ? "Hiện lại tất cả từ khóa"
+      : "Ẩn từ khóa để tự điền khuyết";
+
+    dom.knowledgeModulesBody.innerHTML = DATA.knowledgeModules
+      .map((mod) => {
+        const relatedCount = QUESTIONS.filter((q) => q.knowledgeId === mod.id).length;
+        const refText =
+          series === "all"
+            ? `${mod.bookRef.kntt} | ${mod.bookRef.ctst} | ${mod.bookRef.cd}`
+            : mod.bookRef[series];
+
+        return `
+          <article class="card" id="module-${mod.id}" style="margin-bottom: 14px; background: var(--surface);">
+            <div class="card-header">
+              <div>
+                <h3 class="section-title">${mod.title}</h3>
+                <div class="inline-note" style="margin-top: 2px;">${refText}</div>
+              </div>
+              <button type="button" class="btn btn-sm btn-primary" data-practice-kid="${mod.id}">
+                Luyện ngay ${relatedCount} câu thuộc phần này
+              </button>
+            </div>
+            <p style="margin: 0 0 10px;">${mod.summary}</p>
+
+            <div style="overflow-x: auto;">
+              <table class="scope-table">
+                <thead>
+                  <tr>${mod.tableHeaders.map((h) => `<th>${h}</th>`).join("")}</tr>
+                </thead>
+                <tbody>
+                  ${mod.tableRows
+                    .map((row) => `<tr>${row.map((cell) => `<td>${cell}</td>`).join("")}</tr>`)
+                    .join("")}
+                </tbody>
+              </table>
+            </div>
+
+            ${
+              mod.formulas && mod.formulas.length
+                ? `<div class="knowledge-formulas">
+                    <strong>Công thức &amp; Quy tắc giải nhanh:</strong>
+                    <ul>${mod.formulas.map((f) => `<li>${f}</li>`).join("")}</ul>
+                  </div>`
+                : ""
+            }
+            ${
+              mod.pitfalls && mod.pitfalls.length
+                ? `<div class="knowledge-pitfalls">
+                    <strong>Lưu ý tránh bẫy &amp; Điểm đặc biệt trong đề cương:</strong>
+                    <ul>${mod.pitfalls.map((p) => `<li>${p}</li>`).join("")}</ul>
+                  </div>`
+                : ""
+            }
+          </article>
+        `;
+      })
+      .join("");
+
+    dom.knowledgeModulesBody.querySelectorAll(".cloze").forEach((el) => {
+      el.addEventListener("click", () => {
+        if (state.clozeHidden) {
+          el.classList.toggle("is-revealed");
+        }
+      });
+    });
+
+    dom.knowledgeModulesBody.querySelectorAll("[data-practice-kid]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        state.filters.knowledgeId = btn.dataset.practiceKid;
+        state.filters.topic = "ALL";
+        state.filters.type = "ALL";
+        dom.filterTopic.value = "ALL";
+        dom.filterType.value = "ALL";
+        state.studyMode = "recall";
+        syncStudyModeToggle();
+        rebuildStudyQueue();
+        switchTab("study");
+        window.scrollTo({ top: 0, behavior: "smooth" });
+      });
+    });
+  }
+
+  function syncStudyModeToggle() {
+    dom.btnModeRecall.classList.toggle("is-active", state.studyMode === "recall");
+    dom.btnModeBrowse.classList.toggle("is-active", state.studyMode === "browse");
+  }
+
+  // --- Event Listeners ---
+  function bindGlobalEvents() {
+    dom.tabs.forEach((btn) => {
+      btn.addEventListener("click", () => switchTab(btn.dataset.tab));
+    });
+
+    dom.btnModeRecall.addEventListener("click", () => {
+      state.studyMode = "recall";
+      syncStudyModeToggle();
+      renderStudyView();
+    });
+
+    dom.btnModeBrowse.addEventListener("click", () => {
+      state.studyMode = "browse";
+      syncStudyModeToggle();
+      renderStudyView();
+    });
+
+    dom.filterTopic.addEventListener("change", () => {
+      state.filters.topic = dom.filterTopic.value;
+      rebuildStudyQueue();
+    });
+
+    dom.filterType.addEventListener("change", () => {
+      state.filters.type = dom.filterType.value;
+      rebuildStudyQueue();
+    });
+
+    dom.filterQueue.addEventListener("change", () => {
+      state.filters.queue = dom.filterQueue.value;
+      rebuildStudyQueue();
+    });
+
+    dom.btnResetProgress.addEventListener("click", () => {
+      dom.resetConfirmBar.classList.remove("hidden");
+    });
+
+    dom.btnCancelReset.addEventListener("click", () => {
+      dom.resetConfirmBar.classList.add("hidden");
+    });
+
+    dom.btnConfirmReset.addEventListener("click", () => {
+      state.progress = createEmptyProgress();
+      saveProgress();
+      dom.resetConfirmBar.classList.add("hidden");
+      renderProgressStats();
+      rebuildStudyQueue();
+    });
+
+    dom.browseSearchInput.addEventListener("input", (e) => {
+      state.browseSearch = e.target.value;
+      renderBrowseList();
+    });
+
+    dom.btnToggleBrowseAnswers.addEventListener("click", () => {
+      state.browseHideAnswers = !state.browseHideAnswers;
+      state.browseRevealedIds.clear();
+      renderBrowseList();
+    });
+
+    // Quiz setup
+    dom.quizTopicCbs.forEach((cb) => cb.addEventListener("change", updateQuizPoolSummary));
+    dom.quizOnlyWeak.addEventListener("change", updateQuizPoolSummary);
+
+    dom.btnStartQuiz.addEventListener("click", () => {
+      const pool = getSelectedQuizPool();
+      startQuizFromPool(pool, {
+        count: dom.quizCountSelect.value,
+        minutes: dom.quizTimeSelect.value,
+        shuffleQuestions: dom.quizShuffleQuestions.checked,
+        shuffleOptions: dom.quizShuffleOptions.checked,
+      });
+    });
+
+    dom.btnSubmitQuiz.addEventListener("click", handleRequestSubmitQuiz);
+    dom.btnConfirmSubmitQuiz.addEventListener("click", finalizeQuizSubmit);
+    dom.btnDismissSubmitQuiz.addEventListener("click", () => {
+      dom.quizConfirmBanner.classList.add("hidden");
+    });
+
+    dom.btnCancelQuiz.addEventListener("click", () => {
+      stopQuizTimer();
+      state.quiz = null;
+      dom.quizActiveView.classList.add("hidden");
+      dom.quizResultView.classList.add("hidden");
+      dom.quizSetupView.classList.remove("hidden");
+      updateQuizPoolSummary();
+    });
+
+    dom.btnNewQuiz.addEventListener("click", () => {
+      stopQuizTimer();
+      state.quiz = null;
+      dom.quizResultView.classList.add("hidden");
+      dom.quizSetupView.classList.remove("hidden");
+      updateQuizPoolSummary();
+    });
+
+    dom.btnRetryWrong.addEventListener("click", () => {
+      if (!state.quiz || !state.quiz.result) return;
+      const wrongQuestions = state.quiz.result.evaluated
+        .filter((e) => !e.isExact)
+        .map((e) => e.item.q);
+      startQuizFromPool(wrongQuestions, {
+        count: "ALL",
+        minutes: 0,
+        shuffleQuestions: true,
+        shuffleOptions: dom.quizShuffleOptions.checked,
+      });
+    });
+
+    dom.btnReviewAll.addEventListener("click", () => {
+      state.quizReviewFilter = "all";
+      renderQuizResult();
+    });
+
+    dom.btnReviewWrong.addEventListener("click", () => {
+      state.quizReviewFilter = "wrong";
+      renderQuizResult();
+    });
+
+    // Knowledge tab
+    dom.bookSeriesSelect.addEventListener("change", () => {
+      state.bookSeries = dom.bookSeriesSelect.value;
+      renderTextbookScope();
+      renderKnowledgeModules();
+    });
+
+    dom.btnToggleCloze.addEventListener("click", () => {
+      state.clozeHidden = !state.clozeHidden;
+      renderKnowledgeModules();
+    });
+
+    // Keyboard shortcuts for fast Active Recall in Tab 1
+    document.addEventListener("keydown", (e) => {
+      if (state.activeTab !== "study" || state.studyMode !== "recall") return;
+      if (!state.queue.length) return;
+      const tag = (document.activeElement && document.activeElement.tagName) || "";
+      if (tag === "INPUT" || tag === "SELECT" || tag === "TEXTAREA") return;
+
+      const entry = state.queue[state.queueIdx];
+      const q = QUESTION_MAP[entry.id];
+      const ui = state.cardUi;
+
+      if (q.type === "mcq" && !ui.checked && !ui.revealed && ["1", "2", "3", "4"].includes(e.key)) {
+        e.preventDefault();
+        const key = ["A", "B", "C", "D"][Number(e.key) - 1];
+        const btn = dom.cardBody.querySelector(`[data-mcq-key="${key}"]`);
+        if (btn) btn.click();
+        return;
+      }
+
+      if (e.key === " " && !ui.checked && !ui.revealed) {
+        e.preventDefault();
+        const flipBtn = document.getElementById("btn-flip-answer");
+        if (flipBtn) flipBtn.click();
+        return;
+      }
+
+      if (e.key === "Enter") {
+        e.preventDefault();
+        if (!ui.checked && !ui.revealed && q.type === "tf") {
+          submitTfCard(q);
+        } else if (ui.checked) {
+          goNextCard();
+        }
+        return;
+      }
+
+      if (e.key === "ArrowLeft") {
+        e.preventDefault();
+        goPrevCard();
+      } else if (e.key === "ArrowRight") {
+        e.preventDefault();
+        goNextCard();
+      }
+    });
+  }
+
+  // --- Init ---
+  bindGlobalEvents();
+  renderProgressStats();
+  rebuildStudyQueue();
+  renderTextbookScope();
+  renderKnowledgeModules();
+})();
+
+  </script>
+</body>
+</html>
