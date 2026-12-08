@@ -351,10 +351,108 @@ body {
   color: var(--text-muted);
 }
 
+/* Type Selector (MCQ / TF / Short) */
+.type-selector-box {
+  margin-top: 14px;
+  padding-top: 14px;
+  border-top: 1px solid var(--border);
+}
+
+.type-selector-box.is-quiz-top {
+  margin-top: 0;
+  padding-top: 0;
+  border-top: none;
+  margin-bottom: 16px;
+  padding-bottom: 14px;
+  border-bottom: 1px solid var(--border);
+}
+
+.type-selector-head {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 10px;
+}
+
+.preset-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.preset-btn {
+  padding: 4px 10px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  font-family: inherit;
+  border: 1px solid var(--border-strong);
+  border-radius: 999px;
+  background: var(--surface);
+  color: var(--text-muted);
+  cursor: pointer;
+  transition: background 0.12s ease, border-color 0.12s ease, color 0.12s ease;
+}
+
+.preset-btn:hover {
+  background: var(--surface-muted);
+  color: var(--text);
+}
+
+.preset-btn.is-active {
+  background: var(--primary);
+  color: #ffffff;
+  border-color: var(--primary);
+}
+
+.type-chip-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.type-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 12px;
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius-sm);
+  background: var(--surface);
+  font-size: 0.9rem;
+  cursor: pointer;
+  user-select: none;
+  transition: background 0.12s ease, border-color 0.12s ease, opacity 0.12s ease;
+}
+
+.type-chip:hover {
+  background: var(--surface-muted);
+}
+
+.type-chip input[type="checkbox"] {
+  width: 16px;
+  height: 16px;
+  accent-color: var(--primary);
+  cursor: pointer;
+  margin: 0;
+}
+
+.type-chip.is-checked {
+  background: var(--primary-soft);
+  border-color: var(--primary);
+  color: var(--text);
+  font-weight: 600;
+}
+
+.type-chip.is-empty {
+  opacity: 0.72;
+}
+
 /* Filter Row */
 .filter-bar {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(2, 1fr);
   gap: 10px;
   margin-top: 14px;
   padding-top: 14px;
@@ -1134,6 +1232,43 @@ code {
             </span>
           </div>
 
+          <div class="type-selector-box">
+            <div class="type-selector-head">
+              <span class="field-label">Chọn phần câu hỏi để học</span>
+              <div class="preset-row" role="group" aria-label="Chọn nhanh phần học">
+                <button type="button" class="preset-btn is-active" data-study-type-preset="all">
+                  Cả 3 phần
+                </button>
+                <button type="button" class="preset-btn" data-study-type-preset="mcq">
+                  Chỉ Trắc nghiệm
+                </button>
+                <button type="button" class="preset-btn" data-study-type-preset="tf">
+                  Chỉ Đúng / Sai
+                </button>
+                <button type="button" class="preset-btn" data-study-type-preset="short">
+                  Chỉ Trả lời ngắn
+                </button>
+              </div>
+            </div>
+            <div class="type-chip-row">
+              <label class="type-chip is-checked" data-study-chip="mcq">
+                <input type="checkbox" class="study-type-cb" value="mcq" checked />
+                <span>I. Trắc nghiệm nhiều lựa chọn (<strong id="study-count-mcq">29</strong> câu)</span>
+              </label>
+              <label class="type-chip is-checked" data-study-chip="tf">
+                <input type="checkbox" class="study-type-cb" value="tf" checked />
+                <span>II. Đúng / Sai 4 ý (<strong id="study-count-tf">9</strong> câu)</span>
+              </label>
+              <label class="type-chip is-checked" data-study-chip="short">
+                <input type="checkbox" class="study-type-cb" value="short" checked />
+                <span>III. Trả lời ngắn (<strong id="study-count-short">9</strong> câu)</span>
+              </label>
+            </div>
+            <div class="inline-note" id="study-selection-summary" style="margin-top: 8px;">
+              Đang học: 47 câu
+            </div>
+          </div>
+
           <div class="filter-bar">
             <div class="field-group">
               <label class="field-label" for="filter-topic">Chuyên đề</label>
@@ -1142,15 +1277,6 @@ code {
                 <option value="A">A. Đột biến NST (12 câu)</option>
                 <option value="B">B. Quy luật di truyền (20 câu)</option>
                 <option value="C">C. Di truyền học người (15 câu)</option>
-              </select>
-            </div>
-            <div class="field-group">
-              <label class="field-label" for="filter-type">Dạng câu hỏi</label>
-              <select id="filter-type" class="select-input">
-                <option value="ALL">Tất cả dạng câu hỏi (47)</option>
-                <option value="mcq">I. Nhiều lựa chọn (29)</option>
-                <option value="tf">II. Đúng / Sai 4 ý (9)</option>
-                <option value="short">III. Trả lời ngắn (9)</option>
               </select>
             </div>
             <div class="field-group">
@@ -1195,9 +1321,43 @@ code {
             <h2 class="section-title">Thiết lập bài kiểm tra (Trộn câu hỏi từ đề cương)</h2>
           </div>
 
+          <div class="type-selector-box is-quiz-top">
+            <div class="type-selector-head">
+              <span class="field-label">1. Chọn phần câu hỏi cần thi (có thể chọn 1 phần hoặc kết hợp)</span>
+              <div class="preset-row" role="group" aria-label="Chọn nhanh phần thi">
+                <button type="button" class="preset-btn is-active" data-quiz-type-preset="all">
+                  Cả 3 phần
+                </button>
+                <button type="button" class="preset-btn" data-quiz-type-preset="mcq">
+                  Chỉ Trắc nghiệm
+                </button>
+                <button type="button" class="preset-btn" data-quiz-type-preset="tf">
+                  Chỉ Đúng / Sai
+                </button>
+                <button type="button" class="preset-btn" data-quiz-type-preset="short">
+                  Chỉ Trả lời ngắn
+                </button>
+              </div>
+            </div>
+            <div class="type-chip-row">
+              <label class="type-chip is-checked" data-quiz-chip="mcq">
+                <input type="checkbox" class="quiz-type-cb" value="mcq" checked />
+                <span>I. Trắc nghiệm nhiều lựa chọn (<strong id="quiz-count-mcq">29</strong> câu)</span>
+              </label>
+              <label class="type-chip is-checked" data-quiz-chip="tf">
+                <input type="checkbox" class="quiz-type-cb" value="tf" checked />
+                <span>II. Đúng / Sai 4 ý (<strong id="quiz-count-tf">9</strong> câu)</span>
+              </label>
+              <label class="type-chip is-checked" data-quiz-chip="short">
+                <input type="checkbox" class="quiz-type-cb" value="short" checked />
+                <span>III. Trả lời ngắn (<strong id="quiz-count-short">9</strong> câu)</span>
+              </label>
+            </div>
+          </div>
+
           <div class="quiz-options-grid">
             <div class="field-group">
-              <span class="field-label">1. Chọn phạm vi câu hỏi</span>
+              <span class="field-label">2. Chọn chuyên đề &amp; trạng thái</span>
               <div class="checkbox-list">
                 <label class="check-item">
                   <input type="checkbox" class="quiz-topic-cb" value="A" checked />
@@ -1219,15 +1379,16 @@ code {
             </div>
 
             <div class="field-group">
-              <span class="field-label">2. Số lượng câu, trộn đề &amp; thời gian</span>
+              <span class="field-label">3. Số lượng câu, trộn đề &amp; thời gian</span>
               <div class="checkbox-list">
                 <div class="field-group">
                   <label class="field-label" for="quiz-count-select">Số lượng câu</label>
                   <select id="quiz-count-select" class="select-input">
+                    <option value="5">5 câu (Kiểm tra ngắn)</option>
                     <option value="10">10 câu (Kiểm tra nhanh)</option>
                     <option value="20" selected>20 câu (Đề vừa sức)</option>
                     <option value="30">30 câu (Đề tổng hợp)</option>
-                    <option value="ALL">Toàn bộ câu trong phạm vi (tối đa 47 câu)</option>
+                    <option value="ALL">Toàn bộ câu phù hợp trong phạm vi</option>
                   </select>
                 </div>
 
@@ -1235,6 +1396,7 @@ code {
                   <label class="field-label" for="quiz-time-select">Thời gian làm bài</label>
                   <select id="quiz-time-select" class="select-input">
                     <option value="0">Không giới hạn thời gian</option>
+                    <option value="10">10 phút</option>
                     <option value="15">15 phút</option>
                     <option value="30" selected>30 phút</option>
                     <option value="45">45 phút</option>
@@ -1245,9 +1407,9 @@ code {
                   <input type="checkbox" id="quiz-shuffle-questions" checked />
                   <span>Trộn ngẫu nhiên thứ tự câu hỏi</span>
                 </label>
-                <label class="check-item">
+                <label class="check-item" id="quiz-shuffle-options-row">
                   <input type="checkbox" id="quiz-shuffle-options" checked />
-                  <span>Trộn vị trí đáp án A/B/C/D (chống nhớ vẹt vị trí)</span>
+                  <span>Trộn vị trí đáp án A/B/C/D (áp dụng cho phần Trắc nghiệm)</span>
                 </label>
               </div>
             </div>
@@ -3203,6 +3365,18 @@ window.STUDY_DATA = {
     return 0.0;
   }
 
+  const TYPE_SHORT_LABELS = {
+    mcq: "Trắc nghiệm",
+    tf: "Đúng / Sai",
+    short: "Trả lời ngắn",
+  };
+
+  function getMatchedPresetKey(types) {
+    if (types.length === 3) return "all";
+    if (types.length === 1) return types[0];
+    return null;
+  }
+
   // --- Application State ---
   const state = {
     activeTab: "study",
@@ -3210,7 +3384,7 @@ window.STUDY_DATA = {
     progress: loadProgress(),
     filters: {
       topic: "ALL",
-      type: "ALL",
+      types: ["mcq", "tf", "short"],
       queue: "smart",
       knowledgeId: null,
     },
@@ -3254,8 +3428,13 @@ window.STUDY_DATA = {
     // Study modes & filters
     btnModeRecall: document.getElementById("btn-mode-recall"),
     btnModeBrowse: document.getElementById("btn-mode-browse"),
+    studyTypeCbs: document.querySelectorAll(".study-type-cb"),
+    studyTypePresetBtns: document.querySelectorAll("[data-study-type-preset]"),
+    studyCountMcq: document.getElementById("study-count-mcq"),
+    studyCountTf: document.getElementById("study-count-tf"),
+    studyCountShort: document.getElementById("study-count-short"),
+    studySelectionSummary: document.getElementById("study-selection-summary"),
     filterTopic: document.getElementById("filter-topic"),
-    filterType: document.getElementById("filter-type"),
     filterQueue: document.getElementById("filter-queue"),
     recallContainer: document.getElementById("study-recall-container"),
     cardBody: document.getElementById("study-card-body"),
@@ -3265,12 +3444,18 @@ window.STUDY_DATA = {
     browseListBody: document.getElementById("browse-list-body"),
     // Quiz
     quizSetupView: document.getElementById("quiz-setup-view"),
+    quizTypeCbs: document.querySelectorAll(".quiz-type-cb"),
+    quizTypePresetBtns: document.querySelectorAll("[data-quiz-type-preset]"),
+    quizCountMcq: document.getElementById("quiz-count-mcq"),
+    quizCountTf: document.getElementById("quiz-count-tf"),
+    quizCountShort: document.getElementById("quiz-count-short"),
     quizTopicCbs: document.querySelectorAll(".quiz-topic-cb"),
     quizOnlyWeak: document.getElementById("quiz-only-weak"),
     quizCountSelect: document.getElementById("quiz-count-select"),
     quizTimeSelect: document.getElementById("quiz-time-select"),
     quizShuffleQuestions: document.getElementById("quiz-shuffle-questions"),
     quizShuffleOptions: document.getElementById("quiz-shuffle-options"),
+    quizShuffleOptionsRow: document.getElementById("quiz-shuffle-options-row"),
     quizSetupError: document.getElementById("quiz-setup-error"),
     quizPoolSummary: document.getElementById("quiz-pool-summary"),
     btnStartQuiz: document.getElementById("btn-start-quiz"),
@@ -3337,19 +3522,35 @@ window.STUDY_DATA = {
     dom.barWeak.style.width = `${(counts[1] / total) * 100}%`;
     dom.progressCaption.textContent = `Đã thuộc chắc ${counts[3]}/${total} câu (${pctMastered}%)`;
     dom.headerBadge.textContent = `Đã thuộc: ${counts[3]} / ${total} câu`;
+    updateStudyTypeCounts();
     updateQuizPoolSummary();
   }
 
   // --- Study Queue & Filtering ---
-  function getFilteredQuestions() {
+  function setStudyTypes(typesArray) {
+    const allowed = ["mcq", "tf", "short"];
+    const unique = allowed.filter((t) => typesArray.includes(t));
+    state.filters.types = unique;
+
+    dom.studyTypeCbs.forEach((cb) => {
+      const checked = unique.includes(cb.value);
+      cb.checked = checked;
+      const chip = cb.closest(".type-chip");
+      if (chip) chip.classList.toggle("is-checked", checked);
+    });
+
+    const preset = getMatchedPresetKey(unique);
+    dom.studyTypePresetBtns.forEach((btn) => {
+      btn.classList.toggle("is-active", btn.dataset.studyTypePreset === preset);
+    });
+  }
+
+  function getStudyBaseQuestions() {
     return QUESTIONS.filter((q) => {
       if (state.filters.knowledgeId && q.knowledgeId !== state.filters.knowledgeId) {
         return false;
       }
       if (state.filters.topic !== "ALL" && q.topic !== state.filters.topic) {
-        return false;
-      }
-      if (state.filters.type !== "ALL" && q.type !== state.filters.type) {
         return false;
       }
       if (state.filters.queue === "weak") {
@@ -3360,7 +3561,37 @@ window.STUDY_DATA = {
     });
   }
 
+  function updateStudyTypeCounts() {
+    const base = getStudyBaseQuestions();
+    const counts = { mcq: 0, tf: 0, short: 0 };
+    for (const q of base) {
+      counts[q.type] = (counts[q.type] || 0) + 1;
+    }
+
+    dom.studyCountMcq.textContent = String(counts.mcq);
+    dom.studyCountTf.textContent = String(counts.tf);
+    dom.studyCountShort.textContent = String(counts.short);
+
+    document.querySelectorAll("[data-study-chip]").forEach((chip) => {
+      const t = chip.dataset.studyChip;
+      chip.classList.toggle("is-empty", counts[t] === 0);
+    });
+
+    if (!state.filters.types.length) {
+      dom.studySelectionSummary.textContent = "Chưa chọn phần câu hỏi nào — hãy tích ít nhất 1 phần ở trên.";
+      return;
+    }
+    const selectedCount = base.filter((q) => state.filters.types.includes(q.type)).length;
+    const partNames = state.filters.types.map((t) => TYPE_SHORT_LABELS[t]).join(" + ");
+    dom.studySelectionSummary.textContent = `Đang chọn: ${selectedCount} câu (${partNames})`;
+  }
+
+  function getFilteredQuestions() {
+    return getStudyBaseQuestions().filter((q) => state.filters.types.includes(q.type));
+  }
+
   function rebuildStudyQueue() {
+    updateStudyTypeCounts();
     let list = getFilteredQuestions();
     if (state.filters.queue === "smart") {
       // Priority: Box 1 (weak) -> Box 0 (unseen) -> Box 2 (learning) -> Box 3 (mastered)
@@ -3424,13 +3655,26 @@ window.STUDY_DATA = {
     }
   }
 
+  function getStudyEmptyMessage() {
+    if (!state.filters.types.length) {
+      return "Bạn chưa chọn phần câu hỏi nào. Hãy tích ít nhất 1 phần (Trắc nghiệm, Đúng / Sai, hoặc Trả lời ngắn) hoặc bấm nút bên dưới để học lại toàn bộ.";
+    }
+    if (state.filters.topic === "C" && state.filters.types.length === 1 && state.filters.types[0] === "tf") {
+      return "Chuyên đề C (Di truyền học người) trong đề cương không có phần câu hỏi Đúng / Sai.";
+    }
+    if (state.filters.queue === "weak") {
+      return "Nếu bạn đã thuộc hết 100% câu hỏi ở chế độ \"Chỉ câu cần ôn\", xin chúc mừng! Bạn có thể chuyển bộ lọc về \"Ưu tiên câu yếu\" hoặc \"Theo thứ tự đề cương\" để ôn lại.";
+    }
+    return "Không có câu hỏi nào nằm trong tổ hợp chuyên đề và phần câu hỏi đang chọn.";
+  }
+
   function renderRecallCard() {
     const banner = renderKnowledgeFilterBanner();
     if (!state.queue.length) {
       dom.cardBody.innerHTML = `${banner}
         <div class="empty-state">
           <p><strong>Không có câu hỏi nào khớp với bộ lọc hiện tại.</strong></p>
-          <p>Nếu bạn đã thuộc hết 100% câu hỏi ở chế độ "Chỉ câu cần ôn", xin chúc mừng! Bạn có thể chuyển bộ lọc về "Tất cả" để ôn lại.</p>
+          <p>${getStudyEmptyMessage()}</p>
           <button type="button" class="btn btn-primary" id="btn-reset-filters">Hiển thị lại tất cả 47 câu</button>
         </div>
       `;
@@ -3439,10 +3683,15 @@ window.STUDY_DATA = {
       const resetFilterBtn = document.getElementById("btn-reset-filters");
       if (resetFilterBtn) {
         resetFilterBtn.addEventListener("click", () => {
-          state.filters = { topic: "ALL", type: "ALL", queue: "smart", knowledgeId: null };
+          state.filters = {
+            topic: "ALL",
+            types: ["mcq", "tf", "short"],
+            queue: "smart",
+            knowledgeId: null,
+          };
           dom.filterTopic.value = "ALL";
-          dom.filterType.value = "ALL";
           dom.filterQueue.value = "smart";
+          setStudyTypes(["mcq", "tf", "short"]);
           rebuildStudyQueue();
         });
       }
@@ -3836,7 +4085,9 @@ window.STUDY_DATA = {
       : "Ẩn đáp án để tự dò bài";
 
     if (!list.length) {
-      dom.browseListBody.innerHTML = `${banner}<div class="empty-state">Không tìm thấy câu hỏi nào phù hợp.</div>`;
+      dom.browseListBody.innerHTML = `${banner}<div class="empty-state">${qText ? "Không tìm thấy câu hỏi nào khớp với từ khóa." : getStudyEmptyMessage()}</div>`;
+      const clearBtn = document.getElementById("btn-clear-knowledge-filter");
+      if (clearBtn) clearBtn.addEventListener("click", clearKnowledgeFilter);
       return;
     }
 
@@ -3912,7 +4163,29 @@ window.STUDY_DATA = {
   }
 
   // --- Tab 2: Quiz Setup, Execution & Grading ---
-  function getSelectedQuizPool() {
+  function getSelectedQuizTypes() {
+    return Array.from(dom.quizTypeCbs)
+      .filter((cb) => cb.checked)
+      .map((cb) => cb.value);
+  }
+
+  function setQuizTypes(typesArray) {
+    const allowed = ["mcq", "tf", "short"];
+    const unique = allowed.filter((t) => typesArray.includes(t));
+    dom.quizTypeCbs.forEach((cb) => {
+      const checked = unique.includes(cb.value);
+      cb.checked = checked;
+      const chip = cb.closest(".type-chip");
+      if (chip) chip.classList.toggle("is-checked", checked);
+    });
+    const preset = getMatchedPresetKey(unique);
+    dom.quizTypePresetBtns.forEach((btn) => {
+      btn.classList.toggle("is-active", btn.dataset.quizTypePreset === preset);
+    });
+    updateQuizPoolSummary();
+  }
+
+  function getQuizBasePool() {
     const selectedTopics = Array.from(dom.quizTopicCbs)
       .filter((cb) => cb.checked)
       .map((cb) => cb.value);
@@ -3928,10 +4201,64 @@ window.STUDY_DATA = {
     });
   }
 
+  function getSelectedQuizPool() {
+    const selectedTypes = getSelectedQuizTypes();
+    return getQuizBasePool().filter((q) => selectedTypes.includes(q.type));
+  }
+
   function updateQuizPoolSummary() {
-    const pool = getSelectedQuizPool();
-    dom.quizPoolSummary.textContent = `Hiện có ${pool.length} câu phù hợp để trộn đề.`;
-    dom.btnStartQuiz.disabled = pool.length === 0;
+    const selectedTopics = Array.from(dom.quizTopicCbs)
+      .filter((cb) => cb.checked)
+      .map((cb) => cb.value);
+    const selectedTypes = getSelectedQuizTypes();
+    const base = getQuizBasePool();
+
+    const typeCounts = { mcq: 0, tf: 0, short: 0 };
+    for (const q of base) {
+      typeCounts[q.type] = (typeCounts[q.type] || 0) + 1;
+    }
+
+    dom.quizCountMcq.textContent = String(typeCounts.mcq);
+    dom.quizCountTf.textContent = String(typeCounts.tf);
+    dom.quizCountShort.textContent = String(typeCounts.short);
+
+    document.querySelectorAll("[data-quiz-chip]").forEach((chip) => {
+      const t = chip.dataset.quizChip;
+      chip.classList.toggle("is-empty", typeCounts[t] === 0);
+    });
+
+    const pool = base.filter((q) => selectedTypes.includes(q.type));
+    const hasMcqInPool = pool.some((q) => q.type === "mcq");
+    if (dom.quizShuffleOptionsRow) {
+      dom.quizShuffleOptionsRow.style.opacity = hasMcqInPool ? "1" : "0.6";
+    }
+
+    if (!selectedTopics.length || !selectedTypes.length) {
+      dom.quizPoolSummary.textContent = "Vui lòng chọn ít nhất 1 phần câu hỏi và 1 chuyên đề.";
+      dom.btnStartQuiz.disabled = true;
+      return;
+    }
+
+    if (pool.length === 0) {
+      if (selectedTopics.length === 1 && selectedTopics[0] === "C" && selectedTypes.length === 1 && selectedTypes[0] === "tf") {
+        dom.quizPoolSummary.textContent = "Không có câu hỏi phù hợp (Chuyên đề C không có phần Đúng / Sai).";
+      } else {
+        dom.quizPoolSummary.textContent = "Không có câu hỏi nào phù hợp với điều kiện đang chọn.";
+      }
+      dom.btnStartQuiz.disabled = true;
+      return;
+    }
+
+    const breakdown = selectedTypes
+      .map((t) => `${TYPE_SHORT_LABELS[t]}: ${typeCounts[t]}`)
+      .join(", ");
+    const targetCount =
+      dom.quizCountSelect.value === "ALL"
+        ? pool.length
+        : Math.min(Number(dom.quizCountSelect.value), pool.length);
+
+    dom.quizPoolSummary.textContent = `Hiện có ${pool.length} câu phù hợp (${breakdown}) → Bài thi sẽ gồm ${targetCount} câu.`;
+    dom.btnStartQuiz.disabled = false;
   }
 
   function startQuizFromPool(poolQuestions, opts) {
@@ -3964,10 +4291,18 @@ window.STUDY_DATA = {
       };
     });
 
+    const includedTypes = ["mcq", "tf", "short"].filter((t) => items.some((it) => it.q.type === t));
+    const typeSummary =
+      includedTypes.length === 1
+        ? `Chỉ ${TYPE_SHORT_LABELS[includedTypes[0]]}`
+        : includedTypes.map((t) => TYPE_SHORT_LABELS[t]).join(" + ");
+
     stopQuizTimer();
     const limitSeconds = Number(opts.minutes) * 60;
     state.quiz = {
       items,
+      typeSummary,
+      hasMcq: includedTypes.includes("mcq"),
       shuffleQuestions: opts.shuffleQuestions,
       shuffleOptions: opts.shuffleOptions,
       limitSeconds,
@@ -4038,8 +4373,9 @@ window.STUDY_DATA = {
     const done = state.quiz.items.filter(isQuizItemAnswered).length;
     dom.quizProgressLabel.textContent = `Đã trả lời: ${done} / ${total} câu`;
     dom.quizShuffleInfo.textContent = [
+      state.quiz.typeSummary,
       state.quiz.shuffleQuestions ? "Đã trộn câu" : "Thứ tự gốc",
-      state.quiz.shuffleOptions ? "Đã trộn A/B/C/D" : "",
+      state.quiz.shuffleOptions && state.quiz.hasMcq ? "Đã trộn A/B/C/D" : "",
     ]
       .filter(Boolean)
       .join(" • ");
@@ -4395,9 +4731,8 @@ window.STUDY_DATA = {
       btn.addEventListener("click", () => {
         state.filters.knowledgeId = null;
         state.filters.topic = btn.dataset.practiceTopic;
-        state.filters.type = "ALL";
         dom.filterTopic.value = state.filters.topic;
-        dom.filterType.value = "ALL";
+        setStudyTypes(["mcq", "tf", "short"]);
         state.studyMode = "recall";
         syncStudyModeToggle();
         rebuildStudyQueue();
@@ -4480,9 +4815,8 @@ window.STUDY_DATA = {
       btn.addEventListener("click", () => {
         state.filters.knowledgeId = btn.dataset.practiceKid;
         state.filters.topic = "ALL";
-        state.filters.type = "ALL";
         dom.filterTopic.value = "ALL";
-        dom.filterType.value = "ALL";
+        setStudyTypes(["mcq", "tf", "short"]);
         state.studyMode = "recall";
         syncStudyModeToggle();
         rebuildStudyQueue();
@@ -4515,13 +4849,26 @@ window.STUDY_DATA = {
       renderStudyView();
     });
 
-    dom.filterTopic.addEventListener("change", () => {
-      state.filters.topic = dom.filterTopic.value;
-      rebuildStudyQueue();
+    dom.studyTypePresetBtns.forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const key = btn.dataset.studyTypePreset;
+        setStudyTypes(key === "all" ? ["mcq", "tf", "short"] : [key]);
+        rebuildStudyQueue();
+      });
     });
 
-    dom.filterType.addEventListener("change", () => {
-      state.filters.type = dom.filterType.value;
+    dom.studyTypeCbs.forEach((cb) => {
+      cb.addEventListener("change", () => {
+        const checked = Array.from(dom.studyTypeCbs)
+          .filter((el) => el.checked)
+          .map((el) => el.value);
+        setStudyTypes(checked);
+        rebuildStudyQueue();
+      });
+    });
+
+    dom.filterTopic.addEventListener("change", () => {
+      state.filters.topic = dom.filterTopic.value;
       rebuildStudyQueue();
     });
 
@@ -4558,8 +4905,25 @@ window.STUDY_DATA = {
     });
 
     // Quiz setup
+    dom.quizTypePresetBtns.forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const key = btn.dataset.quizTypePreset;
+        setQuizTypes(key === "all" ? ["mcq", "tf", "short"] : [key]);
+      });
+    });
+
+    dom.quizTypeCbs.forEach((cb) => {
+      cb.addEventListener("change", () => {
+        const checked = Array.from(dom.quizTypeCbs)
+          .filter((el) => el.checked)
+          .map((el) => el.value);
+        setQuizTypes(checked);
+      });
+    });
+
     dom.quizTopicCbs.forEach((cb) => cb.addEventListener("change", updateQuizPoolSummary));
     dom.quizOnlyWeak.addEventListener("change", updateQuizPoolSummary);
+    dom.quizCountSelect.addEventListener("change", updateQuizPoolSummary);
 
     dom.btnStartQuiz.addEventListener("click", () => {
       const pool = getSelectedQuizPool();
